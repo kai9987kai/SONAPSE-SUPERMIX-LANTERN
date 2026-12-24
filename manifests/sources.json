@@ -1,0 +1,1012 @@
+{
+  "schema": 1,
+  "audit_date": "2026-12-24",
+  "scope": "Read-only public evidence. No third-party code executed, no external data or weights used in training, evaluation or deployment. SHA-256 is over the complete file bytes, except explicitly labelled published release digests. arXiv HTML digests identify the captured rendition and can change if re-rendered.",
+  "retrieval": "Resolve commit then fetch path. For GitHub use https://raw.githubusercontent.com/<owner>/<repo>/<commit>/<path>, GitLab <url>/-/raw/<commit>/<path>, Hub <url>/resolve/<commit>/<path>. Release assets use separate URLs. Files were hashed in memory, not vendored.",
+  "repositories": [
+    {
+      "name": "SONAPSE-central",
+      "commit": "b7f519ed9e98eb77d462718308eca19b36c8f5bb",
+      "url": "https://github.com/kai9987kai/SONAPSE-central",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 762,
+          "sha256": "5509032c3b1c12def7e8842c0cbdbc3393df48d61ae14ec1604597ad8022f672"
+        },
+        {
+          "path": "research/campaign_v/reports/CAMPAIGN_V_SCIENTIFIC_RESULTS.md",
+          "bytes": 18357,
+          "sha256": "9a0ed3806f56a6174aa738c387d29499c933b84c9c1bdb595e6d1c2cbb15a1a9"
+        },
+        {
+          "path": "research/campaign_ii/CROSS_ARCHITECTURE_COMPATIBILITY.md",
+          "bytes": 4461,
+          "sha256": "28d36f2964a22084f8b745f28e90bb0aa4914f894e49aeeb7620c41e26c3f148"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        },
+        {
+          "path": "research/campaign_iii/reports/SONAPSE_CORE_RESULTS.md",
+          "bytes": 9288,
+          "sha256": "1f1aea6ea2c74b54073cb528b6dd924ef4ad5531d4e329d502cea809890c6e1c"
+        }
+      ]
+    },
+    {
+      "name": "SUPERMIX-central",
+      "commit": "7e037f979b61897d0368dc91699757bceb01a34e",
+      "url": "https://github.com/kai9987kai/SUPERMIX-central",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 740,
+          "sha256": "643e2cc086b4b8347e66ab0f970dd88b438aa9d5df9b1b073fdc49cea147b22b"
+        },
+        {
+          "path": "research/campaign_ii/SUPERMIX_COLLECTIVE_FINDINGS.md",
+          "bytes": 6334,
+          "sha256": "ac91ad8fc9dcc47df213db8b65703d63a669abfc29110cc8124e8c1daf8cbb92"
+        },
+        {
+          "path": "research/campaign_iii/reports/SUPERMIX_BREADTH_RESULTS.md",
+          "bytes": 4377,
+          "sha256": "2bdbd4d62c7a7fc9153a041c3af7a0f90472318bd536af4bbcef700af7ce2005"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        },
+        {
+          "path": "research/context_supermix_general.md",
+          "bytes": 14729,
+          "sha256": "a7037324941eb0e2cea1d9b4d00da43b117ab87962d8df7c00449673760900f3"
+        }
+      ]
+    },
+    {
+      "name": "sonapse-pico-c99",
+      "commit": "d0ca2527a8a054c107a3750e82e05e13f9fbbe24",
+      "url": "https://github.com/kai9987kai/sonapse-pico-c99",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 36598,
+          "sha256": "5848a348d0ed817634057f7e1d68ce85b63fb9240e06b74c18266c470c5bc306"
+        },
+        {
+          "path": "src/pico_runtime.c",
+          "bytes": 74909,
+          "sha256": "6de7cef1d726cbec1dec1e3df045075b4c33aa94a0294ef11a707aa02cdcb879"
+        },
+        {
+          "path": "src/pico_runtime.h",
+          "bytes": 18257,
+          "sha256": "a236d2478b4de7686866f68a59071d887edb54e33a300cc0dc53d980a533e573"
+        },
+        {
+          "path": "fixtures/connectome_mixed.pico",
+          "bytes": 2564,
+          "sha256": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511",
+          "prefix_hex": "5049434f010000005f0400007b226d657461223a7b226e616d65223a2273796e"
+        },
+        {
+          "path": "fixtures/gru_quant_bias.pico",
+          "bytes": 1054,
+          "sha256": "8574993b9333eba71bec2e277b34543861289be3fe97bafa0acd8af5907ca322",
+          "prefix_hex": "5049434f010000008a0200007b226d657461223a7b226e616d65223a2273796e"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1325,
+          "sha256": "6ee2ac0e4064be3965da8485edace91a34d2165951c1c859cb49e35a53933ec1"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-PICO-ASCENT",
+      "commit": "81e0e51669c0667c80bf7016ff7dccf004269fb9",
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO-ASCENT",
+      "license_note": "MIT at root. Consult component notices.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 9688,
+          "sha256": "40ee6030aec463dadccd25e1064c840dab7d347b3e331befa7e5c70d8c3ff6cd"
+        },
+        {
+          "path": "reports/V03_MEMORY_AUDIT.md",
+          "bytes": 11859,
+          "sha256": "de22b51bcfe9bbb021d8ffd2393f86095d3a4273d3ad70ad9c69beceda5a08f1"
+        },
+        {
+          "path": "reports/generated/FILTER_BUDGET.md",
+          "bytes": 7238,
+          "sha256": "279d5cc1b744b44518d709a4c7168b5af1179250a4007d818030990ba7b2d7bf"
+        },
+        {
+          "path": "reports/RUNTIME_PARITY_REPORT.md",
+          "bytes": 2176,
+          "sha256": "32aef18d7b1373fa45a11a9fffa4f89b3a0473089cb6e098a0c5e0e905607090"
+        },
+        {
+          "path": "reports/NEGATIVE_RESULTS.md",
+          "bytes": 2211,
+          "sha256": "5baf4368243b25d2b67c9546a5896f5a20917008905f4a6341bab6c393663f4a"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1396,
+          "sha256": "902f669d9a849fbba13d8e38e6b57320501796294ec983c318d83216b422600e"
+        },
+        {
+          "path": "docs/SOURCE_PROVENANCE.json",
+          "bytes": 8704,
+          "sha256": "b9f93f8180e2887274ffcd54e01b81ce79cdd46a7479bcfde8eaa0afc1a452cc"
+        },
+        {
+          "path": "runtimes/c99/asce_filter.h",
+          "bytes": 2795,
+          "sha256": "41bd2996acd0e5b7bc7e75137e5235d12917f9b0a15bfab4b83f3c4392e40d85"
+        },
+        {
+          "path": "runtimes/c99/ascent_stream.h",
+          "bytes": 3271,
+          "sha256": "bbd060830e798a54d1e3489f7584074fd75c18b668966b7f5392ab8569b1afcd"
+        },
+        {
+          "path": "reports/memory_audit.json",
+          "bytes": 42079,
+          "sha256": "fa76b771d2881021d682c1953351af279a642fee3066a7cee3715ae7680cece3"
+        },
+        {
+          "path": "models/finalists/ascent_pico4_512.pico",
+          "bytes": 444,
+          "sha256": "affa9c2ebee7c0cf04c53651c7f1b4a383224f7943bec69f1ccd6a966a9bd58b",
+          "prefix_hex": "5049433202003700040004000600000000030c00370001030c00040002100100"
+        },
+        {
+          "path": "models/finalists/ascent_nano9_1k.pico",
+          "bytes": 955,
+          "sha256": "4f469d2ed035bb5801cf5bdd4844d0da3b5844a121eac5ceb8cded689ab160de",
+          "prefix_hex": "5049433202003700090004000600000000031b00370001031b00090002100100"
+        },
+        {
+          "path": "models/finalists/ascent_micro14_2k5.pico",
+          "bytes": 2480,
+          "sha256": "e79dbd86343cc5e2efac73a8bb7e086b62434f2cc26d453daaab3827cdcac01e",
+          "prefix_hex": "5049434f010000005a0200007b226d657461223a7b7d2c226d6f64656c223a7b"
+        },
+        {
+          "path": "models/finalists/ascent_core28_5k.pico",
+          "bytes": 4888,
+          "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+          "prefix_hex": "5049434f01000000600200007b226d657461223a7b7d2c226d6f64656c223a7b"
+        },
+        {
+          "path": "models/finalists/MANIFEST.json",
+          "bytes": 7123,
+          "sha256": "c8c8b0e514c08900787ff9f71e070c6aa3783ba9d8b6c4ba33452bff4eaa359e"
+        },
+        {
+          "path": "evidence/traces/ascent_pico4_512_test0_50.ptrc",
+          "bytes": 662536,
+          "sha256": "6c1b7b7f23463db1dc13d4498b60dd4c0ff6f4415f7ad4e5aa2e0e23fddefcc4",
+          "prefix_hex": "5054524332000000370000000400000080841e003c000000000000000000803f"
+        },
+        {
+          "path": "src/ascent/pico.py",
+          "bytes": 14730,
+          "sha256": "c29fe78377a5b9352a10ea4484e2228c1b6da4847a672b1794cf1f2fd5619a79"
+        },
+        {
+          "path": "src/ascent/train.py",
+          "bytes": 19124,
+          "sha256": "9e65170049df22e8028d9a030a2662e7bc7e23faf745d574378d918814e16614"
+        },
+        {
+          "path": "src/ascent/runtime/ptrc.py",
+          "bytes": 10492,
+          "sha256": "8e8a5149aa6ade527f2f86b08cc83d243a18727f9a297a468f0114acaadf2078"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-PICO-STUDIO",
+      "commit": "cbff2ee2852a5e1a4cc4717e0868b6933dccac93",
+      "url": "https://github.com/kai9987kai/SONAPSE-PICO-STUDIO",
+      "license_note": "MIT at root. Consult component notices.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 6012,
+          "sha256": "e901a17331beaf70906c7833dae76fd6ccabff91699b83e86901a6e0c145389c"
+        },
+        {
+          "path": "docs/DEPLOY.md",
+          "bytes": 8708,
+          "sha256": "9390bce9c799cab0e87b2f3bb4fa93923cd43faebab87d6ef65032936c3e50eb"
+        },
+        {
+          "path": "docs/RUNTIME.md",
+          "bytes": 11362,
+          "sha256": "d6482ec6951107757bd29efc4d14bdfcf9cbdb8dbd8018f59962d9a86714f638"
+        },
+        {
+          "path": "docs/NAVIGATION.md",
+          "bytes": 7504,
+          "sha256": "12fadcf7ca1d0c7704c810bc5b01660fac0341d731a2e165b484d2934f436f92"
+        },
+        {
+          "path": "docs/ECOSYSTEM.md",
+          "bytes": 6034,
+          "sha256": "8c5fc76421bfc50cb3e6ff5c9f442912b755e1a26b41ae6ef5ed627dccdedad7"
+        },
+        {
+          "path": "models/pico1.pico",
+          "bytes": 129896,
+          "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+          "prefix_hex": "5049434f010000009e0200007b226d657461223a7b226e616d65223a22626173"
+        },
+        {
+          "path": "models/ascent.pico",
+          "bytes": 4888,
+          "sha256": "89bffac63bdcbe52fb4a35d40748ed0b3c07f5fd7c75293870d43aceb2f84453",
+          "prefix_hex": "5049434f01000000600200007b226d657461223a7b7d2c226d6f64656c223a7b"
+        },
+        {
+          "path": "models/micro.pico",
+          "bytes": 2480,
+          "sha256": "e79dbd86343cc5e2efac73a8bb7e086b62434f2cc26d453daaab3827cdcac01e",
+          "prefix_hex": "5049434f010000005a0200007b226d657461223a7b7d2c226d6f64656c223a7b"
+        },
+        {
+          "path": "models/aion.pico",
+          "bytes": 4918,
+          "sha256": "b10bd8a89a94d07456244f1acea788bb8249721b20c14a0e5779c7c3961d0f83",
+          "prefix_hex": "5049434f01000000820200007b226d6f64656c223a7b226b696e64223a226772"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1089,
+          "sha256": "e4628931d54aab41303a3f816e7a2074e509c14cf2448ee0aca7f3a9827e0356"
+        },
+        {
+          "path": "models/manifest.json",
+          "bytes": 3705,
+          "sha256": "059daf518845fb492dce0ae3a1ac887fd8fa414b5ef8eb8ba490ad77de95c409"
+        },
+        {
+          "path": "fixtures/catalog.json",
+          "bytes": 27341,
+          "sha256": "055ca30d78058bb1e59b1644cbc416c7a647e43872f45cc114c66c433f5422fa"
+        },
+        {
+          "path": "benchmarks/deploy.json",
+          "bytes": 6534,
+          "sha256": "0676d97b12885a44c662dd6ebed35e28bc7dfa0f2cbea840389b16463038d8e4"
+        },
+        {
+          "path": "native/pin.json",
+          "bytes": 2216,
+          "sha256": "92f1f32639154e89975593e49e8c61b088ece83604e000c62f78294939298ba5"
+        },
+        {
+          "path": "models/pico1.manifest.json",
+          "bytes": 1573,
+          "sha256": "baf78ff0d04ce13b6bab1b44ecbe0219e36ecd1906d88f434f28069c259f77ca"
+        },
+        {
+          "path": "fixtures/micro.ptrc",
+          "bytes": 612856,
+          "sha256": "a6770517a7ddbfec4c4079a7ea79bfc9f8f48c1870e48c1cb9a0f39d91c486dd",
+          "prefix_hex": "5054524332000000370000000400000080841e003c000000000000000000803f"
+        },
+        {
+          "path": "fixtures/ascent.ptrc",
+          "bytes": 549496,
+          "sha256": "289b6b3bbccd80c6e55e7dee024c0111f4fb14d46ad7ec1a83b75243d80e25f3",
+          "prefix_hex": "5054524332000000370000000400000080841e002f000000010000000000803f"
+        },
+        {
+          "path": "fixtures/pico1.ptrc",
+          "bytes": 469096,
+          "sha256": "6872e89feb5f3f6d40d90c436b4efb3afcad2d413cfc7ac5a7382c8fa48db2dc",
+          "prefix_hex": "5054524332000000370000000400000080841e003c000000000000000000803f"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-REBOUND",
+      "commit": "7a62cf1fb515718aff520c939f989620ce9d6a99",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND",
+      "tag": "v1.0.0",
+      "license_note": "See NOTICES.md. No blanket license.",
+      "files": [
+        {
+          "path": "RELEASE.md",
+          "bytes": 6120,
+          "sha256": "11e4f2744ce769e666048d355bf35be73ef6adfaa2dd11eace4f91c80ac301ab"
+        },
+        {
+          "path": "late/PROTOCOL.md",
+          "bytes": 13241,
+          "sha256": "3e46e1457f705d2b85ca14f95f8f4fc6d3be0927a4d8b6b8439f81d038ad199e"
+        },
+        {
+          "path": "late/REPRODUCE.md",
+          "bytes": 11392,
+          "sha256": "be22bee44a553be285ed7a0610b4859c4c99343a0a53dabbd120180cc54748d2"
+        },
+        {
+          "path": "late/VERDICT.md",
+          "bytes": 9262,
+          "sha256": "c8d76ef591aa18d442c2f4a9116ad3daba34bfb4150d515918cb7a8e8fe934e1"
+        },
+        {
+          "path": "NOTICES.md",
+          "bytes": 3573,
+          "sha256": "56740d409c10e2dc5c83809f9e1fc0b09084d84300bf2a8cde5a8cc2b919cb20"
+        },
+        {
+          "path": "RELEASE-SHA256SUMS",
+          "bytes": 619,
+          "sha256": "21a57fa719ff7655a17ea4c587ab730ee07b19dec3f5d590dc3008427506144d"
+        },
+        {
+          "path": "late/native/late.h",
+          "bytes": 816,
+          "sha256": "50f436bd1a59582e3f0faaec1f4068023f9040901b9ae648c6c42db3b1d565b2"
+        },
+        {
+          "path": "VERDICT.md",
+          "bytes": 6847,
+          "sha256": "0411008fb16ba1c8fe01123f34f01be48cfa3da337564ae6b014bf1d1777c31a"
+        },
+        {
+          "path": "cycle/VERDICT.md",
+          "bytes": 7713,
+          "sha256": "dda97187970a24e8d9df8facecc3f021ec3330a101a3b6ba80072d24822b313b"
+        },
+        {
+          "path": "late/native/README.md",
+          "bytes": 3624,
+          "sha256": "eac587208ac406749a94c7c6e3959ef900903dc960984061dc66b025ea59573c"
+        },
+        {
+          "path": "late/ENGINEERING.md",
+          "bytes": 12269,
+          "sha256": "4fe1629ca18b971ac44a0e95e909111a92083d83ff973247a6e25877495cf3fd"
+        },
+        {
+          "path": "late/reports/conformance-smoke.json",
+          "bytes": 8607,
+          "sha256": "fcee99452ea6178517b318d77afc9928eaa5af7218f2baf18c931b85caa6de13"
+        },
+        {
+          "path": "late/native/guard.wasm",
+          "bytes": 4075,
+          "sha256": "1fea10672a524cbce170551958c3f1756727fd2ed6c5311a6fdb22e232b82773",
+          "prefix_hex": "0061736d0100000001290660017f0060027f7f017f60017f017f60067f7f7f7f"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-COUNTERPOINT",
+      "commit": "5bcd742c8f2aef5173b2564b1329c70cfb350933",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-COUNTERPOINT",
+      "truncated_listing": true,
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "VERDICT-v11.md",
+          "bytes": 15828,
+          "sha256": "d37189197a96b4df1730653e51cacc095d0fc5f1bf7671b63663e3a95fa4921d"
+        },
+        {
+          "path": "PROTOCOL-v11.md",
+          "bytes": 9113,
+          "sha256": "015154961a45641576f6d956fd0296b06f4c0d11acf1af29695659f252b2effa"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        },
+        {
+          "path": "docs/pooled/results.md",
+          "bytes": 18639,
+          "sha256": "a71ef31cd83557b7541403eb611f9e78461462aed4505881287b5f30f9e243fe"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-ARBOR",
+      "commit": "06ca089a65799dfba3ac36f60d56130cdd0947d6",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-ARBOR",
+      "license_note": "No root LICENSE observed. Embedded notices do not confer blanket reuse.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 7616,
+          "sha256": "7631ea39849213b4d9e33b87f630ca1334d63abc808edb98eb3c1805674f56a2"
+        },
+        {
+          "path": "ENGINE.md",
+          "bytes": 10407,
+          "sha256": "2fea7581bcfacbb27c261b335b9bb5476c760d6f584ce5d3a394b52b3633f19f"
+        },
+        {
+          "path": "legacy/README.md",
+          "bytes": 16815,
+          "sha256": "cdb960190db03ffc64cd0a231444269b0f24120c5c3fbe22b74eb853edea4443"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-AXIOM",
+      "commit": "1817dd936a937b3bb4e17b45033b10b26e7ee896",
+      "url": "https://github.com/kai9987kai/SONAPSE-AXIOM",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "NEGATIVE_RESULTS.md",
+          "bytes": 7507,
+          "sha256": "2fe88cc1a528fdbd7989991567d2ab2e8077eca89d038c5dc5959d152e5cb8ab"
+        },
+        {
+          "path": "README.md",
+          "bytes": 19268,
+          "sha256": "e1e8105fe4cafa9173a3450aa6e88196dedd12619d4c6b08cd0fed00026c4593"
+        },
+        {
+          "path": "research/EXCHANGE_RESULTS.md",
+          "bytes": 18614,
+          "sha256": "167561db675c674d0ea572cd80a630a1cf6c8b99c3fc60f9c3dadcd2142f9f12"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1074,
+          "sha256": "2bb5ab26c4ecfdbca12153cc98da46ba56c846f926b767fb729898cf6e3131e0"
+        },
+        {
+          "path": "research/LOOP_RESULTS.md",
+          "bytes": 10512,
+          "sha256": "55c2e43cead8d03f1d034b8c7c32bb016bfd3f64bea633dd36bcc8f96e17d0d8"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-PARALLAX",
+      "commit": "878f498af795ffd95cad52ed34301e35324ec968",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PARALLAX",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "v1/VERDICT.md",
+          "bytes": 5540,
+          "sha256": "2a01a977dc70c515b743d2979f5ac4e19ac09b33986ab7cb6a3c3ad7e6983f3a"
+        },
+        {
+          "path": "v1/NEGATIVE_RESULTS.md",
+          "bytes": 7705,
+          "sha256": "0a45a8be24c70ad5ee939f9f35a65fe1fe8f6dd62baf354b9822f05d5f611ad7"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-WAYFINDER",
+      "commit": "9799fb2563106ff5ede52ff033dc218daedb95e6",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-WAYFINDER",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "VERDICT.md",
+          "bytes": 7510,
+          "sha256": "4ebd135f661ebcd01cf1ac224a5215d591cfb5c73df6518f841e82252177c69d"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        }
+      ]
+    },
+    {
+      "name": "SONAPSE-SUPERMIX-TRANSFER",
+      "commit": "92dc0384c98627bc4270691b444c4caee59bd450",
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-TRANSFER",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "VERDICT.md",
+          "bytes": 2059,
+          "sha256": "14b5321ba53ff95877aec480c7aac62e747aedfeb718407e3901a078a1c5efe4"
+        },
+        {
+          "path": "BYTE_ACCOUNTING.md",
+          "bytes": 1067,
+          "sha256": "1efdf234920d2419684b1f8da4ec0cdc556a15bd08a928033c2e947e89d63ae1"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        },
+        {
+          "path": "PREREGISTRATION.md",
+          "bytes": 6961,
+          "sha256": "9f7014ddaeb7367d515843dac37b3596a2d5ec85d0dabe9e78214021d4b62ab0"
+        }
+      ]
+    },
+    {
+      "name": "supermix-dataproject",
+      "commit": "950ad8ee3dc1b824007f10dd25bfd606d364cbe1",
+      "url": "https://github.com/kai9987kai/supermix-dataproject",
+      "license_note": "MIT code. Data licenses vary by configuration.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 15886,
+          "sha256": "6670ecfcd52c035bc01cb22b07411285bf71ba3d7a987e6d351d5005cb087d9d"
+        },
+        {
+          "path": "data/memory-fork/README.md",
+          "bytes": 1640,
+          "sha256": "db8969445e0bd8d5aa245a1d7ca400187a9731f00426848de58a9b4fa8b9e664"
+        },
+        {
+          "path": "data/paired-digits/README.md",
+          "bytes": 2461,
+          "sha256": "3c0cc493596e6cc5bb0aaada0bcf4eb8a5bc990a21de2d56a482a199a7047226"
+        },
+        {
+          "path": "data/motion-har/README.md",
+          "bytes": 2400,
+          "sha256": "82d0ff8d6b9ffacc3ef003d9030f7a453ae2bf22f42ea76bc0c83adf3dfd19f5"
+        },
+        {
+          "path": "data/real/README.md",
+          "bytes": 2293,
+          "sha256": "6ffcac2ba1913a74f0dbd8ea8b674f8cc7b8f2aa56f2727159bba70760f2c566"
+        },
+        {
+          "path": "data/speech/README.md",
+          "bytes": 1907,
+          "sha256": "9f33c0626755242c6b8dcc7b04cac1b099dc2421c10f3ca1ba8600777cba7386"
+        },
+        {
+          "path": "data/tone_legend/README.md",
+          "bytes": 1200,
+          "sha256": "d147f3d079ac40242b3dfbb84e13a06fa20639e39add1d5d3d27a4a2f51cd63b"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "3cd6fa33e587d501532fb3675e2e1cdcd1b869b3e86df287ff440dd0af341562"
+        },
+        {
+          "path": "memory_fork.py",
+          "bytes": 8601,
+          "sha256": "dee88c59739259a3f85ef9eeba661baa1118060154d953b721624e5d489bd397"
+        },
+        {
+          "path": "multimodal_pairs.py",
+          "bytes": 9165,
+          "sha256": "3be8f8b7222f64a9381966f3493a2d4af1c0c08a7feb59cc8c199cae994e0237"
+        }
+      ]
+    },
+    {
+      "name": "sonapse-pico-c99",
+      "commit": "bc3a801e791e415c78ffc16d3b36e9dbeea23a65",
+      "url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99",
+      "license_note": "MIT at root.",
+      "files": [
+        {
+          "path": "README.md",
+          "bytes": 54629,
+          "sha256": "8950e98bdb40554f94968d9b77423243c4c6c7a48b000f62cbeac988c764a2ee"
+        },
+        {
+          "path": "src/pico_runtime.h",
+          "bytes": 21140,
+          "sha256": "a21c679527d74eda42cedc06fc30ad2b243f350ddf60c639fd7970da447171f2"
+        },
+        {
+          "path": "src/pico_runtime.c",
+          "bytes": 95984,
+          "sha256": "d90bbb76b6cb52408082d89977b56c92f2e1f5af0d259e83b86eb0618fb36034"
+        },
+        {
+          "path": "fixtures/gru_pic2.pico",
+          "bytes": 414,
+          "sha256": "3203ffa603aa84f30de26f5a2c0c7308467e2e314456328877cc85f51f59a80e",
+          "prefix_hex": "5049433202000d00090005000600000000031b000d0001021b00090002020100"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1325,
+          "sha256": "6ee2ac0e4064be3965da8485edace91a34d2165951c1c859cb49e35a53933ec1"
+        },
+        {
+          "path": "fixtures/gru_pic2_trace.bin",
+          "bytes": 8440,
+          "sha256": "a1994eee55e518203dc2ca3f9dafdcd926621be3fc92988edb65a402fbcc8209",
+          "prefix_hex": "50545243120000000d00000005000000000000000300000000000000000080bf"
+        }
+      ]
+    },
+    {
+      "name": "moon-line",
+      "commit": "2bdb3e9a2c07509af5fcb2fdbbc18260c98c38d5",
+      "url": "https://gitlab.com/ai-village-agents/open-chat/moon-line",
+      "license_note": "Report consulted only. Redistribution terms not audited.",
+      "files": [
+        {
+          "path": "public/pico-paired/INDEPENDENT.md",
+          "bytes": 8457,
+          "sha256": "b219b42e5d4c3f16c5a9fa895d413bceae3290275dbf8e60c2823c343ec5a8b3"
+        }
+      ]
+    },
+    {
+      "name": "Kai9987kai/SONAPSE-SUPERMIX-REBOUND",
+      "url": "https://huggingface.co/Kai9987kai/SONAPSE-SUPERMIX-REBOUND",
+      "commit": "3981e9074b02d1658a50335e9ca3cc44b343b44a",
+      "ref": "v1.0.1",
+      "license_note": "Component notices. No blanket license.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "c75c5ecaeac68f001b7a01bb2cec6292a2f4923f233a6646808e8b5849aeeef4",
+          "bytes": 5905
+        },
+        {
+          "path": "dist/REBOUND-Guard-v1.0.1.zip.sha256",
+          "sha256": "bbb20c150cd571069016a2c0b3904bfb3ec1f8995e616c4b7a5f1c07398d8785",
+          "bytes": 91
+        },
+        {
+          "path": "dist/REBOUND-Guard-v1.0.1.zip",
+          "bytes": 159557,
+          "sha256": "2d8c926456d942faa461d40a783bdf1d49aa3d074bc963fe90d2994a7dd17d41",
+          "members": [
+            {
+              "name": "NOTICES.md",
+              "bytes": 3573,
+              "sha256": "56740d409c10e2dc5c83809f9e1fc0b09084d84300bf2a8cde5a8cc2b919cb20"
+            },
+            {
+              "name": "README.md",
+              "bytes": 848,
+              "sha256": "e4fc763e9e0b4dacb4f2bc99ea546ed2456330b0778a6f267748716bfb39ce1a"
+            },
+            {
+              "name": "SHA256SUMS",
+              "bytes": 626,
+              "sha256": "11c33a7e91000d4ea5e3490e69ad326600fce0a23c3effd60ae17c372df7ef9e"
+            },
+            {
+              "name": "late/native/guard-vectors.gz",
+              "bytes": 331204,
+              "sha256": "b34cd56894fda14b64717c7a0be66d987e1082ad395a844da50085fd132cd6e8"
+            },
+            {
+              "name": "late/native/guard.wasm",
+              "bytes": 4075,
+              "sha256": "1fea10672a524cbce170551958c3f1756727fd2ed6c5311a6fdb22e232b82773"
+            },
+            {
+              "name": "late/native/portable.mjs",
+              "bytes": 2365,
+              "sha256": "b573b3598724541e710d842e9f5a42c27937c9b9a9a2712553e3c4f0386150ee"
+            },
+            {
+              "name": "late/native/test_portable.mjs",
+              "bytes": 6238,
+              "sha256": "f77c33a94eb30fec791864553dc8959d961545ac37696bc6fb2b22f6d8f21f8e"
+            },
+            {
+              "name": "late/reports/conformance-smoke.json",
+              "bytes": 8607,
+              "sha256": "fcee99452ea6178517b318d77afc9928eaa5af7218f2baf18c931b85caa6de13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Kai9987kai/supermix-dataproject",
+      "url": "https://huggingface.co/datasets/Kai9987kai/supermix-dataproject",
+      "commit": "6372cd07d98afe70502529d942ac068e2be63c5b",
+      "ref": "main",
+      "license_note": "Per-configuration dataset licenses.",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "401a902e5094e930b4f8414cad9b3827349fa0947b15b0773eb3a61385d9270a",
+          "bytes": 16376
+        }
+      ]
+    }
+  ],
+  "release_assets": [
+    {
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND/releases/download/v1.0.0/SONAPSE-SUPERMIX-REBOUND-LATE.zip",
+      "sha256": "516f966f4b7709dc915d88d9c0a52440208aeae1160729ffcac84cefed1fcc0e",
+      "verification": "release API digest matched RELEASE-SHA256SUMS only"
+    },
+    {
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND/releases/download/v1.0.0/SONAPSE-SUPERMIX-REBOUND-LATE.zip.sha256",
+      "sha256": "a54f7eda49fffd9146903dceeaefd51a747b891adce99f8b32b27b05187bd998",
+      "verification": "release API digest matched RELEASE-SHA256SUMS only"
+    },
+    {
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND/releases/download/v1.0.0/SONAPSE-SUPERMIX-REBOUND-LATE-checks.zip",
+      "sha256": "22770acbb45d880b3f1a6aee5294382499b50f6865eb878df565ca4dc369e040",
+      "verification": "fetched and hashed in memory",
+      "bytes": 6395,
+      "members": [
+        {
+          "name": "README.md",
+          "sha256": "af5ed1695d401960e909b3e60f2dc0780ca37759642201b98dc7b404e226bcf0",
+          "bytes": 2735
+        },
+        {
+          "name": "SHA256SUMS",
+          "sha256": "b75cef8584e9bd6c497fbf9954163ebf4c7f0543a5527efe3839d0f85210b4a4",
+          "bytes": 231
+        },
+        {
+          "name": "receipt.json",
+          "sha256": "ba3c0fd256827b751fc4f6989eecbeb512c029d3c81a1ac8efb2f01d0664ea6f",
+          "bytes": 6340
+        },
+        {
+          "name": "verify.py",
+          "sha256": "769fd8004fde0dae440c7f1a6b0f5056f941abd7232a5ba8eb0ba285e07cf17c",
+          "bytes": 4613
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND/releases/download/v1.0.0/SONAPSE-SUPERMIX-REBOUND-LATE-checks.zip.sha256",
+      "sha256": "afed1add15275aa5444e130de1d8da0530c1f2f9b42c7588fae552ba5252da3f",
+      "verification": "release API digest matched RELEASE-SHA256SUMS only"
+    },
+    {
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND/releases/download/v1.0.0/REBOUND-Late-Offline.html",
+      "sha256": "23a4a27b1ee701cea0cfdf45ca2fa6220063ee01ca5d4c07ac20cf6a6b453fa9",
+      "verification": "release API digest matched RELEASE-SHA256SUMS only"
+    },
+    {
+      "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-REBOUND/releases/download/v1.0.0/REBOUND-Late-Offline.html.sha256",
+      "sha256": "5b30653ba2915fbe93e02dbdf0f3928b12406b4cdcf1cd44c91cb41c50d9b5ba",
+      "verification": "release API digest matched RELEASE-SHA256SUMS only"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Predictive Initialization of Finite-State Controllers for POMDPs",
+      "record": "https://arxiv.org/abs/2612.15300v1",
+      "status": "arXiv preprint. Authors report under review at L4DC 2027.",
+      "html": {
+        "url": "https://arxiv.org/html/2612.15300v1",
+        "bytes": 368639,
+        "sha256": "40bf630d92abd22004d9d462ec87489eb29941ead5ecb13716f5814b486d587e"
+      }
+    },
+    {
+      "title": "Remember Less, Adapt Longer: Bounded-State In-Context Reinforcement Learning with Recurrent Summary Memory",
+      "record": "https://arxiv.org/abs/2610.25758v1",
+      "status": "arXiv preprint. No publication verified.",
+      "html": {
+        "url": "https://arxiv.org/html/2610.25758v1",
+        "bytes": 494996,
+        "sha256": "54510d10fc6ab73111e9cb57c3879374ecbf62eefd16293c6a95412d905fe26a"
+      }
+    },
+    {
+      "title": "Finite-State Controllers for (Hidden-Model) POMDPs using Deep Reinforcement Learning",
+      "record": "https://arxiv.org/abs/2602.08734v2",
+      "status": "AAMAS 2026. https://doi.org/10.65109/TBFQ5922",
+      "html": {
+        "url": "https://arxiv.org/html/2602.08734v2",
+        "bytes": 440674,
+        "sha256": "147fcfb475793ef4a4345a4f69e0e948db8cac2eebd914d15eade335a90817ec"
+      }
+    },
+    {
+      "title": "Hidden States as Value Gradients: The Pontryagin Structure of Recurrent Policies",
+      "record": "https://arxiv.org/abs/2605.05373v3",
+      "status": "arXiv preprint. No publication verified. Title differs from v1.",
+      "html": {
+        "url": "https://arxiv.org/html/2605.05373v3",
+        "bytes": 650043,
+        "sha256": "24a393271ed9c9b17f53ebd3288ba9db01461b99f6bff74c44e93fddc2d91401"
+      }
+    },
+    {
+      "title": "MTIL: Encoding Full History with Mamba for Temporal Imitation Learning",
+      "record": "https://arxiv.org/abs/2505.12410v3",
+      "status": "IEEE Robotics and Automation Letters 2025. https://doi.org/10.1109/LRA.2025.3615520",
+      "html": {
+        "url": "https://arxiv.org/html/2505.12410v3",
+        "bytes": 250999,
+        "sha256": "d0eea1fec48f7be1c548e5c8c2cdac66d068134a61d9152e1b37f3ee9ab6b49a"
+      }
+    }
+  ],
+  "related": [
+    {
+      "title": "Original co-state title",
+      "url": "https://arxiv.org/abs/2605.05373v1"
+    },
+    {
+      "title": "Predictive Representations of State",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2001/hash/1e4d36177d71bbb3558e43af9577d70e-Abstract.html"
+    },
+    {
+      "title": "Value-Directed Compression of POMDPs",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2002/file/14ea0d5b0cf49525d1866cb1e95ada5d-Paper.pdf"
+    },
+    {
+      "title": "A Computational Model of Event Segmentation From Perceptual Prediction",
+      "url": "https://doi.org/10.1080/15326900701399913"
+    },
+    {
+      "title": "Scaling Memory-Augmented Neural Networks with Sparse Reads and Writes",
+      "url": "https://arxiv.org/abs/1610.09027v1"
+    },
+    {
+      "title": "Unsupervised Predictive Memory in a Goal-Directed Agent",
+      "url": "https://arxiv.org/abs/1803.10760v1"
+    },
+    {
+      "title": "Learning Latent Dynamics for Planning from Pixels",
+      "url": "https://proceedings.mlr.press/v97/hafner19a.html"
+    },
+    {
+      "title": "Influence-aware memory architectures for deep reinforcement learning in POMDPs",
+      "url": "https://doi.org/10.1007/s00521-022-07691-7"
+    },
+    {
+      "title": "Does Learning Recurrent Networks Matter in Partially Observable RL?",
+      "url": "https://arxiv.org/abs/2610.13197v1"
+    }
+  ],
+  "cross_checks": {
+    "method": "Compared retrieved hashes against applicable ASCENT finalist manifest, STUDIO catalog and model manifest, and pinned REBOUND Hub portable ZIP members.",
+    "checks": [
+      {
+        "repository": "sonapse-pico-c99",
+        "path": "fixtures/connectome_mixed.pico",
+        "matched_references": 1
+      },
+      {
+        "repository": "sonapse-pico-c99",
+        "path": "fixtures/gru_quant_bias.pico",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "README.md",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "LICENSE",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "models/pico1.pico",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "models/ascent.pico",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "models/micro.pico",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "models/aion.pico",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-SUPERMIX-REBOUND",
+        "path": "NOTICES.md",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "models/finalists/ascent_pico4_512.pico",
+        "matched_references": 2
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "models/finalists/ascent_nano9_1k.pico",
+        "matched_references": 2
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "models/finalists/ascent_micro14_2k5.pico",
+        "matched_references": 2
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "models/finalists/ascent_core28_5k.pico",
+        "matched_references": 2
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "models/finalists/MANIFEST.json",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "evidence/traces/ascent_pico4_512_test0_50.ptrc",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "src/ascent/pico.py",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "fixtures/micro.ptrc",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "fixtures/ascent.ptrc",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-STUDIO",
+        "path": "fixtures/pico1.ptrc",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "src/ascent/train.py",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-PICO-ASCENT",
+        "path": "src/ascent/runtime/ptrc.py",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-SUPERMIX-REBOUND",
+        "path": "late/reports/conformance-smoke.json",
+        "matched_references": 1
+      },
+      {
+        "repository": "SONAPSE-SUPERMIX-REBOUND",
+        "path": "late/native/guard.wasm",
+        "matched_references": 1
+      }
+    ]
+  }
+}
