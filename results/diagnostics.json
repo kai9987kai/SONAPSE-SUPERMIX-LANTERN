@@ -1,0 +1,1636 @@
+{
+  "examples": {
+    "async/loss": {
+      "B5": {
+        "contradictions": 0,
+        "evictions": 0,
+        "failure": "",
+        "no_key": 0,
+        "success": 1,
+        "trace": [
+          [
+            "0001000001010000",
+            0,
+            "010000000100"
+          ],
+          [
+            "03ff000001010000",
+            0,
+            "010000fffc01"
+          ],
+          [
+            "03ffff0003010000",
+            0,
+            "010000fefcfc"
+          ],
+          [
+            "0101000001010000",
+            0,
+            "010100fe02fc"
+          ],
+          [
+            "01ffff0003010000",
+            0,
+            "01fe00fefe02"
+          ],
+          [
+            "02ff00ff05010000",
+            0,
+            "01fefefefdfe"
+          ],
+          [
+            "0200000000010000",
+            0,
+            "01fefefefdfe"
+          ],
+          [
+            "0300000000060000",
+            1,
+            "01fefefefdfe"
+          ],
+          [
+            "0001010003010100",
+            0,
+            "02fefefe01fd"
+          ],
+          [
+            "00ff000001010000",
+            0,
+            "00fefefeff01"
+          ],
+          [
+            "0100000000060000",
+            1,
+            "00fefefeff01"
+          ],
+          [
+            "0300000000010101",
+            0,
+            "00fefefeff01"
+          ],
+          [
+            "000000ff04010000",
+            0,
+            "fffefefeffff"
+          ],
+          [
+            "0001010107010000",
+            0,
+            "03fefefe01ff"
+          ],
+          [
+            "0100000000010001",
+            0,
+            "03fefefe01ff"
+          ],
+          [
+            "00ffffff07010000",
+            0,
+            "fefefefeff01"
+          ],
+          [
+            "0100000000060000",
+            1,
+            "fefefefeff01"
+          ],
+          [
+            "02ffff0003010101",
+            0,
+            "fefefdfefdff"
+          ]
+        ],
+        "turns": [
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            16,
+            1,
+            1
+          ]
+        ]
+      },
+      "C1": {
+        "contradictions": 4,
+        "evictions": 2,
+        "failure": "commit_rejected",
+        "no_key": 2,
+        "success": 0,
+        "trace": [
+          [
+            "0001000001010000",
+            0,
+            "0101000a0000000000000000"
+          ],
+          [
+            "03ff000001010000",
+            0,
+            "0101010a04ff000a00000000"
+          ],
+          [
+            "03ffff0003010000",
+            0,
+            "0101020a04fd000c00000000"
+          ],
+          [
+            "0101000001010000",
+            0,
+            "0101030a04fd010c0201000a"
+          ],
+          [
+            "01ffff0003010000",
+            0,
+            "0101040a04fd020c02fe0008"
+          ],
+          [
+            "02ff00ff05010000",
+            0,
+            "03fe000c04fd030c02fe0108"
+          ],
+          [
+            "0200000000010000",
+            0,
+            "03fe010c04fd040c02fe0208"
+          ],
+          [
+            "0300000000060000",
+            1,
+            "03fe020c04fd050c02fe0308"
+          ],
+          [
+            "0001010003010100",
+            0,
+            "03fe030c04fd060c0102000c"
+          ],
+          [
+            "00ff000001010000",
+            0,
+            "03fe040c04fd070c01ff0006"
+          ],
+          [
+            "0100000000060000",
+            2,
+            "03fe050c04fd080c01ff0106"
+          ],
+          [
+            "0300000000010201",
+            0,
+            "03fe060c04fd090c01ff0206"
+          ],
+          [
+            "000000ff04010000",
+            0,
+            "03fe070c04fd0a0c01fe000a"
+          ],
+          [
+            "0001010107010000",
+            0,
+            "03fe080c04fd0b0c0103000a"
+          ],
+          [
+            "01000000000100ff",
+            0,
+            "03fe090c04fd0c0c0103010a"
+          ],
+          [
+            "00ffffff07010000",
+            0,
+            "03fe0a0c04fd0d0c01fd000a"
+          ],
+          [
+            "0100000000060000",
+            2,
+            "03fe0b0c04fd0e0c01fd010a"
+          ],
+          [
+            "02ffff00030102ff",
+            0,
+            "03fc000c04fd0f0c01fd020a"
+          ]
+        ],
+        "turns": [
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            10,
+            2,
+            1
+          ],
+          [
+            16,
+            2,
+            1
+          ]
+        ]
+      },
+      "row": [
+        "primary",
+        "async",
+        "mixed",
+        1041195069144536808,
+        "8a6b44faf0ea6e6c3be9aaa22a5b74ce5820d4e8bafeffd120f2b1af5164fcef"
+      ]
+    },
+    "async/rescue": {
+      "B5": {
+        "contradictions": 0,
+        "evictions": 0,
+        "failure": "commit_rejected",
+        "no_key": 0,
+        "success": 0,
+        "trace": [
+          [
+            "0301010107010000",
+            0,
+            "000000030400"
+          ],
+          [
+            "010101ff07010000",
+            0,
+            "000100030204"
+          ],
+          [
+            "01ff010107010000",
+            0,
+            "000100030202"
+          ],
+          [
+            "03ff000001010000",
+            0,
+            "00010000fc02"
+          ],
+          [
+            "0001000105010000",
+            0,
+            "0201000001fc"
+          ],
+          [
+            "00ffffff07010000",
+            0,
+            "fe010000ff01"
+          ],
+          [
+            "0100000000060000",
+            2,
+            "fe010000ff01"
+          ],
+          [
+            "0200000104010200",
+            0,
+            "fe01010003ff"
+          ],
+          [
+            "0300ffff06010000",
+            0,
+            "fe0101fefc03"
+          ],
+          [
+            "0200010002010000",
+            0,
+            "fe0101fe03fc"
+          ],
+          [
+            "0000000000060000",
+            1,
+            "fe0101fe03fc"
+          ],
+          [
+            "0300010002010100",
+            0,
+            "fe0101000403"
+          ],
+          [
+            "0100000000010001",
+            0,
+            "fe0101000403"
+          ],
+          [
+            "03ff000001010000",
+            0,
+            "fe0101fffc04"
+          ],
+          [
+            "03ff00ff05010000",
+            0,
+            "fe0101fefcfc"
+          ],
+          [
+            "00000000000100ff",
+            0,
+            "fe0101fefcfc"
+          ],
+          [
+            "0000000000060000",
+            1,
+            "fe0101fefcfc"
+          ],
+          [
+            "02ff0000010101ff",
+            0,
+            "fe01fffefdfc"
+          ]
+        ],
+        "turns": [
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            10,
+            1,
+            2
+          ],
+          [
+            16,
+            1,
+            2
+          ]
+        ]
+      },
+      "C1": {
+        "contradictions": 5,
+        "evictions": 3,
+        "failure": "",
+        "no_key": 2,
+        "success": 1,
+        "trace": [
+          [
+            "0301010107010000",
+            0,
+            "0403000e0000000000000000"
+          ],
+          [
+            "010101ff07010000",
+            0,
+            "0403010e0201001400000000"
+          ],
+          [
+            "01ff010107010000",
+            0,
+            "0403020e0202001400000000"
+          ],
+          [
+            "03ff000001010000",
+            0,
+            "04ff00060202011400000000"
+          ],
+          [
+            "0001000105010000",
+            0,
+            "04ff0106020202140102000c"
+          ],
+          [
+            "00ffffff07010000",
+            0,
+            "04ff02060202031401fd000a"
+          ],
+          [
+            "0100000000060000",
+            2,
+            "04ff03060202041401fd010a"
+          ],
+          [
+            "0200000104010200",
+            0,
+            "0301000a0202051401fd020a"
+          ],
+          [
+            "0300ffff06010000",
+            0,
+            "04fe000c0202061401fd030a"
+          ],
+          [
+            "0200010002010000",
+            0,
+            "04fe010c020207140301000a"
+          ],
+          [
+            "0000000000060000",
+            2,
+            "04fe020c020208140301010a"
+          ],
+          [
+            "0300010002010200",
+            0,
+            "04010006020209140301020a"
+          ],
+          [
+            "0100000000010001",
+            0,
+            "0401010602020a140301030a"
+          ],
+          [
+            "03ff000001010000",
+            0,
+            "04ff000602020b140301040a"
+          ],
+          [
+            "03ff00ff05010000",
+            0,
+            "04fd000c02020c140301050a"
+          ],
+          [
+            "0000000000010001",
+            0,
+            "04fd010c02020d140301060a"
+          ],
+          [
+            "0000000000060000",
+            2,
+            "04fd020c02020e140301070a"
+          ],
+          [
+            "02ff000001010201",
+            0,
+            "04fd030c02020f1403ff0006"
+          ]
+        ],
+        "turns": [
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            10,
+            2,
+            2
+          ],
+          [
+            16,
+            2,
+            2
+          ]
+        ]
+      },
+      "row": [
+        "primary",
+        "async",
+        "mixed",
+        1132242957879065968,
+        "4762a716b7469655477649c56e3897a63c8824f9df9e6a9a822d018a4daad9ee"
+      ]
+    },
+    "resource/loss": {
+      "B5": {
+        "contradictions": 0,
+        "evictions": 0,
+        "failure": "",
+        "no_key": 0,
+        "success": 1,
+        "trace": [
+          [
+            "0000ff0002010000",
+            0,
+            "ff000000ff00"
+          ],
+          [
+            "0100010002010000",
+            0,
+            "ff01000002ff"
+          ],
+          [
+            "01ffff0003010000",
+            0,
+            "fffe0000fe02"
+          ],
+          [
+            "0200000104010000",
+            0,
+            "fffe010003fe"
+          ],
+          [
+            "0000010002010000",
+            0,
+            "01fe01000103"
+          ],
+          [
+            "0200ff0002010000",
+            0,
+            "01feff00fd01"
+          ],
+          [
+            "0100000000060000",
+            1,
+            "01feff00fd01"
+          ],
+          [
+            "02ffffff07010101",
+            0,
+            "01fefd00fdfd"
+          ],
+          [
+            "030000ff04010000",
+            0,
+            "01fefdfffcfd"
+          ],
+          [
+            "03ff010107010000",
+            0,
+            "01fefd0104fc"
+          ],
+          [
+            "0001010003010000",
+            0,
+            "02fefd010104"
+          ],
+          [
+            "0300000000060000",
+            2,
+            "02fefd010104"
+          ],
+          [
+            "02010101070102ff",
+            0,
+            "02fe02010301"
+          ],
+          [
+            "00ff00ff05010000",
+            0,
+            "fffe0201ff03"
+          ],
+          [
+            "0200000104010000",
+            0,
+            "fffe020103ff"
+          ],
+          [
+            "02ffff0003010000",
+            0,
+            "fffeff01fd03"
+          ],
+          [
+            "0100000000060000",
+            1,
+            "fffeff01fd03"
+          ],
+          [
+            "0001000105010101",
+            0,
+            "02feff0101fd"
+          ]
+        ],
+        "turns": [
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            16,
+            1,
+            1
+          ]
+        ]
+      },
+      "C1": {
+        "contradictions": 8,
+        "evictions": 2,
+        "failure": "polarity_mismatch",
+        "no_key": 1,
+        "success": 0,
+        "trace": [
+          [
+            "0000ff0002010000",
+            0,
+            "01ff000a0000000000000000"
+          ],
+          [
+            "0100010002010000",
+            0,
+            "01ff010a0201000a00000000"
+          ],
+          [
+            "01ffff0003010000",
+            0,
+            "01ff020a02fe000800000000"
+          ],
+          [
+            "0200000104010000",
+            0,
+            "01ff030a02fe01080301000a"
+          ],
+          [
+            "0000010002010000",
+            0,
+            "0101000602fe02080301010a"
+          ],
+          [
+            "0200ff0002010000",
+            0,
+            "0101010602fe030803ff0006"
+          ],
+          [
+            "0100000000060000",
+            1,
+            "0101020602fe040803ff0106"
+          ],
+          [
+            "02ffffff07010101",
+            0,
+            "0101030602fe050803fc000e"
+          ],
+          [
+            "030000ff04010000",
+            0,
+            "04ff000a02fe060803fc010e"
+          ],
+          [
+            "03ff010107010000",
+            0,
+            "0401001002fe070803fc020e"
+          ],
+          [
+            "0001010003010000",
+            0,
+            "040101100102000c03fc030e"
+          ],
+          [
+            "0300000000060000",
+            2,
+            "040102100102010c03fc040e"
+          ],
+          [
+            "02010101070102ff",
+            0,
+            "040103100102020c0303000a"
+          ],
+          [
+            "00ff00ff05010000",
+            0,
+            "0401041001fe00080303010a"
+          ],
+          [
+            "0200000104010000",
+            0,
+            "0401051001fe01080304000a"
+          ],
+          [
+            "02ffff0003010000",
+            0,
+            "0401061001fe020803fe0008"
+          ],
+          [
+            "0100000000060000",
+            2,
+            "0401071001fe030803fe0108"
+          ],
+          [
+            "00010001050102ff",
+            0,
+            "040108100102000803fe0208"
+          ]
+        ],
+        "turns": [
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            11,
+            2,
+            1
+          ],
+          [
+            16,
+            2,
+            1
+          ]
+        ]
+      },
+      "row": [
+        "primary",
+        "resource",
+        "mixed",
+        243665002609872706,
+        "6e607a9cf494a34c6b6bd451260a67cb289ffdab82c57e00b1caa09a9fc5e701"
+      ]
+    },
+    "resource/rescue": {
+      "B5": {
+        "contradictions": 0,
+        "evictions": 0,
+        "failure": "power_exhausted",
+        "no_key": 0,
+        "success": 0,
+        "trace": [
+          [
+            "0300000000010000",
+            0,
+            "000000000000"
+          ],
+          [
+            "020000ff04010000",
+            0,
+            "0000ff00fd00"
+          ],
+          [
+            "0201010107010000",
+            0,
+            "0000030003fd"
+          ],
+          [
+            "0101010107010000",
+            0,
+            "000303000203"
+          ],
+          [
+            "03ffffff07010000",
+            0,
+            "000303fdfc02"
+          ],
+          [
+            "03ffff0003010000",
+            0,
+            "000303fdfcfc"
+          ],
+          [
+            "0200000000060000",
+            2,
+            "000303fdfcfc"
+          ],
+          [
+            "00010101070102ff",
+            0,
+            "030303fd01fc"
+          ],
+          [
+            "00ff01ff07010000",
+            0,
+            "000303fdff01"
+          ],
+          [
+            "0101000105010000",
+            0,
+            "000303fd02ff"
+          ],
+          [
+            "0000000000060000",
+            2,
+            "000303fd02ff"
+          ],
+          [
+            "03000001040102ff",
+            0,
+            "000303000402"
+          ],
+          [
+            "0300ff0002010000",
+            0,
+            "000303fffc04"
+          ],
+          [
+            "0100ff0002010000",
+            0,
+            "000003fffefc"
+          ],
+          [
+            "01ffffff07010000",
+            0,
+            "00fd03fffefe"
+          ],
+          [
+            "0100000104010000",
+            0,
+            "000003ff02fe"
+          ],
+          [
+            "0200000000060000",
+            2,
+            "000003ff02fe"
+          ],
+          [
+            "0300ffff060102ff",
+            0,
+            "000003fefc02"
+          ]
+        ],
+        "turns": [
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            10,
+            2,
+            1
+          ],
+          [
+            16,
+            2,
+            2
+          ]
+        ]
+      },
+      "C1": {
+        "contradictions": 6,
+        "evictions": 1,
+        "failure": "",
+        "no_key": 1,
+        "success": 1,
+        "trace": [
+          [
+            "0300000000010000",
+            0,
+            "000000000000000000000000"
+          ],
+          [
+            "020000ff04010000",
+            0,
+            "03ff000a0000000000000000"
+          ],
+          [
+            "0201010107010000",
+            0,
+            "0303000a0000000000000000"
+          ],
+          [
+            "0101010107010000",
+            0,
+            "0303010a0203000e00000000"
+          ],
+          [
+            "03ffffff07010000",
+            0,
+            "0303020a0203010e04fd000e"
+          ],
+          [
+            "03ffff0003010000",
+            0,
+            "0303030a0203020e04fb000c"
+          ],
+          [
+            "0200000000060000",
+            2,
+            "0303040a0203030e04fb010c"
+          ],
+          [
+            "00010101070102ff",
+            0,
+            "0103000e0203040e04fb020c"
+          ],
+          [
+            "00ff01ff07010000",
+            0,
+            "01ff00100203050e04fb030c"
+          ],
+          [
+            "0101000105010000",
+            0,
+            "01ff01100205000c04fb040c"
+          ],
+          [
+            "0000000000060000",
+            1,
+            "01ff02100205010c04fb050c"
+          ],
+          [
+            "0300000104010101",
+            0,
+            "01ff03100205020c04010006"
+          ],
+          [
+            "0300ff0002010000",
+            0,
+            "01ff04100205030c04ff0006"
+          ],
+          [
+            "0100ff0002010000",
+            0,
+            "01ff051002ff000604ff0106"
+          ],
+          [
+            "01ffffff07010000",
+            0,
+            "01ff061002fc000e04ff0206"
+          ],
+          [
+            "0100000104010000",
+            0,
+            "01ff07100201000604ff0306"
+          ],
+          [
+            "0200000000060000",
+            2,
+            "01ff08100201010604ff0406"
+          ],
+          [
+            "0300ffff06010201",
+            0,
+            "01ff09100201020604fd000c"
+          ]
+        ],
+        "turns": [
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            10,
+            1,
+            1
+          ],
+          [
+            16,
+            2,
+            2
+          ]
+        ]
+      },
+      "row": [
+        "primary",
+        "resource",
+        "mixed",
+        9711213836048755,
+        "6f86e04023019534bfb85b14d88ee01ed78e0ecd2dd800bda2eeb631ba26c282"
+      ]
+    }
+  },
+  "paired": {
+    "async/both_fail": {
+      "at_least_one_absent_key": 297,
+      "contradictions": 1429,
+      "evictions": 543,
+      "missions": 413,
+      "no_key": 442,
+      "wrong_last_choice": 401
+    },
+    "async/both_win": {
+      "at_least_one_absent_key": 413,
+      "contradictions": 3170,
+      "evictions": 1869,
+      "missions": 1097,
+      "no_key": 589,
+      "wrong_last_choice": 0
+    },
+    "async/loss": {
+      "at_least_one_absent_key": 381,
+      "contradictions": 1171,
+      "evictions": 595,
+      "missions": 392,
+      "no_key": 666,
+      "wrong_last_choice": 391
+    },
+    "async/rescue": {
+      "at_least_one_absent_key": 134,
+      "contradictions": 564,
+      "evictions": 189,
+      "missions": 146,
+      "no_key": 178,
+      "wrong_last_choice": 0
+    },
+    "resource/both_fail": {
+      "at_least_one_absent_key": 32,
+      "contradictions": 168,
+      "evictions": 55,
+      "missions": 37,
+      "no_key": 32,
+      "wrong_last_choice": 13
+    },
+    "resource/both_win": {
+      "at_least_one_absent_key": 801,
+      "contradictions": 5002,
+      "evictions": 2597,
+      "missions": 1336,
+      "no_key": 819,
+      "wrong_last_choice": 0
+    },
+    "resource/loss": {
+      "at_least_one_absent_key": 671,
+      "contradictions": 2606,
+      "evictions": 1079,
+      "missions": 672,
+      "no_key": 671,
+      "wrong_last_choice": 665
+    },
+    "resource/rescue": {
+      "at_least_one_absent_key": 2,
+      "contradictions": 18,
+      "evictions": 4,
+      "missions": 3,
+      "no_key": 2,
+      "wrong_last_choice": 0
+    }
+  },
+  "probes": {
+    "choice_schedule": {
+      "C1_outcome": {
+        "correct": 1277,
+        "majority": 1277,
+        "n": 2048,
+        "unknown": 0
+      },
+      "dev_vs_held": {
+        "correct": 256,
+        "majority": 128,
+        "n": 256,
+        "unknown": 0
+      },
+      "first_optimal_action": {
+        "correct": 1009,
+        "majority": 979,
+        "n": 2048,
+        "unknown": 0
+      },
+      "primary_vs_confirmation": {
+        "correct": 997,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      },
+      "unseen_family": {
+        "correct": 1023,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      }
+    },
+    "first_choice": {
+      "C1_outcome": {
+        "correct": 1277,
+        "majority": 1277,
+        "n": 2048,
+        "unknown": 0
+      },
+      "dev_vs_held": {
+        "correct": 134,
+        "majority": 128,
+        "n": 256,
+        "unknown": 0
+      },
+      "first_optimal_action": {
+        "correct": 1055,
+        "majority": 979,
+        "n": 2048,
+        "unknown": 0
+      },
+      "primary_vs_confirmation": {
+        "correct": 1028,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      },
+      "unseen_family": {
+        "correct": 993,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      }
+    },
+    "first_metadata": {
+      "C1_outcome": {
+        "correct": 1277,
+        "majority": 1277,
+        "n": 2048,
+        "unknown": 0
+      },
+      "dev_vs_held": {
+        "correct": 128,
+        "majority": 128,
+        "n": 256,
+        "unknown": 0
+      },
+      "first_optimal_action": {
+        "correct": 979,
+        "majority": 979,
+        "n": 2048,
+        "unknown": 0
+      },
+      "primary_vs_confirmation": {
+        "correct": 1024,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      },
+      "unseen_family": {
+        "correct": 1024,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      }
+    },
+    "reset": {
+      "C1_outcome": {
+        "correct": 1232,
+        "majority": 1277,
+        "n": 2048,
+        "unknown": 0
+      },
+      "dev_vs_held": {
+        "correct": 136,
+        "majority": 128,
+        "n": 256,
+        "unknown": 13
+      },
+      "first_optimal_action": {
+        "correct": 1311,
+        "majority": 979,
+        "n": 2048,
+        "unknown": 0
+      },
+      "primary_vs_confirmation": {
+        "correct": 1001,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      },
+      "unseen_family": {
+        "correct": 1045,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      }
+    },
+    "reset_metadata": {
+      "C1_outcome": {
+        "correct": 1277,
+        "majority": 1277,
+        "n": 2048,
+        "unknown": 0
+      },
+      "dev_vs_held": {
+        "correct": 145,
+        "majority": 128,
+        "n": 256,
+        "unknown": 0
+      },
+      "first_optimal_action": {
+        "correct": 995,
+        "majority": 979,
+        "n": 2048,
+        "unknown": 0
+      },
+      "primary_vs_confirmation": {
+        "correct": 1008,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      },
+      "unseen_family": {
+        "correct": 1024,
+        "majority": 1024,
+        "n": 2048,
+        "unknown": 0
+      }
+    }
+  },
+  "rotation": {
+    "async/B0": {
+      "actions_changed": 0,
+      "base": 92,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 92
+    },
+    "async/B0m": {
+      "actions_changed": 0,
+      "base": 64,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 64
+    },
+    "async/B1": {
+      "actions_changed": 0,
+      "base": 64,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 64
+    },
+    "async/B2": {
+      "actions_changed": 0,
+      "base": 155,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 155
+    },
+    "async/B3": {
+      "actions_changed": 56,
+      "base": 114,
+      "n": 240,
+      "outcome_changed": 35,
+      "permuted": 117
+    },
+    "async/B4": {
+      "actions_changed": 74,
+      "base": 124,
+      "n": 240,
+      "outcome_changed": 54,
+      "permuted": 124
+    },
+    "async/B4p": {
+      "actions_changed": 93,
+      "base": 121,
+      "n": 240,
+      "outcome_changed": 50,
+      "permuted": 115
+    },
+    "async/B5": {
+      "actions_changed": 0,
+      "base": 150,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 150
+    },
+    "async/B6": {
+      "actions_changed": 0,
+      "base": 175,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 175
+    },
+    "async/C0": {
+      "actions_changed": 0,
+      "base": 130,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 130
+    },
+    "async/C1": {
+      "actions_changed": 0,
+      "base": 135,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 135
+    },
+    "async/clear": {
+      "actions_changed": 0,
+      "base": 64,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 64
+    },
+    "async/frozen": {
+      "actions_changed": 0,
+      "base": 64,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 64
+    },
+    "async/lru": {
+      "actions_changed": 0,
+      "base": 130,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 130
+    },
+    "async/noclash": {
+      "actions_changed": 0,
+      "base": 139,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 139
+    },
+    "async/nopred": {
+      "actions_changed": 0,
+      "base": 135,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 135
+    },
+    "async/random": {
+      "actions_changed": 0,
+      "base": 126,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 126
+    },
+    "async/shuffle": {
+      "actions_changed": 0,
+      "base": 68,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 68
+    },
+    "resource/B0": {
+      "actions_changed": 0,
+      "base": 90,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 90
+    },
+    "resource/B0m": {
+      "actions_changed": 0,
+      "base": 164,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 164
+    },
+    "resource/B1": {
+      "actions_changed": 0,
+      "base": 164,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 164
+    },
+    "resource/B2": {
+      "actions_changed": 0,
+      "base": 235,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 235
+    },
+    "resource/B3": {
+      "actions_changed": 67,
+      "base": 119,
+      "n": 240,
+      "outcome_changed": 36,
+      "permuted": 113
+    },
+    "resource/B4": {
+      "actions_changed": 95,
+      "base": 108,
+      "n": 240,
+      "outcome_changed": 55,
+      "permuted": 101
+    },
+    "resource/B4p": {
+      "actions_changed": 92,
+      "base": 104,
+      "n": 240,
+      "outcome_changed": 51,
+      "permuted": 117
+    },
+    "resource/B5": {
+      "actions_changed": 0,
+      "base": 235,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 235
+    },
+    "resource/B6": {
+      "actions_changed": 0,
+      "base": 240,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 240
+    },
+    "resource/C0": {
+      "actions_changed": 0,
+      "base": 124,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 124
+    },
+    "resource/C1": {
+      "actions_changed": 0,
+      "base": 160,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 160
+    },
+    "resource/clear": {
+      "actions_changed": 0,
+      "base": 164,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 164
+    },
+    "resource/frozen": {
+      "actions_changed": 0,
+      "base": 164,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 164
+    },
+    "resource/lru": {
+      "actions_changed": 0,
+      "base": 124,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 124
+    },
+    "resource/noclash": {
+      "actions_changed": 0,
+      "base": 164,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 164
+    },
+    "resource/nopred": {
+      "actions_changed": 0,
+      "base": 125,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 125
+    },
+    "resource/random": {
+      "actions_changed": 0,
+      "base": 124,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 124
+    },
+    "resource/shuffle": {
+      "actions_changed": 0,
+      "base": 119,
+      "n": 240,
+      "outcome_changed": 0,
+      "permuted": 119
+    }
+  },
+  "swaps": {
+    "B0": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 640,
+      "twins_flips": 0,
+      "twins_n": 1280,
+      "twins_swapped": 640
+    },
+    "B0m": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 640,
+      "twins_flips": 0,
+      "twins_n": 1280,
+      "twins_swapped": 640
+    },
+    "B1": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 640,
+      "twins_flips": 0,
+      "twins_n": 1280,
+      "twins_swapped": 640
+    },
+    "B2": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 1280,
+      "twins_flips": 1280,
+      "twins_n": 1280,
+      "twins_swapped": 0
+    },
+    "B3": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 656,
+      "twins_flips": 180,
+      "twins_n": 1280,
+      "twins_swapped": 624
+    },
+    "B4": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 695,
+      "twins_flips": 178,
+      "twins_n": 1280,
+      "twins_swapped": 585
+    },
+    "B4p": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 726,
+      "twins_flips": 216,
+      "twins_n": 1280,
+      "twins_swapped": 554
+    },
+    "B5": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 1280,
+      "twins_flips": 1280,
+      "twins_n": 1280,
+      "twins_swapped": 0
+    },
+    "B6": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 1280,
+      "twins_flips": 1280,
+      "twins_n": 1280,
+      "twins_swapped": 0
+    },
+    "C0": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 695,
+      "twins_flips": 110,
+      "twins_n": 1280,
+      "twins_swapped": 585
+    },
+    "C1": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 950,
+      "twins_flips": 620,
+      "twins_n": 1280,
+      "twins_swapped": 330
+    },
+    "clear": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 640,
+      "twins_flips": 0,
+      "twins_n": 1280,
+      "twins_swapped": 640
+    },
+    "frozen": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 640,
+      "twins_flips": 0,
+      "twins_n": 1280,
+      "twins_swapped": 640
+    },
+    "lru": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 645,
+      "twins_flips": 10,
+      "twins_n": 1280,
+      "twins_swapped": 635
+    },
+    "noclash": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 950,
+      "twins_flips": 620,
+      "twins_n": 1280,
+      "twins_swapped": 330
+    },
+    "nopred": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 650,
+      "twins_flips": 20,
+      "twins_n": 1280,
+      "twins_swapped": 630
+    },
+    "random": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 725,
+      "twins_flips": 170,
+      "twins_n": 1280,
+      "twins_swapped": 555
+    },
+    "shuffle": {
+      "ambiguous_base": 640,
+      "ambiguous_flips": 0,
+      "ambiguous_n": 1280,
+      "ambiguous_swapped": 640,
+      "twins_base": 617,
+      "twins_flips": 74,
+      "twins_n": 1280,
+      "twins_swapped": 663
+    }
+  },
+  "validated_frames": {
+    "1": 65536,
+    "6": 12800
+  }
+}

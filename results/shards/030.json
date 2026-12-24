@@ -1,0 +1,20 @@
+{
+  "equal": [
+    "python",
+    "c99",
+    "wasm"
+  ],
+  "freeze": "285a2cca25ba4f6d2be33ece8a1f645ccd1f9d1caae90e33d4cfc1a18c0c282c",
+  "gzip": "38ba1147f76cd6ef846ce4a4385df4ee0a490553830a249b6207ccc4fbe6de21",
+  "model_root": "af85e24bcbfd50002c77a87843f72d4ef49010c192d817a287f001e39ebd1ae2",
+  "n": 11520,
+  "native": "1359cfaab01522571191794ad8999fb345fe46a9e6544d85f2cdd236ec4cee60",
+  "oracle_successes": 128,
+  "peak_process_bytes": 48041984,
+  "raw": "76c494285d5e29dded8124da976df0782a1771dfbe9b937f5d69179c7be2bfbc",
+  "roster": "85cb3291e2301527961c2e995ca7a94344c999c213ab9c002f18285c9168ad1a",
+  "seconds": 6.9895451000047615,
+  "shard": 30,
+  "steps": 207360,
+  "trace": "84217a6e37f047d0025f37ae3f3dc3dcdcb2b2b901eaefe6b20ec67d1087554a"
+}

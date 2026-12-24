@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERN · Predictive memory lab</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 48 48" role="img" aria-label="Lantern"><rect width="48" height="48" rx="12" fill="#183c35"/><g fill="none" stroke="#ffc760" stroke-width="2.5" stroke-linecap="round"><path d="M14 16h20m-20 0 5-5h10l5 5m-18 0 2 18h12l2-18M15 36h18"/><path d="m24 21-3 5 3 4 3-4Z" fill="#ffc760"/></g></svg>
+      <div><b>LANTERN</b><span>SONAPSE × SUPERMIX</span></div>
+    </div>
+    <div class="tools">
+      <span id="status" class="mode" role="status">Starting…</span>
+      <button id="challenge">60 s challenge</button>
+      <button id="export" aria-label="Export replay as JSON"><svg viewBox="0 0 18 18"><path d="M9 2v9m-4-4 4 4 4-4M3 11v4h12v-4"/></svg>Export</button>
+    </div>
+  </header>
+  <noscript>Enable JavaScript and WebAssembly to run both controllers locally.</noscript>
+  <div id="error" role="alert" hidden></div>
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Predictive memory lab</div>
+      <h1>Which signal survives the delay?</h1>
+      <p>Follow two controllers through the same mission. Their choices can change what happens next.</p>
+    </div>
+    <div class="cap"><b>6,144 B</b>controller limit</div>
+  </section>
+  <div class="panel">
+    <section class="toolbar" aria-label="Mission setup and playback">
+      <div class="fields">
+        <label>Mission<select id="family">
+          <optgroup label="Development">
+            <option value="fork">Memory fork</option>
+            <option value="switch" selected>Rule switch</option>
+            <option value="sensor">Sensor link</option>
+            <option value="binding">Sequence lock</option>
+          </optgroup>
+          <optgroup label="Unseen mechanisms · practice">
+            <option value="resource">Resource gate</option>
+            <option value="async">Delayed requests</option>
+          </optgroup>
+        </select></label>
+        <label>Conditions<select id="mode">
+          <option value="mixed">Mixed noise</option>
+          <option value="clean">Clean</option>
+          <option value="burst">Burst noise</option>
+        </select></label>
+        <label>Seed<select id="seed"></select></label>
+      </div>
+      <div class="actions">
+        <button id="reset" title="Reset mission"><svg viewBox="0 0 18 18"><path d="M3 3v5h5M3 8a6.2 6.2 0 1 1 1 5"/></svg>Reset</button>
+        <button id="step"><svg viewBox="0 0 18 18"><path d="M4 3v12l8-6ZM15 3v12"/></svg>Step</button>
+        <button class="primary" id="play">Run</button>
+        <select id="speed" aria-label="Playback speed"><option value="1400">½×</option><option value="700" selected>1×</option><option value="280">2.5×</option></select>
+      </div>
+    </section>
+    <section class="brief"><span class="badge" id="split"></span><p id="goal"></p></section>
+  </div>
+  <div class="duo" id="cards"></div>
+  <section class="panel history">
+    <div class="titlebar"><h2>Observation stream</h2><span class="clock" id="tick"></span></div>
+    <div class="track" id="track"></div>
+    <div class="legend">
+      <span>Each cell shows the object and its vote. An outline marks a choice. Select any visited tick to review it.</span>
+      <button id="latest" hidden>Return to latest</button>
+    </div>
+  </section>
+  <details class="panel provenance">
+    <summary>How to read this experiment</summary>
+    <div class="notes">
+      <p>Three sensors vote for − or + on objects A–D. A dot means no reading. WAIT is mandatory outside choice ticks. Reward arrives after a command and may be delayed. In the memory rows, left bars show negative evidence and right bars show positive evidence. A conflict means a new nonzero majority opposes the prior stored sign.</p>
+      <p>LANTERN stores at most three addressed objects. Age counts ticks since a write and priority influences replacement. The comparator was selected on development validation. It summarizes votes per object and remembers two recent events. Both models use training seed 113. The byte totals cover the native controller, including its working storage. The browser and simulator use additional memory.</p>
+      <p>Live mode runs both WebAssembly controllers locally. Every legal branch is available in the embedded mission bank. Each policy receives eight observation bytes per tick. Review mode reads the current run’s stored trace. The practice seeds are separate from the research rosters. These runs are demonstrations, not replication.</p>
+      <p id="source"></p>
+    </div>
+  </details>
+  <footer>Internal practice bank · Synthetic tasks · No network requests or uploads</footer>
+</main>
+<dialog id="peer" aria-labelledby="peer-title">
+  <div class="titlebar"><div class="eyebrow">Peer challenge</div><span class="clock" id="countdown">60 s</span></div>
+  <h2 id="peer-title">Can you beat both controllers?</h2>
+  <p id="peer-goal"></p>
+  <div id="peer-body"></div>
+  <div class="actions">
+    <button id="exit">Close</button>
+    <button id="begin" class="primary">Start 60 seconds</button>
+    <button id="minus" hidden>Choose −</button><button id="plus" hidden>Choose +</button>
+    <button id="peer-export" hidden>Export challenge</button>
+  </div>
+</dialog>
+<script id="bank" type="application/json">{{bank}}</script>
+<script>{{engine.js}}</script>
+<script>{{app.js}}</script>
+</body>
+</html>
