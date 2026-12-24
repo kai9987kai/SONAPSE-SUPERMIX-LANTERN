@@ -1,0 +1,6 @@
+* text=auto eol=lf
+BRIEF.md -text
+*.bin binary
+*.wasm binary
+*.gz binary
+*.npz binary
