@@ -1,0 +1,57 @@
+{
+  "all_90_models": "af85e24bcbfd50002c77a87843f72d4ef49010c192d817a287f001e39ebd1ae2",
+  "all_shard_traces": "600262734bb5bd055e405f3431f6b4770c1653ff25a3071d789f7134d345ea83",
+  "archive_test_commit": "995bc226349edbfe4ca298e047c22fbbba69c2f3",
+  "browser": "Chromium 159.0.8154.6",
+  "browser_checks": [
+    "desktop 1440x1000",
+    "mobile 390x844",
+    "offline, no external requests",
+    "replay and challenge exports vs Python",
+    "challenge timer and reset"
+  ],
+  "browser_engine_runs": 1152,
+  "browser_engine_ticks": 20736,
+  "clean_archive_full_seconds": 102.9,
+  "cpu": "Snapdragon X Plus 8-core at 3.30 GHz",
+  "date": "2026-12-24",
+  "files": {
+    "manifests/freeze.json": "285a2cca25ba4f6d2be33ece8a1f645ccd1f9d1caae90e33d4cfc1a18c0c282c",
+    "native/portable.wasm": "5d6c69bde7fd766f4dc8c86b65958de516c8d446755f8a9549f38addd455953a",
+    "results/development.json": "a12afe498f70336b9c3034a4eddcdaf9c9fe19be98785725be5ff6261cb85946",
+    "results/diagnostics.json": "21a23c2dd64409c0cd9793964dfd87c6e85a8964cfc4725da785024a81a5fe9f",
+    "results/failures.csv": "fb5e12656df57c4d56c2cb084bd2b3c64c4b573dc0be47d2d8f80fb60809e1c0",
+    "results/frontier.csv": "e66f8d1045174305fde95d129f2714fcd0942c73acda9912cff92a652cb63cda",
+    "results/summary.json": "6695d382afbac961cba8e439f2528a250261399a7bc382c815d8726d1c894f9f",
+    "results/table.csv": "30c22164af23affbc071586c05e10882cdb861935eaafa2fdb218e91fae66033",
+    "web/index.html": "e719c84c925fdd89564fc82fd5b9bdb27432281564ae63ab9f5cb1e6688e7643"
+  },
+  "internal_replays": 2,
+  "isolated_replay_seconds": 123.21897600000375,
+  "node": "24.13.1",
+  "original_evaluation_seconds": 123.36941719999595,
+  "os": "Windows-11-10.0.28120-SP0",
+  "packages": {
+    "numpy": "2.4.3",
+    "playwright": "1.65.2",
+    "psutil": "7.2.2",
+    "pytest": "8.4.2",
+    "ziglang": "0.17.1"
+  },
+  "primary_evaluation_max_worker_peak_bytes": 52695040,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "replay_machine_sample": {
+    "installed_visible_bytes": 16756944896,
+    "peak_nonavailable_bytes": 15598272512,
+    "samples_1s": 76
+  },
+  "runs": 538560,
+  "scope": "internal, one physical Windows ARM64 device, x64 emulation",
+  "smoke_seconds": 1.64,
+  "source_receipt": "native/conformance.json",
+  "tasks": 5984,
+  "ticks": 10316160,
+  "training_fit_seconds": 61.69092509998882,
+  "training_peak_process_bytes": 60887040,
+  "verified_shards": 47
+}
