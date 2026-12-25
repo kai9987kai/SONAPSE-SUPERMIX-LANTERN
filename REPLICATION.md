@@ -1,6 +1,6 @@
 # Request for an independent evaluator
 
-The current evidence comes from one device. No evaluator was contacted. After a separately authorized release, please run the following on an independently controlled host and record the archive hash, REVISION, compiler flags, CPU, operating system and commands. Share results only through an authorized channel.
+The current evidence comes from one device. No evaluator was contacted. Please run the following on an independently controlled host and record the archive hash, REVISION, compiler flags, CPU, operating system and commands. Share results only through an authorized channel.
 
 ## Exact rerun
 
@@ -31,4 +31,4 @@ Report paired differences with fits and missions crossed, include cluster counts
 
 ## Release boundary
 
-This project is local. To prepare a package from a clean checkout run `python tools/package.py`. Verify the digest, test a clean extraction, and review the scope in LICENSE. The package excludes the supplied brief, git metadata, temporary traces and external dependencies. The checkout history includes the supplied brief, so a future public source release should use reviewed export files and retain the pinned revision record. Publish the reviewed archive, checksum, sources, all fits and both outcomes only to destinations explicitly authorized by their owner. Verify publicly downloadable bytes against the release manifest after any such publication.
+To prepare a package from a clean checkout run `python tools/package.py`. Verify the digest, test a clean extraction, and review the scope in LICENSE. The package excludes the supplied brief, git metadata, temporary traces and external dependencies. Use the v1.0.0 tag for the release. The table in README.md connects the original local freeze IDs to the public history. Verify downloaded bytes against the release manifest before running.

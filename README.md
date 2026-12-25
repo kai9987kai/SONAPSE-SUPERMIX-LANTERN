@@ -2,7 +2,9 @@
 
 **Not supported** · Internal experiment, 24 December 2026. Three slots with learned priority lost to four simple counters and a short buffer. The reference policy is **B5**. All 90 model files, including failed variants, are included.
 
-[Open the standalone lab](web/index.html) · [Research report and failure traces](CLAIMS.md) · [Full result table](results/table.csv) · [Independent evaluation request](REPLICATION.md)
+[Launch the interactive lab](https://huggingface.co/spaces/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [Trained controllers](https://huggingface.co/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [Evaluation dataset](https://huggingface.co/datasets/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [GitHub release](https://github.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN/releases/tag/v1.0.0) · [GitLab](https://gitlab.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN)
+
+[Offline HTML source](web/index.html) · [Research report and failure traces](CLAIMS.md) · [Full result table](results/table.csv) · [Independent evaluation request](REPLICATION.md)
 
 ## Results
 
@@ -78,14 +80,17 @@ The complete shared DLL is 19,456 bytes. WASM is 7,631 bytes with fixed 131,072-
 | [Outcomes](results/table.csv), [frontier](results/frontier.csv), [failures](results/failures.csv) | Every family, fit-aggregated arm, noise stratum, budget, latency, paired differences and causes |
 | [Diagnostics](results/diagnostics.json) and [shards](results/shards) | Swaps, permutation, leakage probes, replayable examples, scores and trace hashes |
 
-## Local history
+## Research and release history
 
-| Stage | Git revision |
-|---|---|
-| Pre-fit protocol and development roster | `c612dd63e58b1710e3a13a95a4d089331fac7ffd` |
-| Models and comparator freeze | `72fd5100655d8db73e3098cbe3a6b4e5344a760d` |
-| Sealed roster and runtime scorer | `71256a4d2a2e9945afaa4ea023a068b0225f31ce` |
-| Statistical implementation and diagnostics | `f3f8093b727e8d6d63261de7d52b7aec5f7e1809` |
-| Results, replay commands and standalone lab | `995bc226349edbfe4ca298e047c22fbbba69c2f3` |
+The frozen receipts retain the original local revision IDs. The public lineage excludes the supplied brief and uses a public commit identity. Each corresponding stage preserves all other file bytes. The final release adds publication links and this mapping.
 
-The freeze SHA-256 is `285a2cca25ba4f6d2be33ece8a1f645ccd1f9d1caae90e33d4cfc1a18c0c282c`. The 90-model dictionary SHA-256 is `af85e24bcbfd50002c77a87843f72d4ef49010c192d817a287f001e39ebd1ae2`. The [verification receipt](results/verification.json) records the exact table, runtime, lab and trace digests. No remote publication. See [license scope](LICENSE) and [replication instructions](REPLICATION.md).
+| Stage | Original research revision | Public revision |
+|---|---|---|
+| Pre-fit protocol and development roster | `c612dd63e58b1710e3a13a95a4d089331fac7ffd` | `654363f4c72a95e6d5619086d7153f3803f6d18d` |
+| Models and comparator freeze | `72fd5100655d8db73e3098cbe3a6b4e5344a760d` | `d5fec2307da1ecd2241b5140e97ade4ed30d8039` |
+| Sealed roster and runtime scorer | `71256a4d2a2e9945afaa4ea023a068b0225f31ce` | `8bdf0e423e856824fe72ddc3b315a8b68b669696` |
+| Statistical implementation and diagnostics | `f3f8093b727e8d6d63261de7d52b7aec5f7e1809` | `cba14bc86fe210e642ae6d6a82d2f2c4ef1a2eff` |
+| Results, replay commands and standalone lab | `995bc226349edbfe4ca298e047c22fbbba69c2f3` | `da4664eb909be04e8db176dcfc0ac559a51c1584` |
+| Reproduction package | `68adb5751d23d2749580fb9dbaace4ded07c6179` | `db41b7ee8c34fe938fb656010081054756cd1fe5` |
+
+The freeze SHA-256 is `285a2cca25ba4f6d2be33ece8a1f645ccd1f9d1caae90e33d4cfc1a18c0c282c`. The 90-model dictionary SHA-256 is `af85e24bcbfd50002c77a87843f72d4ef49010c192d817a287f001e39ebd1ae2`. The [verification receipt](results/verification.json) records the exact table, runtime, lab and trace digests. See [license scope](LICENSE) and [replication instructions](REPLICATION.md).
