@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 635,
+    "input": "87cb49da62449e42bd7225540d981984d086ec37548d911f1a6ee767dbc9cb66",
+    "sha256": "8dbcbdf16d9eb67004b0a0b68ce31abb7374a4aef40ae3cdd1689a1911c3848a",
+    "steps": 635
+  },
+  "job": "primary-switchyard-mixed-0768",
+  "raw_bytes": 166400,
+  "scores": "0bcea4c612e0e507f6a8d39bbabc22b138d98f35e103f781f120b430e8af64be",
+  "traces": {
+    "episodes": 41600,
+    "input": "efdd102d47354d17e6a6a95782a4fb384013246bb5d934833424947790260c44",
+    "sha256": "529ecf203c0619e54610f6de2ecef5841ee1df83afdc291a65396326ae585bc6",
+    "steps": 1664000
+  },
+  "version": "LNT2-r1"
+}

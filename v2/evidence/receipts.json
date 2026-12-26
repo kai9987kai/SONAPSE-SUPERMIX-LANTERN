@@ -1,0 +1,914 @@
+{
+  "confirmation-switchyard-mixed-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "e1d2bbc33a79db422d97cb623a164b13e3c484c848bb218fdb2efa20ae1d5973",
+      "sha256": "c620fa256b88c8894cdd0663a6cc4b492f7c90ed6a5af5ac7b2265e874c4b451",
+      "steps": 640
+    },
+    "job": "confirmation-switchyard-mixed-0000",
+    "raw_bytes": 166400,
+    "scores": "2abeb66a2e121a0e34a951b51bf390f6d4eafbef0393e303ab0e8094a8112305",
+    "traces": {
+      "episodes": 41600,
+      "input": "0872b23d6bec5a117fc415e8305a1f152ce5a2a653418e87c0f4470c5c1d8e20",
+      "sha256": "0aac04d8f90c5d55c04cb6e0d28fbce37caa1604ae0df6e0735075e968c6278e",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0128": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "3e258f329c5d85a35915ea03bd4a2be75ddfe6b3431c5ec771ef4a98a1b07f31",
+      "sha256": "4828de647f1b660c1d3f78c19469d37a300c07b725936ad954d5b2a49ddb6cb0",
+      "steps": 640
+    },
+    "job": "confirmation-switchyard-mixed-0128",
+    "raw_bytes": 166400,
+    "scores": "35d752d8acea42cd20a6e735500bee7db2fd2a1bd85d3f8c9d62a8e6aa6b0e05",
+    "traces": {
+      "episodes": 41600,
+      "input": "ce4051ee828ff2f42798b84fa9364fee147e914bb4595d3aaa2a539385c555a9",
+      "sha256": "9fb204aa1645bc6107e4a1159a302486a2aa4b7db5afd284a281c83a1b694f21",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0256": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "a77bf6af7666f9b2519a0359cbfe0511073e3a54b61a686ad30cb397999ea1cc",
+      "sha256": "70d1335f9c7e493443658bde0a76f2bc5c5d49768eae91b744c846b85e2a2a33",
+      "steps": 640
+    },
+    "job": "confirmation-switchyard-mixed-0256",
+    "raw_bytes": 166400,
+    "scores": "9e381293dfbb0a23cc05dfd5053e9593885f4609ba47a1c24a45dc7811d2d848",
+    "traces": {
+      "episodes": 41600,
+      "input": "4f9bf78d4dafa236713079db09377279a0616c0f824c3b3ac3b069cb6dded52f",
+      "sha256": "e3a251585f5575333d069adfc9f1b1467e47c71e667c7de20c10467de67eaf13",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0384": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "93696a25caa07be573c1545319b6911491fec7c444db2ac9ec9ccebec37881a8",
+      "sha256": "a8b2c66d40144d1076e8a4706cb064e456ef20fd9b439beb123d34833cdea65a",
+      "steps": 640
+    },
+    "job": "confirmation-switchyard-mixed-0384",
+    "raw_bytes": 166400,
+    "scores": "24a4cc1302627d7f0935fbcf4b39bb59117e700af47b1a742b3ec73cae8a02dc",
+    "traces": {
+      "episodes": 41600,
+      "input": "1951f7a8639acc383b683bd0b449900e7a29e93a06abd69940524356b3cde669",
+      "sha256": "c4e1aad35da16af6cb9530c8c98b04921b0694abd43285beae7fe0f9dbf2be4d",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0512": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "2b8cc43e535bfc3bbf28083bab499b766eb045d3d5c917be20a59bbcc8b9da89",
+      "sha256": "3df5a0e911afb3247b3789411e1d1b567ef4bf1ab87c1de3ee2331f7c11b9149",
+      "steps": 640
+    },
+    "job": "confirmation-switchyard-mixed-0512",
+    "raw_bytes": 166400,
+    "scores": "ed2d05a54538c41c0544306aec0f50007ad1a32f8843297f40283631d356a431",
+    "traces": {
+      "episodes": 41600,
+      "input": "4bfef378a0a8ec07bc86c624484a4527ac3bddc1ab6ae984f4315e6ed93a86ea",
+      "sha256": "0534eb158e7c2f9feae70261521f647585fc4f4de2fc1689a6dca3c22319c0f3",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0640": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "97361f8749edaf329e29d7036bb9446c405d122a17bacf082ad2c0da50ba318c",
+      "sha256": "99ea9645fc2a10f8c85659d895aa4cb55bac4ff5ddc4dbf92813dd2b47bbd37a",
+      "steps": 635
+    },
+    "job": "confirmation-switchyard-mixed-0640",
+    "raw_bytes": 166400,
+    "scores": "d942f8bd99cb91c1ebb6feac53e48fa3481ddd00ec99aa28815b659ea92a7572",
+    "traces": {
+      "episodes": 41600,
+      "input": "3b472745b75db451efccc56205ce18dff8275f8a4d4f31909349d8eabe330810",
+      "sha256": "48d8a5beb613d82f6dd5e007a70889823559155a6800af40b86ed312da56b46e",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0768": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "9722112c19351e852f85c6fe09da936811bad89dab44c959f7a2318ad35ad5e1",
+      "sha256": "30c9c319b2fdbb772dc57661342a4af34bdf4f7e89157b47710925be0f6b3906",
+      "steps": 635
+    },
+    "job": "confirmation-switchyard-mixed-0768",
+    "raw_bytes": 166400,
+    "scores": "eb24c3268fa993f8d9142d923c0bcc754c1f7f9a46cbd776c1f375adf59bc82e",
+    "traces": {
+      "episodes": 41600,
+      "input": "d9b64b50919a608228373a5dfb477459cced84b1b7f0272ab72d933a16e1658f",
+      "sha256": "b61d339ac08d352dd2a0ce1d0657b3869a707f0d7a5938673441a5ff3cd030d1",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-switchyard-mixed-0896": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "658e93d79016686a38bff0a60dffe074b0735cf11605706eb60a7c5a9d0004f7",
+      "sha256": "e3fcc0d56276cc5b389c774f42d4056db92e2f8ac0db40f415d01f7d7dea246c",
+      "steps": 640
+    },
+    "job": "confirmation-switchyard-mixed-0896",
+    "raw_bytes": 166400,
+    "scores": "a42c2ad310887d45f74eb4197388b478aa08f66f70534dbf192e5534a4176615",
+    "traces": {
+      "episodes": 41600,
+      "input": "947dfc644847b0d3679db5a77492743f7d5a92bc0ae68a2b521885155773764d",
+      "sha256": "9c6cccac36bd6f669c3f70c0b4f1070b16a00d124723d4cc6ab1230b10e84aca",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "ee7729dab726a1444f9bcb08b5f8e39940f27541653f0e99feb45bbe3b31a30b",
+      "sha256": "5c49b0e4ab1c22d4e57b36ec4d9dfd7fd477a72b46cdac26f6f96840ab3e896e",
+      "steps": 640
+    },
+    "job": "confirmation-turntable-mixed-0000",
+    "raw_bytes": 166400,
+    "scores": "d4a9e8513546b165c6be05a09ff95b261eaa1a90611ae0dfe682c4a6c08ffc63",
+    "traces": {
+      "episodes": 41600,
+      "input": "67de677ff8d0ef7a880c1b4fc595ec55089974e02911dc2fe5456fe6e495dcca",
+      "sha256": "203aaf6da005544bc73084456b391e9b4eee7fffc11d08337d624fd8525f8f99",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0128": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "32e1fb4d66655c1b820bfc98fbb712f760783566424ca1fa4711db6afb6ca6b7",
+      "sha256": "407bb7100c86ff207ac57e688669593f7db5c7f04b095e83f59c4b23777bf642",
+      "steps": 640
+    },
+    "job": "confirmation-turntable-mixed-0128",
+    "raw_bytes": 166400,
+    "scores": "26332793b71963f9cb320ee2b9709117e22c038e8b7d9ed6b27be280d9e92dea",
+    "traces": {
+      "episodes": 41600,
+      "input": "f946bc5fc6d85dc45387483c454df2b20688f7d575e3e2b011d45260e90ff0cf",
+      "sha256": "0e4273c9a29ed9a68f82a0f67470b673e8300a7095c7ed58d29a1b829af37b7c",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0256": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "20860ddcbe386550f82eae631c2f204a51f6bb2f1deedfbc5d549186d7c608f5",
+      "sha256": "437ec25cf1869588a7051061a8991b67e4a4c01a10b3da08c9ae7a09b7855c91",
+      "steps": 640
+    },
+    "job": "confirmation-turntable-mixed-0256",
+    "raw_bytes": 166400,
+    "scores": "5c2a4cd7ff951b7af62c09c174b3c9e4bb20e1f0c55bf7e1384b91ea00c0e3a5",
+    "traces": {
+      "episodes": 41600,
+      "input": "9b4ba7a98b2cd198af083cd291f34fea94c2fba26f4c61fcb2e2d90cce969b8c",
+      "sha256": "55a6a694f629224866000dbcc1d61d4ddd7c8a9ad0db2f3c8ff9465ebccf478c",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0384": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "9d2b68fedafa11dd1584ee05f890c8904045caed9a3879a64e471fb9e568bce2",
+      "sha256": "9e981bc1c5fb71a0609cc60f6e062f054e572923ae349b1ac837e58ce30478da",
+      "steps": 640
+    },
+    "job": "confirmation-turntable-mixed-0384",
+    "raw_bytes": 166400,
+    "scores": "a6364f249c5f482818b423a8046afb79bbaafd929cd0cbe929aebf6a56b4b278",
+    "traces": {
+      "episodes": 41600,
+      "input": "f08e3ca3758095af02454a1f72beaca4946acb79e328c8c9c08fe0d8fb7754bf",
+      "sha256": "c9d3a855953bc241d79022c929ca0aa04361b9ef0d15515e962b73bc3cfd13d1",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0512": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "c2d37a09a529a294c2ba553c0c52253b502e4e62e2a053c569aa80ffa364a7eb",
+      "sha256": "ada84c33ce0b676df03594afc09d02cd59728f7505fc55a48a94b7069dbd1f1a",
+      "steps": 635
+    },
+    "job": "confirmation-turntable-mixed-0512",
+    "raw_bytes": 166400,
+    "scores": "63032c99afa2d635e4bc87177bae8bfe2e18a05e27a4c70015c393cd0a4c3edb",
+    "traces": {
+      "episodes": 41600,
+      "input": "6ad7f0503ade97687027967cbc32c8b4797b60f87fbb42d2c04115321757736b",
+      "sha256": "cb97c9be57fa3692eafcecb7c1ddf1299368a420bd86834260126011b5834063",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0640": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "35029dd5b232711c1227b6279e5b7c1507c0dd40522c6245f97af8cb5f33e910",
+      "sha256": "437731a990079a4fb1827b2fe95fa20f9154bf0137b2ad9a8dfa5bdec10539b9",
+      "steps": 640
+    },
+    "job": "confirmation-turntable-mixed-0640",
+    "raw_bytes": 166400,
+    "scores": "5c5612357410132bc376188c1ba23957d098f6646b81482e118cc98aafc3b455",
+    "traces": {
+      "episodes": 41600,
+      "input": "a8cad927b4f089d568697179ed48ec7b16c3a615b42f3ab1fec29bbed1bc4587",
+      "sha256": "e4fca90dd924630e4a71c1badeb5a2aaec0f305a067b25667cd1bc051d09d067",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0768": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "e7f94a1c98830aeb7afcf8dcae537b126e42242e3b9cc942587dcf8e1b31b738",
+      "sha256": "d1f0e4c3ee66f5ac2db60d11be37a592c4bc1319e6fddd0f2cd265beb4f00d9b",
+      "steps": 640
+    },
+    "job": "confirmation-turntable-mixed-0768",
+    "raw_bytes": 166400,
+    "scores": "46e46683da6619fe742d97671a5aa282a4f50939a2567b55c660f5cebf2f391b",
+    "traces": {
+      "episodes": 41600,
+      "input": "8eaddb3e44bd8bbb3fc38c72b1fe26ee9f999af959923624111b8951f61a79c2",
+      "sha256": "4c7fc1d243292caf16de684eb40770c056b157eb044bbf553e6c39f14b7243b5",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "confirmation-turntable-mixed-0896": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 630,
+      "input": "7ccc5bf25b01ff9e39c7425f9332c69e35d2b5111ee1686b10d4931d836c8da8",
+      "sha256": "01eb9d34016123be08d911a8d71c137c16937479eb8a69a38eb7797d26d9d71e",
+      "steps": 630
+    },
+    "job": "confirmation-turntable-mixed-0896",
+    "raw_bytes": 166400,
+    "scores": "c0b28e815bd5918d2b1f5f5b44fbd7303f0dfe7cdbc315d2e6d1e006fa34f9c7",
+    "traces": {
+      "episodes": 41600,
+      "input": "08a181439d6c254f4a298fccfcfcfd51c0fa8847e2e356015883b8f8fd79399c",
+      "sha256": "da669f4233a8393b1703df04f76b8c9cf05c81af8fec8c3b1956436ea98a4df4",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "752a48f09544d529e5688dc391c4630919c98d217e0400ebeb0b85354a54e667",
+      "sha256": "2abb65926641a0207dd59a347d5040a6ae135772efeffd9829f73b56ad2d3319",
+      "steps": 640
+    },
+    "job": "primary-switchyard-mixed-0000",
+    "raw_bytes": 166400,
+    "scores": "cf90f5cc6cc402207e8ea198bfe9d653e59d632eea0d9064e157f0d21eee7e64",
+    "traces": {
+      "episodes": 41600,
+      "input": "7c27506af885059f1c14d7fc3aa2c2801c40829ae8c9923347d38f2a48cab9a2",
+      "sha256": "78ab5bf3c6e7cd053c3eb0c531561697ff16553c9f86a5ce054a776448e466df",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0128": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "bfeaf232fc1c78edbc01d5436e8538cc208778a07c1d23b248f175bf76d93cab",
+      "sha256": "edb6664b908703412d7aceeec4efa5d176d5111836d842c1b4aa361e780f2254",
+      "steps": 635
+    },
+    "job": "primary-switchyard-mixed-0128",
+    "raw_bytes": 166400,
+    "scores": "b95b93dd7fd7c3fe31f7d6b0762d9299c7ab2770250eca7a7eb8459b323a27e3",
+    "traces": {
+      "episodes": 41600,
+      "input": "a12a206f29d8f6a269f73331cbcbc698073a6d309fb93678e4c71fe55bf2e6fa",
+      "sha256": "98bd057d5ab5c58d5f0a25dc2c08d30dfdae0aca9966375d86d09d8a1597e188",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0256": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "c7388f3d813a1b853db303d65e29b4b5a97ba5f14096de48339175cde8ef22a4",
+      "sha256": "27251593b003bb5991268efd993ea74d1870909186d9dce1275c3c547bdc3b33",
+      "steps": 640
+    },
+    "job": "primary-switchyard-mixed-0256",
+    "raw_bytes": 166400,
+    "scores": "c46b3d66c7a3e000ed57a3b5b624b8a5984ab30e799595252b444fa790b84301",
+    "traces": {
+      "episodes": 41600,
+      "input": "c7db978f1dca9f049ebb908866822f354a5b18bf8e06467f9adbbcf1491e55ce",
+      "sha256": "eaef79d4b9d03d84d58fb1055d323fc728f4232a128d89fb51dffffcb9eb070c",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0384": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "b858208704d6a3de5fbefa5c3b27d521386c7af4813f2288d3bd7d31f8d20942",
+      "sha256": "ea2261ba8948ff65eff7c8866da851295626ce761ad63425706385e8bfb868e4",
+      "steps": 640
+    },
+    "job": "primary-switchyard-mixed-0384",
+    "raw_bytes": 166400,
+    "scores": "ae2422399e73a6ee977077b534b7f6e3516307ed283115a5ee351c948f2c4757",
+    "traces": {
+      "episodes": 41600,
+      "input": "fcc4aeb4f1c3541c6a4193854a25b35ca1c7a7432d4a65a3a7d3e159207357bf",
+      "sha256": "890173a6019d9c793cf8c387e0ee4387a6aec78a144f91fbdd4a851ef72a2bc9",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0512": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "e663b03d2450c4d96c8710cb7006fb7e40086d3bc673196a923a906e6ab40dea",
+      "sha256": "96a338b236597e572423f8b2fe0546688ba36fe0bd29e1f8c1da0fd2091e8a40",
+      "steps": 635
+    },
+    "job": "primary-switchyard-mixed-0512",
+    "raw_bytes": 166400,
+    "scores": "baf07aaafd6421128a0341bf36d88b9bcbed8823d5cf7e6a146ae4aa82b15a87",
+    "traces": {
+      "episodes": 41600,
+      "input": "5e0ef7c060be290ed67c9a04d20888c9b445558fbcf532ce15a64d24a7459889",
+      "sha256": "2cd3b71b7ffa7865e031f5c367bfdbc397e5e2aba56f81c3ad6f6fb78cd9c00d",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0640": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "8aa5ad99bb6360efa3f7508d4f48c1cd0ba85f8440ee852835e520d8f4843586",
+      "sha256": "6bc3d77841d6caae1c33b908623b860c5a888f22a6d1be7e9743c12bf06f14ad",
+      "steps": 640
+    },
+    "job": "primary-switchyard-mixed-0640",
+    "raw_bytes": 166400,
+    "scores": "b2363dd11174771fa3f952149a184692ddcd548bbfe232663b8ac16cb8330b88",
+    "traces": {
+      "episodes": 41600,
+      "input": "34cb948023fc7e6cf2ca25025597353cd4665a59aa6db5a7a809a2cbc67123a8",
+      "sha256": "6053d569ba7872f00ac965fada8e112698c0c8292d872133b7d897e494be5330",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0768": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "87cb49da62449e42bd7225540d981984d086ec37548d911f1a6ee767dbc9cb66",
+      "sha256": "8dbcbdf16d9eb67004b0a0b68ce31abb7374a4aef40ae3cdd1689a1911c3848a",
+      "steps": 635
+    },
+    "job": "primary-switchyard-mixed-0768",
+    "raw_bytes": 166400,
+    "scores": "0bcea4c612e0e507f6a8d39bbabc22b138d98f35e103f781f120b430e8af64be",
+    "traces": {
+      "episodes": 41600,
+      "input": "efdd102d47354d17e6a6a95782a4fb384013246bb5d934833424947790260c44",
+      "sha256": "529ecf203c0619e54610f6de2ecef5841ee1df83afdc291a65396326ae585bc6",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-switchyard-mixed-0896": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "381e950a4d3b8503744967759c43a2ece4661c8b9e148f9e41c6d8c6a214809a",
+      "sha256": "1abe73b9dbf231823b139d63b646caf2c1bafcf66549cc123325cc471d943d3f",
+      "steps": 640
+    },
+    "job": "primary-switchyard-mixed-0896",
+    "raw_bytes": 166400,
+    "scores": "47e9d36802027398edcbdfb2859a60309708de74b2769cf04b1ece10b61792a6",
+    "traces": {
+      "episodes": 41600,
+      "input": "8525956d800c43d7d7c863e00848dd245f824949c1e1079131197b20077c7480",
+      "sha256": "c65b9e932aa974c7d1cd7d43c760ea99d5432754708f9a8f52fb4bc8176f866f",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "6ab3a21d11f4dc7d4d0d671897771d66beeb4380499914d3f95c414df59e507f",
+      "sha256": "70f7327d50bb9b2203271d3c96464f26f4aa0fa0293971b395b3ed2058a2552c",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0000",
+    "raw_bytes": 166400,
+    "scores": "b9ae1fa48555b7a9077e7c10aa37bb26bc3d3a4e9c4720a2fc7fb547e5094862",
+    "traces": {
+      "episodes": 41600,
+      "input": "7f5f5a5bd1559538fd53fdf0a5ba4f33c72bba88be365bee6fbb62c5acac097e",
+      "sha256": "10617ba991be718a009a979eb85b09e931c06db0733920c4c62793bdf8c1f061",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0128": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 635,
+      "input": "459ac0beb2a2d1982e29f0f3498e0f4d1230f691563b068f133931fe12857ecb",
+      "sha256": "fd2f689ac996f2fe86e43a7edb57a4daae89788d7677145447d12fb465c2c4cd",
+      "steps": 635
+    },
+    "job": "primary-turntable-mixed-0128",
+    "raw_bytes": 166400,
+    "scores": "a839810a1bafc2143314997f8a565b2ce1976ca837cc18fdfbdb71ab8bec4e29",
+    "traces": {
+      "episodes": 41600,
+      "input": "f0c1b2fd32546f26045a14166e77cf51924e0a9d5e44152059f15ab809d1b985",
+      "sha256": "349c0186420e4c475fb8a68c7c59ec8f6dce4fe8d5633c1dbf9e215cece68211",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0256": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "e3c83b0a8eb562e76e189f67b1523412f7f406ed22d0f250a7dbb99140253b9b",
+      "sha256": "b3fa88c7c620fb8dae7f20b581ebc44ce17bd8f14a3305a2238e52db96e98d87",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0256",
+    "raw_bytes": 166400,
+    "scores": "686f36c49704891142e43ef75fd041768073c5012ee27499484f712c1529e1d5",
+    "traces": {
+      "episodes": 41600,
+      "input": "4ca255654876630543e93020c4c587d1e8fbd6df1177af314118a3ba3c0aa0e4",
+      "sha256": "1a2ec8d72cd5c9b0edd6bd816f511b9ed55ff926c897f640517137a6fc6200d5",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0384": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "30b5d096302daf38646de9668c47e5b453e9531efaf603466a623fde653f412e",
+      "sha256": "828e070dcbd46132e41adbfdf196ed80c1bfd94949c77f11367777c1069c0d76",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0384",
+    "raw_bytes": 166400,
+    "scores": "6246c9b20c933893d40d323e1dac584855bc678e1f2b6f715addac34ba39e1c8",
+    "traces": {
+      "episodes": 41600,
+      "input": "6a25c9c67ba894716c73731019399e332353ff4d43ab02934979240424c357a6",
+      "sha256": "678fe99e76a3677850dd9718111b55ca8d0006b810106bf0f91e8e0bf03c0632",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0512": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "bac40db1f9d418ec56e26ba3296553e8253629a176ff59ecb28d2a9ecbb3372e",
+      "sha256": "1386aedb2460a54f869c1870734207a3c15b596aa666714c5ce70088d30b11da",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0512",
+    "raw_bytes": 166400,
+    "scores": "6e62b68d57d1ba698d91be0dfeed85bc54fc5116f469f551acedcda871b1a15a",
+    "traces": {
+      "episodes": 41600,
+      "input": "3147d52047ac65f5e20eedc826069594f099184e4e8bde94bd8fbdd69ebf2f4e",
+      "sha256": "503d24c142f19210555de394387c691a00295bdaa195bad88d9d2d748eb4f46f",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0640": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "edcb0a2a58b13848147371d461b9eac42b374f1ad77278d72a0ff50132dc709e",
+      "sha256": "90824a9447f7ae8c6980d00d9f8d1defe2e671f71c3e8f3242522f7c20278d3a",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0640",
+    "raw_bytes": 166400,
+    "scores": "967419bc89a3e744cb287376a0834dd05dc7deb343910048018b91286ad2328c",
+    "traces": {
+      "episodes": 41600,
+      "input": "062ef879dca70dd084da83591511779f84ad99a17c44437beaa76666728a8985",
+      "sha256": "d9ef6de5cad020e4c64b3db76e82642f1da8481c0abb2299ab25a1e2a733c7aa",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0768": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "bd795f39f9f5eaf6fe7fbde22dff0494f660a8ff97707598e21e0afed1fdb39d",
+      "sha256": "77228e72a6e3514a61eaaaf7fa53578f6b75b2bbdd0e7773e161c35583f7a208",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0768",
+    "raw_bytes": 166400,
+    "scores": "ded6d75e783ff6f39892e42146cdf99a4514b8ec10159d0f34b9a2065c01f99a",
+    "traces": {
+      "episodes": 41600,
+      "input": "5e288dfe0be0e53be284d6c993926d1ffe283f42e9c9b62a176e2e00ceb0df6e",
+      "sha256": "36c343ff63ec095fd4e3ad1c95dda5dac88145eeb05e4a8c6a75264e3a1d25ec",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "primary-turntable-mixed-0896": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 640,
+      "input": "0aec99e01b13157f559324bb523cc3d057e1c391686689e5c3960f4c6d68a701",
+      "sha256": "a9919300b1628db109145deac545ecbd47c5dfb88863ece6090300bdc0cd97f5",
+      "steps": 640
+    },
+    "job": "primary-turntable-mixed-0896",
+    "raw_bytes": 166400,
+    "scores": "2e017c8692b0a162976f411cbae3b72569918691b4d7650ae020cbe381914c58",
+    "traces": {
+      "episodes": 41600,
+      "input": "71c4eefd0a744d7165ed2f91a2006bede6f5d14f7475fee85105418ba2d39fa6",
+      "sha256": "b7a1753496222d19c2f293658dd7916ca126f5a47bc793d5e1ca22a14420581e",
+      "steps": 1664000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-blackout-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "fe46935c3a54c98c0ff4a74be0a164ccd5b7ca12ff826426546299050df355d9",
+      "sha256": "2a6340e2c9376f52084bfc49f89403ffb982909666996c663324cf0bb4775e5e",
+      "steps": 320
+    },
+    "job": "stress-switchyard-blackout-0000",
+    "raw_bytes": 83200,
+    "scores": "37838dfd527eff53f6030e993d301f591458823c4dab86dc5fbcb2693b296073",
+    "traces": {
+      "episodes": 20800,
+      "input": "7d9d14bcaf7753e7649a9c7fdb22e109d44b972b1cd20f2ac3965f656d2d9135",
+      "sha256": "03e33f65442cbf265cfbe6f3dd982538dfc1d7dad158ff82191a57c0b0756065",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-burst-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "5feaf211a11387d6d4ddd1a5533bb16a6c3b880e44a2350312182742fd9b429e",
+      "sha256": "16c55b6a0e6e2c200241220a1e0eb0e895cce498df5e71cd7aa4fc2604fa8116",
+      "steps": 320
+    },
+    "job": "stress-switchyard-burst-0000",
+    "raw_bytes": 83200,
+    "scores": "a6a36a5e2b0300055e734b6890dc18ca7e27ab6465d6cdd17c516f6c4b93a060",
+    "traces": {
+      "episodes": 20800,
+      "input": "3b7899dbc2207c51ad0e81897a3ff56cd287c59fdcf7b2ea3276d6806647c9cf",
+      "sha256": "00f995fbe64e201b5e87a4a81053bdff86a7a180850821bdd9f9ef637c9af4d3",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-clean-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "f0ab50891888f651088e559b6426cc8a14c955a90c379b5449c9b53847b75c0d",
+      "sha256": "ce00a36f518c32fd7affd037f9681e4aad1159bf3a9e5cc44276dd97c79cb620",
+      "steps": 320
+    },
+    "job": "stress-switchyard-clean-0000",
+    "raw_bytes": 83200,
+    "scores": "060d22d501f8283f8dbb927108af833f9d5f2aa2b4a29f1102598b7f49a3e751",
+    "traces": {
+      "episodes": 20800,
+      "input": "a4e2459740be03dc93ef3b8e3316e5418a01165433e356786d0ad17c43330c3a",
+      "sha256": "88ed1a8aa29eb7f3daebcf185135979e7a17c7c8388f4266c411fcbc5cc16d4f",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-invert-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "fe46935c3a54c98c0ff4a74be0a164ccd5b7ca12ff826426546299050df355d9",
+      "sha256": "2a6340e2c9376f52084bfc49f89403ffb982909666996c663324cf0bb4775e5e",
+      "steps": 320
+    },
+    "job": "stress-switchyard-invert-0000",
+    "raw_bytes": 83200,
+    "scores": "76429bf63fbe1e5ed7b6abb4211d4218676c0d1cec1635fb95225b49a8e7cf9a",
+    "traces": {
+      "episodes": 20800,
+      "input": "d237797e7754ede0af9a4ed7149c94e73d4c513093c072df9041e3a1eca3a244",
+      "sha256": "01d19b2f5640c48090403b46ff92b81d6cd5d7dbb268dedd2037cf8bfb64a2e1",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-mixed-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "fe46935c3a54c98c0ff4a74be0a164ccd5b7ca12ff826426546299050df355d9",
+      "sha256": "2a6340e2c9376f52084bfc49f89403ffb982909666996c663324cf0bb4775e5e",
+      "steps": 320
+    },
+    "job": "stress-switchyard-mixed-0000",
+    "raw_bytes": 83200,
+    "scores": "d97592d6eb5c2d2c1739065dc634fab1ec0adb3fd96d2b0c3817e096eb42aebb",
+    "traces": {
+      "episodes": 20800,
+      "input": "d43d292098a5a4cbb34d0621939a073e40105cd0842a661470daab7ae9192785",
+      "sha256": "b69262dc0dfff59330e532813c29409712704709f4204a0d524dce4a2d569781",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-permuted-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "530f16c58e670ac77014df09a067aa13fc87579712cea771407f754140bdeab7",
+      "sha256": "974881759531a21e9cd05d1c9aea0682e31f95ecb78653d50fb10b1c5feb7bfa",
+      "steps": 320
+    },
+    "job": "stress-switchyard-permuted-0000",
+    "raw_bytes": 83200,
+    "scores": "d97592d6eb5c2d2c1739065dc634fab1ec0adb3fd96d2b0c3817e096eb42aebb",
+    "traces": {
+      "episodes": 20800,
+      "input": "abd0e921a8debc65e61596196e7d2bb7abc9774e9421968f4bf129e93e3e87be",
+      "sha256": "8fe9dd496a5940855fa1d7f8eb4015bad98701764fea9d3ace23b9360de8e16a",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-silent-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 0,
+      "input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "steps": 0
+    },
+    "job": "stress-switchyard-silent-0000",
+    "raw_bytes": 83200,
+    "scores": "b973cbb600507c6ee6b9434a449afe8319ec1709db41a2cad869dc3394c2a34e",
+    "traces": {
+      "episodes": 20800,
+      "input": "eb7c28fd02066cdd55822e46ae7737bb1225fb150b17a2db84d0d23e299572e3",
+      "sha256": "31da51f8bbeeaa8c7a7e379909ecb76784d4c5454a8c31c9d1de0592e8b2ba51",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-switchyard-volatile-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "6070c0c7f435714c80d15b1cd5f067e7ce1c722d3ce2c609162bdedaab4546a2",
+      "sha256": "aadc4769fa34c1588d07bc9fb4f0b101fba36c82ef7871a8a40cd93a3bc4b1c7",
+      "steps": 320
+    },
+    "job": "stress-switchyard-volatile-0000",
+    "raw_bytes": 83200,
+    "scores": "ab51cc54a87db6aa9e1107dcf0e117861bd395393682f3cd928688087f9cb3f7",
+    "traces": {
+      "episodes": 20800,
+      "input": "c452a672b100bd24d2fddfce78139e8f48b834366d0792e28850d24e37f0186e",
+      "sha256": "19fd7c1ae9483699ac815f97511226bbc81e96ffa6196a2ff01cda10605aaf44",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-blackout-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "e60a64ddb1f31102a493f06933374193b79087cc01946c5e19c5982dc6695f5c",
+      "sha256": "283e09f9651f3de9352a996d4fbd76b8b9e03d8109d00e2bcb0be23510cf7ffe",
+      "steps": 320
+    },
+    "job": "stress-turntable-blackout-0000",
+    "raw_bytes": 83200,
+    "scores": "de78ecdab885083db1121532c400c1d8943efcfa2d1662859382c77d05362cdc",
+    "traces": {
+      "episodes": 20800,
+      "input": "b08b76c1d720efa2879c3a130a80edd120c96f5b4d31ebd7b0e3e3c603d5c826",
+      "sha256": "e9b931af55c2fc53147bffa9d4e6a34fbc5664dbe32bd13a52f69f339afbfa9b",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-burst-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "5cf87fad340ec4f5e29156e8be42bf5f3081f14bd6fd1312f28e2d0944b0bfa9",
+      "sha256": "5ebd0f6352ff66d10eb107f48903a34eef8122312b9eec90ffa44713f9c6ee74",
+      "steps": 320
+    },
+    "job": "stress-turntable-burst-0000",
+    "raw_bytes": 83200,
+    "scores": "f8fca6e0eb950f0212faa37e8747c9e30c851595a2ecc53a002f1c8d4603c646",
+    "traces": {
+      "episodes": 20800,
+      "input": "86d65c60999c53625219e64ba851c018b15e5bb911d47a5d7abb5cd38d68d93e",
+      "sha256": "dbebc5a21948a321b9766d3e8accb983a27c1c9e5f8554610cb3013032d938a0",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-clean-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "7d70e586ad79525adfb4dc908de509973aff454680cf3b6e45d6f3965a03e31b",
+      "sha256": "24db30aed3d1950d6287ae733294af0352345e59e674bd6b7a3c927382423792",
+      "steps": 320
+    },
+    "job": "stress-turntable-clean-0000",
+    "raw_bytes": 83200,
+    "scores": "5890b3768734bbc963f0b4c6895a3c664f4eddad3c6f0375fb96247342d7c399",
+    "traces": {
+      "episodes": 20800,
+      "input": "0616df2d3c8770e5212d674ba27faaab7f501bafee947a3b44a54cebceedea0c",
+      "sha256": "8d6302526f9eb060d8d895c7e04a39ed25c9956049f9a8f831dc660e073820d1",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-invert-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "e60a64ddb1f31102a493f06933374193b79087cc01946c5e19c5982dc6695f5c",
+      "sha256": "283e09f9651f3de9352a996d4fbd76b8b9e03d8109d00e2bcb0be23510cf7ffe",
+      "steps": 320
+    },
+    "job": "stress-turntable-invert-0000",
+    "raw_bytes": 83200,
+    "scores": "b5453df84aef5af5f4af299c8a64f933b549b4a9f070428515ccce2010050495",
+    "traces": {
+      "episodes": 20800,
+      "input": "b6bddc677d59d081143463c34857e412e5fc260eb6a0d00373c4976ad9dd1b6c",
+      "sha256": "ac2fa6fb026bc1e623b2313fbf4ff6545bd08b630c00bccd655ee661585ea0ca",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-mixed-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "e60a64ddb1f31102a493f06933374193b79087cc01946c5e19c5982dc6695f5c",
+      "sha256": "283e09f9651f3de9352a996d4fbd76b8b9e03d8109d00e2bcb0be23510cf7ffe",
+      "steps": 320
+    },
+    "job": "stress-turntable-mixed-0000",
+    "raw_bytes": 83200,
+    "scores": "dc4396d9f7ca24dfd69c383dd6a5a3b51fe68b7d9125aed4ac3dd3c220771fe1",
+    "traces": {
+      "episodes": 20800,
+      "input": "706fd88b0ecfcc823bfdd31d7ea0df5aa306cb51849461bb33efba039bdfdd2c",
+      "sha256": "def6cb327f0949d3d67a37ebfe5b1839a72d43d01ed0f4a4692ab996f00ef220",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-permuted-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "e0219118774b2b36aa070500b3e863d0872e7892ec8a4fc11fe0c9bee68a3dab",
+      "sha256": "cac28d57b3bc6a7cb26a8300c76790ba017c7a6549c43a8adc0ef6121f6b29d5",
+      "steps": 320
+    },
+    "job": "stress-turntable-permuted-0000",
+    "raw_bytes": 83200,
+    "scores": "dc4396d9f7ca24dfd69c383dd6a5a3b51fe68b7d9125aed4ac3dd3c220771fe1",
+    "traces": {
+      "episodes": 20800,
+      "input": "7306e6ab2b6c437ea9b5b2e427bed31291d4f7b94de5e056af8510b051316366",
+      "sha256": "5d78897d2be9c63183182e9312f26196e89d9ecd020d85b7a516395627a29ff6",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-silent-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 0,
+      "input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "steps": 0
+    },
+    "job": "stress-turntable-silent-0000",
+    "raw_bytes": 83200,
+    "scores": "4ee378d09d53c83a5272badff1181793192272a1c605d251e2ddeb4af869b221",
+    "traces": {
+      "episodes": 20800,
+      "input": "8280949be46329b1048635ea93f76abd97840b05ffc8ce387bfbc13783776ff7",
+      "sha256": "3c263c4ec4f96a145bfd0faec3de1d3c98ceea192e36710e863027b0ca208d59",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  },
+  "stress-turntable-volatile-0000": {
+    "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+    "interventions": {
+      "episodes": 320,
+      "input": "f43a5fc97d5f6594018bd06f12c04e8a333dd65c57e6130fc4472ca051726b83",
+      "sha256": "5ba699885d453efa13b1629b6b89cd6801bc4ce3390b0f44d26193fd3ea09416",
+      "steps": 320
+    },
+    "job": "stress-turntable-volatile-0000",
+    "raw_bytes": 83200,
+    "scores": "241b9a9ccbc8aa0a035302197079274948cbe404a37b73c7b33f0f8284713ee9",
+    "traces": {
+      "episodes": 20800,
+      "input": "a4423329e5a1a9e9ab23d85a96f801395cf8cebdf9de39ad93b5f8893bb9bbc5",
+      "sha256": "951d638477ddfbc45404057676ae7f29379c8afac86c45a856403bdbb277bc1a",
+      "steps": 832000
+    },
+    "version": "LNT2-r1"
+  }
+}

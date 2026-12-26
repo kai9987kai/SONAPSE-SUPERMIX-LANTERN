@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "5feaf211a11387d6d4ddd1a5533bb16a6c3b880e44a2350312182742fd9b429e",
+    "sha256": "16c55b6a0e6e2c200241220a1e0eb0e895cce498df5e71cd7aa4fc2604fa8116",
+    "steps": 320
+  },
+  "job": "stress-switchyard-burst-0000",
+  "raw_bytes": 83200,
+  "scores": "a6a36a5e2b0300055e734b6890dc18ca7e27ab6465d6cdd17c516f6c4b93a060",
+  "traces": {
+    "episodes": 20800,
+    "input": "3b7899dbc2207c51ad0e81897a3ff56cd287c59fdcf7b2ea3276d6806647c9cf",
+    "sha256": "00f995fbe64e201b5e87a4a81053bdff86a7a180850821bdd9f9ef637c9af4d3",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

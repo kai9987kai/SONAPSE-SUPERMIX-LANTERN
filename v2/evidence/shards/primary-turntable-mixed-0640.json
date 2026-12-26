@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 640,
+    "input": "edcb0a2a58b13848147371d461b9eac42b374f1ad77278d72a0ff50132dc709e",
+    "sha256": "90824a9447f7ae8c6980d00d9f8d1defe2e671f71c3e8f3242522f7c20278d3a",
+    "steps": 640
+  },
+  "job": "primary-turntable-mixed-0640",
+  "raw_bytes": 166400,
+  "scores": "967419bc89a3e744cb287376a0834dd05dc7deb343910048018b91286ad2328c",
+  "traces": {
+    "episodes": 41600,
+    "input": "062ef879dca70dd084da83591511779f84ad99a17c44437beaa76666728a8985",
+    "sha256": "d9ef6de5cad020e4c64b3db76e82642f1da8481c0abb2299ab25a1e2a733c7aa",
+    "steps": 1664000
+  },
+  "version": "LNT2-r1"
+}

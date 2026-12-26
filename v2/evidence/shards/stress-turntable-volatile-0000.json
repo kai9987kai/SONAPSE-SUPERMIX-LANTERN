@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "f43a5fc97d5f6594018bd06f12c04e8a333dd65c57e6130fc4472ca051726b83",
+    "sha256": "5ba699885d453efa13b1629b6b89cd6801bc4ce3390b0f44d26193fd3ea09416",
+    "steps": 320
+  },
+  "job": "stress-turntable-volatile-0000",
+  "raw_bytes": 83200,
+  "scores": "241b9a9ccbc8aa0a035302197079274948cbe404a37b73c7b33f0f8284713ee9",
+  "traces": {
+    "episodes": 20800,
+    "input": "a4423329e5a1a9e9ab23d85a96f801395cf8cebdf9de39ad93b5f8893bb9bbc5",
+    "sha256": "951d638477ddfbc45404057676ae7f29379c8afac86c45a856403bdbb277bc1a",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

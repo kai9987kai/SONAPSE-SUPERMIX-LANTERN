@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "530f16c58e670ac77014df09a067aa13fc87579712cea771407f754140bdeab7",
+    "sha256": "974881759531a21e9cd05d1c9aea0682e31f95ecb78653d50fb10b1c5feb7bfa",
+    "steps": 320
+  },
+  "job": "stress-switchyard-permuted-0000",
+  "raw_bytes": 83200,
+  "scores": "d97592d6eb5c2d2c1739065dc634fab1ec0adb3fd96d2b0c3817e096eb42aebb",
+  "traces": {
+    "episodes": 20800,
+    "input": "abd0e921a8debc65e61596196e7d2bb7abc9774e9421968f4bf129e93e3e87be",
+    "sha256": "8fe9dd496a5940855fa1d7f8eb4015bad98701764fea9d3ace23b9360de8e16a",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

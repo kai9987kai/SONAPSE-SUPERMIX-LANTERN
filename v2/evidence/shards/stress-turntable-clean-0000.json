@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "7d70e586ad79525adfb4dc908de509973aff454680cf3b6e45d6f3965a03e31b",
+    "sha256": "24db30aed3d1950d6287ae733294af0352345e59e674bd6b7a3c927382423792",
+    "steps": 320
+  },
+  "job": "stress-turntable-clean-0000",
+  "raw_bytes": 83200,
+  "scores": "5890b3768734bbc963f0b4c6895a3c664f4eddad3c6f0375fb96247342d7c399",
+  "traces": {
+    "episodes": 20800,
+    "input": "0616df2d3c8770e5212d674ba27faaab7f501bafee947a3b44a54cebceedea0c",
+    "sha256": "8d6302526f9eb060d8d895c7e04a39ed25c9956049f9a8f831dc660e073820d1",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

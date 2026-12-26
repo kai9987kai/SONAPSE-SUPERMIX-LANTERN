@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "e60a64ddb1f31102a493f06933374193b79087cc01946c5e19c5982dc6695f5c",
+    "sha256": "283e09f9651f3de9352a996d4fbd76b8b9e03d8109d00e2bcb0be23510cf7ffe",
+    "steps": 320
+  },
+  "job": "stress-turntable-invert-0000",
+  "raw_bytes": 83200,
+  "scores": "b5453df84aef5af5f4af299c8a64f933b549b4a9f070428515ccce2010050495",
+  "traces": {
+    "episodes": 20800,
+    "input": "b6bddc677d59d081143463c34857e412e5fc260eb6a0d00373c4976ad9dd1b6c",
+    "sha256": "ac2fa6fb026bc1e623b2313fbf4ff6545bd08b630c00bccd655ee661585ea0ca",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

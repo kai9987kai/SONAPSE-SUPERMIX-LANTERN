@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "5cf87fad340ec4f5e29156e8be42bf5f3081f14bd6fd1312f28e2d0944b0bfa9",
+    "sha256": "5ebd0f6352ff66d10eb107f48903a34eef8122312b9eec90ffa44713f9c6ee74",
+    "steps": 320
+  },
+  "job": "stress-turntable-burst-0000",
+  "raw_bytes": 83200,
+  "scores": "f8fca6e0eb950f0212faa37e8747c9e30c851595a2ecc53a002f1c8d4603c646",
+  "traces": {
+    "episodes": 20800,
+    "input": "86d65c60999c53625219e64ba851c018b15e5bb911d47a5d7abb5cd38d68d93e",
+    "sha256": "dbebc5a21948a321b9766d3e8accb983a27c1c9e5f8554610cb3013032d938a0",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

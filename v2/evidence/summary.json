@@ -1,0 +1,1111 @@
+{
+  "bootstrap": {
+    "alpha": 0.00625,
+    "copies": 16384,
+    "seed": 261226
+  },
+  "gates": {
+    "A": {
+      "confirmation_capacity": true,
+      "confirmation_presence": true,
+      "primary_capacity": true,
+      "primary_presence": true
+    },
+    "B": {
+      "cap": true,
+      "clean_preserved": true,
+      "confirmation_credit": true,
+      "confirmation_difference": true,
+      "confirmation_switchyard": true,
+      "confirmation_turntable": true,
+      "primary_credit": true,
+      "primary_difference": true,
+      "primary_switchyard": true,
+      "primary_turntable": true
+    },
+    "capacity_supported": true,
+    "feedback_supported": true
+  },
+  "lock": "83b63e46b227225b70571eb9082c66f290557e6b699b8ae30452fea79bc1f848",
+  "panels": {
+    "confirmation": {
+      "best_other": "RULE",
+      "by_fit": {
+        "113": {
+          "CUE": 7478,
+          "ECHO": 7769,
+          "INVERT": 7053,
+          "LAST": 7408,
+          "LEAK": 7404,
+          "MUTE": 7441,
+          "NOW": 2557,
+          "P4": 6930,
+          "P6": 7408,
+          "RULE": 7498,
+          "S3": 6227,
+          "SUM": 7058,
+          "TRUST": 6714
+        },
+        "227": {
+          "CUE": 7504,
+          "ECHO": 7759,
+          "INVERT": 6804,
+          "LAST": 7408,
+          "LEAK": 7395,
+          "MUTE": 7410,
+          "NOW": 2557,
+          "P4": 6930,
+          "P6": 7408,
+          "RULE": 7498,
+          "S3": 6227,
+          "SUM": 7058,
+          "TRUST": 6714
+        },
+        "331": {
+          "CUE": 7478,
+          "ECHO": 7785,
+          "INVERT": 5374,
+          "LAST": 7408,
+          "LEAK": 7386,
+          "MUTE": 7441,
+          "NOW": 2557,
+          "P4": 6930,
+          "P6": 7408,
+          "RULE": 7498,
+          "S3": 6227,
+          "SUM": 7058,
+          "TRUST": 6714
+        },
+        "449": {
+          "CUE": 7478,
+          "ECHO": 7730,
+          "INVERT": 5415,
+          "LAST": 7408,
+          "LEAK": 7430,
+          "MUTE": 7434,
+          "NOW": 2557,
+          "P4": 6930,
+          "P6": 7408,
+          "RULE": 7498,
+          "S3": 6227,
+          "SUM": 7058,
+          "TRUST": 6714
+        },
+        "557": {
+          "CUE": 7441,
+          "ECHO": 7734,
+          "INVERT": 5243,
+          "LAST": 7408,
+          "LEAK": 7395,
+          "MUTE": 7220,
+          "NOW": 2575,
+          "P4": 6930,
+          "P6": 7408,
+          "RULE": 7498,
+          "S3": 6227,
+          "SUM": 7058,
+          "TRUST": 6714
+        }
+      },
+      "capacity": {
+        "delta": 0.10693359375,
+        "losses": 545,
+        "n": 10240,
+        "ties": 8055,
+        "wins": 1640
+      },
+      "credit": {
+        "delta": 0.03576171875,
+        "losses": 2183,
+        "n": 51200,
+        "ties": 45003,
+        "wins": 4014
+      },
+      "cue": {
+        "delta": 0.0273046875,
+        "losses": 2742,
+        "n": 51200,
+        "ties": 44318,
+        "wins": 4140
+      },
+      "deletion": {
+        "flips": 5035,
+        "lost": 3780,
+        "present": 10215,
+        "rescued": 620,
+        "trials": 10240,
+        "wins_erased": 4285,
+        "wins_original": 7445
+      },
+      "feedback": {
+        "delta": 0.02513671875,
+        "losses": 2630,
+        "n": 51200,
+        "ties": 44653,
+        "wins": 3917
+      },
+      "intervals": {
+        "macro": {
+          "capacity": {
+            "adjusted_low": 0.08203125,
+            "degenerate": false,
+            "delta": 0.10693359375,
+            "denominator": 10240,
+            "high": 0.1259765625,
+            "low": 0.08740234375,
+            "numerator": 1095
+          },
+          "credit": {
+            "adjusted_low": 0.018913940429687498,
+            "degenerate": false,
+            "delta": 0.03576171875,
+            "denominator": 51200,
+            "high": 0.05,
+            "low": 0.02264794921875,
+            "numerator": 1831
+          },
+          "cue": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0273046875,
+            "denominator": 51200,
+            "high": 0.04115234375,
+            "low": 0.0140234375,
+            "numerator": 1398
+          },
+          "erase": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.30859375,
+            "denominator": 10240,
+            "high": 0.33349609375,
+            "low": 0.283203125,
+            "numerator": 3160
+          },
+          "feedback": {
+            "adjusted_low": 0.009378540039062501,
+            "degenerate": false,
+            "delta": 0.02513671875,
+            "denominator": 51200,
+            "high": 0.037742675781249985,
+            "low": 0.012706542968750002,
+            "numerator": 1287
+          },
+          "presence": {
+            "adjusted_low": 0.2252899169921875,
+            "degenerate": false,
+            "delta": 0.24951171875,
+            "denominator": 10240,
+            "high": 0.26806640625,
+            "low": 0.23095703125,
+            "numerator": 2555
+          },
+          "remaining": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": -0.001953125,
+            "denominator": 10240,
+            "high": 0.00869140625,
+            "low": -0.012932128906249996,
+            "numerator": -20
+          },
+          "simple": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.009375,
+            "denominator": 51200,
+            "high": 0.0274609375,
+            "low": -0.00865234375,
+            "numerator": 480
+          },
+          "six": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.15966796875,
+            "denominator": 10240,
+            "high": 0.18212890625,
+            "low": 0.1376953125,
+            "numerator": 1635
+          }
+        },
+        "switchyard": {
+          "capacity": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1171875,
+            "denominator": 5120,
+            "high": 0.14453125,
+            "low": 0.0888671875,
+            "numerator": 600
+          },
+          "credit": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.05,
+            "denominator": 25600,
+            "high": 0.0736328125,
+            "low": 0.0275390625,
+            "numerator": 1280
+          },
+          "cue": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.03984375,
+            "denominator": 25600,
+            "high": 0.06297363281249986,
+            "low": 0.016796875,
+            "numerator": 1020
+          },
+          "erase": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.2890625,
+            "denominator": 5120,
+            "high": 0.32421875,
+            "low": 0.25390625,
+            "numerator": 1480
+          },
+          "feedback": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.03359375,
+            "denominator": 25600,
+            "high": 0.05390625,
+            "low": 0.0138671875,
+            "numerator": 860
+          },
+          "presence": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.2626953125,
+            "denominator": 5120,
+            "high": 0.2900390625,
+            "low": 0.2353515625,
+            "numerator": 1345
+          },
+          "remaining": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.007421875,
+            "denominator": 5120,
+            "high": 0.0228515625,
+            "low": -0.0080078125,
+            "numerator": 38
+          },
+          "simple": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.010078125,
+            "denominator": 25600,
+            "high": 0.0398046875,
+            "low": -0.0190791015625,
+            "numerator": 258
+          },
+          "six": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1796875,
+            "denominator": 5120,
+            "high": 0.2109375,
+            "low": 0.1484375,
+            "numerator": 920
+          }
+        },
+        "turntable": {
+          "capacity": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0966796875,
+            "denominator": 5120,
+            "high": 0.1240234375,
+            "low": 0.0693359375,
+            "numerator": 495
+          },
+          "credit": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0215234375,
+            "denominator": 25600,
+            "high": 0.03484375,
+            "low": 0.0088671875,
+            "numerator": 551
+          },
+          "cue": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.014765625,
+            "denominator": 25600,
+            "high": 0.0301171875,
+            "low": 0.0002734375,
+            "numerator": 378
+          },
+          "erase": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.328125,
+            "denominator": 5120,
+            "high": 0.3642578125,
+            "low": 0.2919921875,
+            "numerator": 1680
+          },
+          "feedback": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0166796875,
+            "denominator": 25600,
+            "high": 0.032734375,
+            "low": 0.0008427734375000017,
+            "numerator": 427
+          },
+          "presence": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.236328125,
+            "denominator": 5120,
+            "high": 0.2626953125,
+            "low": 0.2109375,
+            "numerator": 1210
+          },
+          "remaining": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": -0.011328125,
+            "denominator": 5120,
+            "high": 0.0033203125,
+            "low": -0.0263671875,
+            "numerator": -58
+          },
+          "simple": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.008671875,
+            "denominator": 25600,
+            "high": 0.0298828125,
+            "low": -0.01234375,
+            "numerator": 222
+          },
+          "six": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1396484375,
+            "denominator": 5120,
+            "high": 0.1708984375,
+            "low": 0.107421875,
+            "numerator": 715
+          }
+        }
+      },
+      "n": 51200,
+      "simple": {
+        "delta": 0.009375,
+        "losses": 5327,
+        "n": 51200,
+        "ties": 40066,
+        "wins": 5807
+      },
+      "six": {
+        "delta": 0.15966796875,
+        "losses": 670,
+        "n": 10240,
+        "ties": 7265,
+        "wins": 2305
+      },
+      "totals": {
+        "CUE": 37379,
+        "ECHO": 38777,
+        "INVERT": 29889,
+        "LAST": 37040,
+        "LEAK": 37010,
+        "MUTE": 36946,
+        "NOW": 12803,
+        "P4": 34650,
+        "P6": 37040,
+        "RULE": 37490,
+        "S3": 31135,
+        "SUM": 35290,
+        "TRUST": 33570
+      },
+      "versus_leak": {
+        "2": {
+          "delta": 0.00185546875,
+          "losses": 281,
+          "n": 10240,
+          "ties": 9659,
+          "wins": 300
+        },
+        "3": {
+          "delta": -0.000390625,
+          "losses": 335,
+          "n": 10240,
+          "ties": 9574,
+          "wins": 331
+        },
+        "4": {
+          "delta": -0.001953125,
+          "losses": 347,
+          "n": 10240,
+          "ties": 9566,
+          "wins": 327
+        },
+        "5": {
+          "delta": -0.07177734375,
+          "losses": 1340,
+          "n": 10240,
+          "ties": 8295,
+          "wins": 605
+        },
+        "6": {
+          "delta": -0.158203125,
+          "losses": 2298,
+          "n": 10240,
+          "ties": 7264,
+          "wins": 678
+        }
+      }
+    },
+    "primary": {
+      "best_other": "RULE",
+      "by_fit": {
+        "113": {
+          "CUE": 7629,
+          "ECHO": 7853,
+          "INVERT": 7139,
+          "LAST": 7523,
+          "LEAK": 7586,
+          "MUTE": 7527,
+          "NOW": 2534,
+          "P4": 6967,
+          "P6": 7523,
+          "RULE": 7693,
+          "S3": 6213,
+          "SUM": 7070,
+          "TRUST": 6937
+        },
+        "227": {
+          "CUE": 7664,
+          "ECHO": 7874,
+          "INVERT": 6831,
+          "LAST": 7523,
+          "LEAK": 7562,
+          "MUTE": 7633,
+          "NOW": 2534,
+          "P4": 6967,
+          "P6": 7523,
+          "RULE": 7693,
+          "S3": 6213,
+          "SUM": 7070,
+          "TRUST": 6937
+        },
+        "331": {
+          "CUE": 7629,
+          "ECHO": 7942,
+          "INVERT": 5438,
+          "LAST": 7523,
+          "LEAK": 7613,
+          "MUTE": 7527,
+          "NOW": 2534,
+          "P4": 6967,
+          "P6": 7523,
+          "RULE": 7693,
+          "S3": 6213,
+          "SUM": 7070,
+          "TRUST": 6937
+        },
+        "449": {
+          "CUE": 7578,
+          "ECHO": 7927,
+          "INVERT": 5520,
+          "LAST": 7523,
+          "LEAK": 7634,
+          "MUTE": 7595,
+          "NOW": 2534,
+          "P4": 6967,
+          "P6": 7523,
+          "RULE": 7693,
+          "S3": 6213,
+          "SUM": 7070,
+          "TRUST": 6937
+        },
+        "557": {
+          "CUE": 7527,
+          "ECHO": 7900,
+          "INVERT": 5276,
+          "LAST": 7523,
+          "LEAK": 7562,
+          "MUTE": 7206,
+          "NOW": 2490,
+          "P4": 6967,
+          "P6": 7523,
+          "RULE": 7693,
+          "S3": 6213,
+          "SUM": 7070,
+          "TRUST": 6937
+        }
+      },
+      "capacity": {
+        "delta": 0.1357421875,
+        "losses": 480,
+        "n": 10240,
+        "ties": 7890,
+        "wins": 1870
+      },
+      "credit": {
+        "delta": 0.03921875,
+        "losses": 2208,
+        "n": 51200,
+        "ties": 44776,
+        "wins": 4216
+      },
+      "cue": {
+        "delta": 0.02869140625,
+        "losses": 2745,
+        "n": 51200,
+        "ties": 44241,
+        "wins": 4214
+      },
+      "deletion": {
+        "flips": 5110,
+        "lost": 3845,
+        "present": 10220,
+        "rescued": 710,
+        "trials": 10240,
+        "wins_erased": 4380,
+        "wins_original": 7515
+      },
+      "feedback": {
+        "delta": 0.02013671875,
+        "losses": 2673,
+        "n": 51200,
+        "ties": 44823,
+        "wins": 3704
+      },
+      "intervals": {
+        "macro": {
+          "capacity": {
+            "adjusted_low": 0.1105438232421875,
+            "degenerate": false,
+            "delta": 0.1357421875,
+            "denominator": 10240,
+            "high": 0.15576171875,
+            "low": 0.11572265625,
+            "numerator": 1390
+          },
+          "credit": {
+            "adjusted_low": 0.0185037841796875,
+            "degenerate": false,
+            "delta": 0.03921875,
+            "denominator": 51200,
+            "high": 0.05787109375,
+            "low": 0.02263671875,
+            "numerator": 2008
+          },
+          "cue": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.02869140625,
+            "denominator": 51200,
+            "high": 0.04424658203124999,
+            "low": 0.01478515625,
+            "numerator": 1469
+          },
+          "erase": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.30615234375,
+            "denominator": 10240,
+            "high": 0.33154296875,
+            "low": 0.2802734375,
+            "numerator": 3135
+          },
+          "feedback": {
+            "adjusted_low": 0.00345703125,
+            "degenerate": false,
+            "delta": 0.02013671875,
+            "denominator": 51200,
+            "high": 0.03262548828124998,
+            "low": 0.00732421875,
+            "numerator": 1031
+          },
+          "presence": {
+            "adjusted_low": 0.21923828125,
+            "degenerate": false,
+            "delta": 0.24267578125,
+            "denominator": 10240,
+            "high": 0.26123046875,
+            "low": 0.22412109375,
+            "numerator": 2485
+          },
+          "remaining": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": -0.002734375,
+            "denominator": 10240,
+            "high": 0.00830078125,
+            "low": -0.01376953125,
+            "numerator": -28
+          },
+          "simple": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.009921875,
+            "denominator": 51200,
+            "high": 0.0290625,
+            "low": -0.008699707031249998,
+            "numerator": 508
+          },
+          "six": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1728515625,
+            "denominator": 10240,
+            "high": 0.19482421875,
+            "low": 0.15087890625,
+            "numerator": 1770
+          }
+        },
+        "switchyard": {
+          "capacity": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1591796875,
+            "denominator": 5120,
+            "high": 0.1875,
+            "low": 0.1318359375,
+            "numerator": 815
+          },
+          "credit": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0490234375,
+            "denominator": 25600,
+            "high": 0.07684082031249986,
+            "low": 0.0236328125,
+            "numerator": 1255
+          },
+          "cue": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0396484375,
+            "denominator": 25600,
+            "high": 0.06484375,
+            "low": 0.0166015625,
+            "numerator": 1015
+          },
+          "erase": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.291015625,
+            "denominator": 5120,
+            "high": 0.32421875,
+            "low": 0.2578125,
+            "numerator": 1490
+          },
+          "feedback": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.01953125,
+            "denominator": 25600,
+            "high": 0.0380859375,
+            "low": -0.000390625,
+            "numerator": 500
+          },
+          "presence": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.24609375,
+            "denominator": 5120,
+            "high": 0.2724609375,
+            "low": 0.2197265625,
+            "numerator": 1260
+          },
+          "remaining": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": -0.0099609375,
+            "denominator": 5120,
+            "high": 0.00546875,
+            "low": -0.02566894531249999,
+            "numerator": -51
+          },
+          "simple": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0095703125,
+            "denominator": 25600,
+            "high": 0.03919628906249997,
+            "low": -0.0202119140625,
+            "numerator": 245
+          },
+          "six": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1923828125,
+            "denominator": 5120,
+            "high": 0.22265625,
+            "low": 0.162109375,
+            "numerator": 985
+          }
+        },
+        "turntable": {
+          "capacity": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1123046875,
+            "denominator": 5120,
+            "high": 0.140625,
+            "low": 0.08356933593750004,
+            "numerator": 575
+          },
+          "credit": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0294140625,
+            "denominator": 25600,
+            "high": 0.0458203125,
+            "low": 0.014140625,
+            "numerator": 753
+          },
+          "cue": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.017734375,
+            "denominator": 25600,
+            "high": 0.03368847656249997,
+            "low": 0.0030078125,
+            "numerator": 454
+          },
+          "erase": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.3212890625,
+            "denominator": 5120,
+            "high": 0.359375,
+            "low": 0.283203125,
+            "numerator": 1645
+          },
+          "feedback": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0207421875,
+            "denominator": 25600,
+            "high": 0.03734375,
+            "low": 0.0041796875,
+            "numerator": 531
+          },
+          "presence": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.2392578125,
+            "denominator": 5120,
+            "high": 0.265625,
+            "low": 0.2138671875,
+            "numerator": 1225
+          },
+          "remaining": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0044921875,
+            "denominator": 5120,
+            "high": 0.0193359375,
+            "low": -0.010546875,
+            "numerator": 23
+          },
+          "simple": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.0102734375,
+            "denominator": 25600,
+            "high": 0.0335546875,
+            "low": -0.012750976562499999,
+            "numerator": 263
+          },
+          "six": {
+            "adjusted_low": null,
+            "degenerate": false,
+            "delta": 0.1533203125,
+            "denominator": 5120,
+            "high": 0.185546875,
+            "low": 0.1220703125,
+            "numerator": 785
+          }
+        }
+      },
+      "n": 51200,
+      "simple": {
+        "delta": 0.009921875,
+        "losses": 5525,
+        "n": 51200,
+        "ties": 39642,
+        "wins": 6033
+      },
+      "six": {
+        "delta": 0.1728515625,
+        "losses": 585,
+        "n": 10240,
+        "ties": 7300,
+        "wins": 2355
+      },
+      "totals": {
+        "CUE": 38027,
+        "ECHO": 39496,
+        "INVERT": 30204,
+        "LAST": 37615,
+        "LEAK": 37957,
+        "MUTE": 37488,
+        "NOW": 12626,
+        "P4": 34835,
+        "P6": 37615,
+        "RULE": 38465,
+        "S3": 31065,
+        "SUM": 35350,
+        "TRUST": 34685
+      },
+      "versus_leak": {
+        "2": {
+          "delta": -0.00986328125,
+          "losses": 338,
+          "n": 10240,
+          "ties": 9665,
+          "wins": 237
+        },
+        "3": {
+          "delta": -0.00615234375,
+          "losses": 337,
+          "n": 10240,
+          "ties": 9629,
+          "wins": 274
+        },
+        "4": {
+          "delta": -0.002734375,
+          "losses": 361,
+          "n": 10240,
+          "ties": 9546,
+          "wins": 333
+        },
+        "5": {
+          "delta": -0.1056640625,
+          "losses": 1633,
+          "n": 10240,
+          "ties": 8056,
+          "wins": 551
+        },
+        "6": {
+          "delta": -0.18046875,
+          "losses": 2484,
+          "n": 10240,
+          "ties": 7120,
+          "wins": 636
+        }
+      }
+    }
+  },
+  "parity": {
+    "deletions": 25555,
+    "episodes": 1705600,
+    "shards": 50,
+    "steps": 68224000
+  },
+  "reference": "RULE",
+  "stress": {
+    "blackout": {
+      "feedback": {
+        "delta": 0.046875,
+        "losses": 264,
+        "n": 3200,
+        "ties": 2522,
+        "wins": 414
+      },
+      "totals": {
+        "CUE": 2410,
+        "ECHO": 2395,
+        "INVERT": 2395,
+        "LAST": 2340,
+        "LEAK": 2329,
+        "MUTE": 2395,
+        "NOW": 837,
+        "P4": 2225,
+        "P6": 2340,
+        "RULE": 2245,
+        "S3": 2040,
+        "SUM": 2245,
+        "TRUST": 2245
+      },
+      "trials": 3200
+    },
+    "burst": {
+      "feedback": {
+        "delta": -0.043125,
+        "losses": 269,
+        "n": 3200,
+        "ties": 2800,
+        "wins": 131
+      },
+      "totals": {
+        "CUE": 1320,
+        "ECHO": 1362,
+        "INVERT": 1021,
+        "LAST": 1120,
+        "LEAK": 1216,
+        "MUTE": 1319,
+        "NOW": 837,
+        "P4": 1100,
+        "P6": 1120,
+        "RULE": 1500,
+        "S3": 1070,
+        "SUM": 1380,
+        "TRUST": 1615
+      },
+      "trials": 3200
+    },
+    "clean": {
+      "feedback": {
+        "delta": 0.0,
+        "losses": 0,
+        "n": 3200,
+        "ties": 3200,
+        "wins": 0
+      },
+      "totals": {
+        "CUE": 3200,
+        "ECHO": 3200,
+        "INVERT": 3200,
+        "LAST": 3200,
+        "LEAK": 3200,
+        "MUTE": 3200,
+        "NOW": 773,
+        "P4": 2930,
+        "P6": 3200,
+        "RULE": 3200,
+        "S3": 2600,
+        "SUM": 3200,
+        "TRUST": 3200
+      },
+      "trials": 3200
+    },
+    "invert": {
+      "feedback": {
+        "delta": 0.228125,
+        "losses": 73,
+        "n": 3200,
+        "ties": 2324,
+        "wins": 803
+      },
+      "totals": {
+        "CUE": 2410,
+        "ECHO": 1970,
+        "INVERT": 2510,
+        "LAST": 2340,
+        "LEAK": 2329,
+        "MUTE": 2395,
+        "NOW": 837,
+        "P4": 2225,
+        "P6": 2340,
+        "RULE": 1240,
+        "S3": 2040,
+        "SUM": 2245,
+        "TRUST": 575
+      },
+      "trials": 3200
+    },
+    "mixed": {
+      "feedback": {
+        "delta": 0.0109375,
+        "losses": 177,
+        "n": 3200,
+        "ties": 2811,
+        "wins": 212
+      },
+      "totals": {
+        "CUE": 2410,
+        "ECHO": 2510,
+        "INVERT": 1970,
+        "LAST": 2340,
+        "LEAK": 2329,
+        "MUTE": 2395,
+        "NOW": 837,
+        "P4": 2225,
+        "P6": 2340,
+        "RULE": 2475,
+        "S3": 2040,
+        "SUM": 2245,
+        "TRUST": 2290
+      },
+      "trials": 3200
+    },
+    "permuted": {
+      "feedback": {
+        "delta": 0.0109375,
+        "losses": 177,
+        "n": 3200,
+        "ties": 2811,
+        "wins": 212
+      },
+      "totals": {
+        "CUE": 2410,
+        "ECHO": 2510,
+        "INVERT": 1970,
+        "LAST": 2340,
+        "LEAK": 2329,
+        "MUTE": 2395,
+        "NOW": 837,
+        "P4": 2225,
+        "P6": 2340,
+        "RULE": 2475,
+        "S3": 2040,
+        "SUM": 2245,
+        "TRUST": 2290
+      },
+      "trials": 3200
+    },
+    "silent": {
+      "feedback": {
+        "delta": 0.0,
+        "losses": 0,
+        "n": 3200,
+        "ties": 3200,
+        "wins": 0
+      },
+      "totals": {
+        "CUE": 860,
+        "ECHO": 860,
+        "INVERT": 860,
+        "LAST": 860,
+        "LEAK": 860,
+        "MUTE": 860,
+        "NOW": 837,
+        "P4": 860,
+        "P6": 860,
+        "RULE": 860,
+        "S3": 860,
+        "SUM": 860,
+        "TRUST": 860
+      },
+      "trials": 3200
+    },
+    "volatile": {
+      "feedback": {
+        "delta": 0.1184375,
+        "losses": 85,
+        "n": 3200,
+        "ties": 2651,
+        "wins": 464
+      },
+      "totals": {
+        "CUE": 2213,
+        "ECHO": 1899,
+        "INVERT": 2374,
+        "LAST": 2210,
+        "LEAK": 2008,
+        "MUTE": 1977,
+        "NOW": 661,
+        "P4": 2120,
+        "P6": 2210,
+        "RULE": 1520,
+        "S3": 1970,
+        "SUM": 1130,
+        "TRUST": 665
+      },
+      "trials": 3200
+    }
+  }
+}

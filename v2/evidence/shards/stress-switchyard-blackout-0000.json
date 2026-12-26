@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "fe46935c3a54c98c0ff4a74be0a164ccd5b7ca12ff826426546299050df355d9",
+    "sha256": "2a6340e2c9376f52084bfc49f89403ffb982909666996c663324cf0bb4775e5e",
+    "steps": 320
+  },
+  "job": "stress-switchyard-blackout-0000",
+  "raw_bytes": 83200,
+  "scores": "37838dfd527eff53f6030e993d301f591458823c4dab86dc5fbcb2693b296073",
+  "traces": {
+    "episodes": 20800,
+    "input": "7d9d14bcaf7753e7649a9c7fdb22e109d44b972b1cd20f2ac3965f656d2d9135",
+    "sha256": "03e33f65442cbf265cfbe6f3dd982538dfc1d7dad158ff82191a57c0b0756065",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

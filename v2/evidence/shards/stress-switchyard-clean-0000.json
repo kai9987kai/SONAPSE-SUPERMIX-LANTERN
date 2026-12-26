@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "f0ab50891888f651088e559b6426cc8a14c955a90c379b5449c9b53847b75c0d",
+    "sha256": "ce00a36f518c32fd7affd037f9681e4aad1159bf3a9e5cc44276dd97c79cb620",
+    "steps": 320
+  },
+  "job": "stress-switchyard-clean-0000",
+  "raw_bytes": 83200,
+  "scores": "060d22d501f8283f8dbb927108af833f9d5f2aa2b4a29f1102598b7f49a3e751",
+  "traces": {
+    "episodes": 20800,
+    "input": "a4e2459740be03dc93ef3b8e3316e5418a01165433e356786d0ad17c43330c3a",
+    "sha256": "88ed1a8aa29eb7f3daebcf185135979e7a17c7c8388f4266c411fcbc5cc16d4f",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

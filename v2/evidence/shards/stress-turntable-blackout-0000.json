@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "e60a64ddb1f31102a493f06933374193b79087cc01946c5e19c5982dc6695f5c",
+    "sha256": "283e09f9651f3de9352a996d4fbd76b8b9e03d8109d00e2bcb0be23510cf7ffe",
+    "steps": 320
+  },
+  "job": "stress-turntable-blackout-0000",
+  "raw_bytes": 83200,
+  "scores": "de78ecdab885083db1121532c400c1d8943efcfa2d1662859382c77d05362cdc",
+  "traces": {
+    "episodes": 20800,
+    "input": "b08b76c1d720efa2879c3a130a80edd120c96f5b4d31ebd7b0e3e3c603d5c826",
+    "sha256": "e9b931af55c2fc53147bffa9d4e6a34fbc5664dbe32bd13a52f69f339afbfa9b",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

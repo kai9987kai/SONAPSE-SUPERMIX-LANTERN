@@ -1,0 +1,20 @@
+{
+  "observations": {
+    "all_mixed": 28160,
+    "ambiguous_prefix_groups": 0,
+    "cross_panel_full_after_first": 0,
+    "cross_panel_prefix_after_first": 0,
+    "first_prefix_unique": 28160,
+    "first_repeats": 0,
+    "first_unavoidable_mistakes": 0,
+    "full_LAST_repeats": 0,
+    "full_LAST_unique": 28160,
+    "silent_runs": 16640,
+    "silent_successes": 3965,
+    "silent_twin_pairs_fit_113": 8320,
+    "twin_ceiling": 0.5
+  },
+  "oracle_paths": 26240,
+  "oracle_successes": 26240,
+  "rechecked_missions": 1705600
+}

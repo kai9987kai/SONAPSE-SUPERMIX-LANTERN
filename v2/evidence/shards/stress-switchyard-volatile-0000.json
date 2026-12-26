@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "6070c0c7f435714c80d15b1cd5f067e7ce1c722d3ce2c609162bdedaab4546a2",
+    "sha256": "aadc4769fa34c1588d07bc9fb4f0b101fba36c82ef7871a8a40cd93a3bc4b1c7",
+    "steps": 320
+  },
+  "job": "stress-switchyard-volatile-0000",
+  "raw_bytes": 83200,
+  "scores": "ab51cc54a87db6aa9e1107dcf0e117861bd395393682f3cd928688087f9cb3f7",
+  "traces": {
+    "episodes": 20800,
+    "input": "c452a672b100bd24d2fddfce78139e8f48b834366d0792e28850d24e37f0186e",
+    "sha256": "19fd7c1ae9483699ac815f97511226bbc81e96ffa6196a2ff01cda10605aaf44",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}
