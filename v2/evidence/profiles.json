@@ -1,0 +1,145 @@
+{
+  "build": {
+    "bytes": 19968,
+    "cc": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+    "flags": [
+      "-std=c99",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic-errors",
+      "-fno-tree-vectorize",
+      "-fno-jump-tables",
+      "-fno-tree-switch-conversion",
+      "-fstack-usage",
+      "-fcallgraph-info=su",
+      "-fno-inline-functions-called-once",
+      "-fno-builtin",
+      "-fno-ident",
+      "-fno-optimize-crc"
+    ],
+    "library": "lantern2.dll",
+    "sections": {
+      ".bss": 0,
+      ".data": 0,
+      ".pdata": 132,
+      ".text": 6528,
+      ".xdata": 168
+    },
+    "sha256": "7f621c694695e2e5c79eebcf6d3a21b9a9184862bfabb61fbfad7e5b07233c8d",
+    "source": {
+      "build.py": "145843a72d3180922cf3d85836e77b20276be56db810c2b30eb08b94ae3728df",
+      "engine.c": "4757e0da40f55099f51307423810a1ce458d9505d8a0e22e6acc6d2ee04f6541",
+      "engine.h": "4d28f3c3d80bb9de92d2683a178c437f0766915e2a0207af5445afedcc09f2f4"
+    },
+    "stack": [
+      528,
+      528,
+      528,
+      416,
+      208,
+      208,
+      416,
+      352,
+      352,
+      352,
+      352,
+      352,
+      352
+    ],
+    "tables": 0,
+    "target": "x86_64-w64-mingw32"
+  },
+  "conformance": {
+    "aging": 260,
+    "episodes": 65,
+    "input": "2ae76ac9231161a24e1a0ea3bc3acba58a6af7c5796c08d7e6936dc6c1da378e",
+    "sha256": "330addbdc834d86722cb0eb7b61acac6f0ef01e0284d1d0d39e669c643f11d70",
+    "steps": 206440,
+    "unique_frames": 2916
+  },
+  "targets": {
+    "asan-ubsan": {
+      "exit": 0,
+      "output": "65 models, 206440 steps and snapshot continuations matched",
+      "warnings": [
+        "...interception_win: unhandled instruction at ...: 4c 8b ca f6 c1 07 74 1b",
+        "...interception_win: unhandled instruction at ...: 69 d2 01 01 01 01 66 0f",
+        "...interception_win: unhandled instruction at ...: 0f 29 74 24 30 0f 28 f0"
+      ]
+    },
+    "gcc": {
+      "exit": 0,
+      "output": "65 models, 206440 steps and snapshot continuations matched",
+      "warnings": []
+    },
+    "windows-arm64": {
+      "exit": 0,
+      "output": "65 models, 206440 steps and snapshot continuations matched",
+      "warnings": []
+    }
+  },
+  "timing": {
+    "batches": 100,
+    "frames": 960,
+    "input": "b834c1c489d86c6929ae878830d1a98ad3f4ee9708aa368c3b6a6a6af983e667",
+    "profiles": {
+      "CUE": {
+        "median_ns": 53.85,
+        "p95_ns": 56.88
+      },
+      "ECHO": {
+        "median_ns": 64.9,
+        "p95_ns": 65.73
+      },
+      "INVERT": {
+        "median_ns": 65.0,
+        "p95_ns": 65.73
+      },
+      "LAST": {
+        "median_ns": 26.98,
+        "p95_ns": 27.19
+      },
+      "LEAK": {
+        "median_ns": 121.46,
+        "p95_ns": 166.67
+      },
+      "MUTE": {
+        "median_ns": 53.65,
+        "p95_ns": 56.25
+      },
+      "NOW": {
+        "median_ns": 101.67,
+        "p95_ns": 121.56
+      },
+      "P4": {
+        "median_ns": 148.18,
+        "p95_ns": 199.27
+      },
+      "P6": {
+        "median_ns": 161.35,
+        "p95_ns": 210.94
+      },
+      "RULE": {
+        "median_ns": 46.98,
+        "p95_ns": 47.5
+      },
+      "S3": {
+        "median_ns": 144.79,
+        "p95_ns": 156.98
+      },
+      "SUM": {
+        "median_ns": 24.9,
+        "p95_ns": 25.42
+      },
+      "TRUST": {
+        "median_ns": 45.94,
+        "p95_ns": 46.15
+      }
+    }
+  },
+  "vectors": "d6135bf2c14d0a81b0d30e0f3d950970c66b4bf6a807fbf675d462dc9896a44f",
+  "wasm_bytes": 6261,
+  "wasm_memory": 131072
+}
