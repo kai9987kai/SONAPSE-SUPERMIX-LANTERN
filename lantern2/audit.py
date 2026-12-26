@@ -4,13 +4,12 @@ from dataclasses import replace
 from hashlib import sha256
 from itertools import product
 
-from .analysis import A, load_panel
+from .analysis import load_panel
 from .check import models
-from .design import ARMS, FITS, HELD, HOME, LOADS, PANELS, PROBE
+from .design import FITS, HELD, HOME, LOADS, PANELS, PROBE
 from .io import read, save
 from .model import Policy
 from .roster import groups
-from .score import MODES
 from .seal import review
 from .world import DECISIONS, layout
 

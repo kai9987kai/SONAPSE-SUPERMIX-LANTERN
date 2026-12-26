@@ -5,7 +5,7 @@ import json
 import struct
 
 from .check import models
-from .design import (ARMS, DEV, FITS, HELD, HOME, LOADS, PANELS, PROBE, ROOT, TEST,
+from .design import (ARMS, DEV, FITS, HELD, HOME, LOADS, PROBE, ROOT, TEST,
                      VALID)
 from .io import digest, read
 from .score import MODES, jobs, load_shard

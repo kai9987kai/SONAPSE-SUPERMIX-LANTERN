@@ -1,10 +1,9 @@
 """Interchange with the offline lab. Rebuild the entire trajectory from public edits."""
 import json
-from pathlib import Path
 
 from .abi import decode, frame
 from .check import models
-from .design import ARMS, DECISIONS, DEV, FITS, HELD, HOME, LOADS, PANELS, PROBE, TEST, VALID
+from .design import ARMS, DECISIONS, DEV, FITS, HELD, HOME, LOADS, PROBE, TEST, VALID
 from .io import digest, dumps
 from .model import CREDIT, SLOTS, Policy, records
 from .runtime import Native, record

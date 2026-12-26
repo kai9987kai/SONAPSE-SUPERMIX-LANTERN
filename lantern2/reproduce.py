@@ -11,6 +11,8 @@ from . import reliability
 from .analysis import analyze
 from .audit import audit
 from .check import conformance
+from .classic import classic
+from .diagnostics import study
 from .design import HOME, ROOT
 from .io import digest, dumps, read, save
 from .roster import roster
@@ -52,9 +54,7 @@ def integrity():
     experiment = read(HOME/"reliability/map.json")
     for mask, mode in enumerate(reliability.MODES):
         reliability.load(HOME, mask, experiment["traces"][mode])
-    if digest((ROOT/"web/index.html").read_bytes()) != "e719c84c925fdd89564fc82fd5b9bdb27432281564ae63ab9f5cb1e6688e7643":
-        raise ValueError("classic lab changed")
-    print("Verified the main freeze, 66 score shards and original lab.", flush=True)
+    print(f"Verified the main freeze, 66 score shards and {classic()} v1 files.", flush=True)
     return lock
 
 
@@ -99,6 +99,7 @@ def full(workers=3, destination=None):
     compare(result, "evidence/summary.json")
     compare((out/"evidence/table.csv").read_bytes(), "evidence/table.csv")
     compare(audit(out), "evidence/audit.json")
+    compare(study(out), "evidence/mechanisms.json")
     print("All outcomes, intervals, audits and interventions matched.", flush=True)
     risk = reliability.run(out, workers, read(HOME/"reliability/map.json"))
     compare(risk, "reliability/map.json")

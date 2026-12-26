@@ -10,7 +10,7 @@ import sys
 from native.platforms import CLANG, LIB, MSYS, RT, WINDOWS
 from .check import conformance, models
 from .design import FITS, HOME, ROOT
-from .io import digest, dumps, read, save
+from .io import digest, dumps, read
 from .runtime import NATIVE, OUT, Native
 from .world import layout
 from .model import Policy

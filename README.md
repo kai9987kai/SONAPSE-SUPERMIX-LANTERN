@@ -1,5 +1,19 @@
 # SONAPSE × SUPERMIX · LANTERN
 
+<!-- LANTERN2 BEGIN -->
+## LANTERN 2 · memory and delayed feedback
+
+[Open the offline workbench](v2/web/index.html) · [Run and replay](v2/README.md) · [Results and limitations](v2/RESULTS.md) · [Controller formats](v2/RUNTIME.md)
+
+Open `v2/web/index.html` in a browser, or run `python -m lantern2 lab` and visit [the local lab](http://127.0.0.1:8795/). Start with **Lost key**, click the eviction time, then edit the requested record. **Results** opens individual wins and losses. **Reliability** lets you change the probabilities of stale and incorrect feedback. **Classic v1** contains the original application.
+
+On a new internal benchmark, packing four records into the original 12 bytes improved four-key success by **13.57 and 10.69 percentage points** across the two panels. ECHO, a learned feedback controller, beat the selected fixed rule by **2.01 and 2.51 points**. It lost by 4.31 points during correlated sensor bursts. The [locked v2 protocol](v2/PROTOCOL.md) uses new mechanisms and a wider address range. The v1 conclusion still applies to v1.
+
+For a quick check use `python -m lantern2 smoke`. Use `python -m lantern2 full --workers 3` for a complete local rerun. The links and commands in the section below refer to the original release.
+
+## LANTERN 1 · released study
+
+<!-- LANTERN2 END -->
 **Not supported** · Internal experiment, 24 December 2026. Three slots with learned priority lost to four simple counters and a short buffer. The reference policy is **B5**. All 90 model files, including failed variants, are included.
 
 [Launch the interactive lab](https://huggingface.co/spaces/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [Trained controllers](https://huggingface.co/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [Evaluation dataset](https://huggingface.co/datasets/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [GitHub release](https://github.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN/releases/tag/v1.0.0) · [GitLab](https://gitlab.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN)

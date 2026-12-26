@@ -4,7 +4,7 @@ import shutil
 import numpy as np
 import pytest
 
-from lantern2.analysis import A, L, bootstrap, criterion, effects, weights
+from lantern2.analysis import A, L, bootstrap, criterion, weights
 from lantern2.audit import expected, Script
 from lantern2.design import ARMS, DEV, FITS, HELD, HOME, LOADS
 from lantern2.io import read

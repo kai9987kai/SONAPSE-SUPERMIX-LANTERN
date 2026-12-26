@@ -10,9 +10,9 @@ from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from lantern2.design import ARMS, HOME
-from lantern2.io import read
-from lantern2.replay import verify_replay
+from lantern2.design import ARMS, HOME  # noqa: E402
+from lantern2.io import read  # noqa: E402
+from lantern2.replay import verify_replay  # noqa: E402
 
 
 def download(page, selector, extension=".json"):
