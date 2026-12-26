@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>LANTERN 02 · Memory workbench</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.9Q6 2.5 7.3 3.2L21 11.1q1.1.9 0 1.8L7.3 20.8Q6 21.5 6 20.1Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7.5 5v14m9-14v14"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M5 5v14m14-14L9 12l10 7z"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8.5 8.5 0 1 1 2.2 7"/></symbol>
+  <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-import" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24"><path d="M4 5h3c4 0 6 14 10 14h3m-4-4 4 4-4 4M4 19h3c1.4 0 2.5-2 3.7-4m2.6-6C14.5 7 15.6 5 17 5h3m-4-4 4 4-4 4"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.4"/><circle cx="18" cy="5" r="2.4"/><circle cx="6" cy="19" r="2.4"/><path d="M6 7.4v9.2M18 7.4c0 7-12 2-12 9.2"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 4v16h18M7 15l4-5 4 2 5-7"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 10L3 7m9 5 9-5m-9 5v10"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.4 9.2a2.7 2.7 0 1 1 4.3 2.2c-1 .6-1.7 1-1.7 2.3M12 17v.1"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.1m4 4h.1m4 4h.1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M10 10v10"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><path d="M4 9v11h16V9M3 4h18v5H3zm7 9h4"/></symbol>
+</svg>
+<header class="top"><div class="wrap top-inner">
+  <a class="brand" href="#bench" id="brand" aria-label="LANTERN 2 home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#101c30"/>
+      <g fill="none" stroke="#70efd2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+      <path d="M10 14h20m-17 0 2 14h10l2-14M14 31h12M14 11l6-4 6 4"/><path d="m20 17 2.8 4.5L20 25l-2.8-3.5Z" fill="#70efd2"/></g>
+    </svg>
+    <span>LANTERN<small>SONAPSE × SUPERMIX</small></span><em>02</em>
+  </a>
+  <nav aria-label="Workspace">
+    <button data-view="bench" aria-current="page"><svg><use href="#i-board"/></svg>Workbench</button>
+    <button data-view="evidence"><svg><use href="#i-chart"/></svg>Results</button>
+    <button data-view="classic"><svg><use href="#i-archive"/></svg>Classic v1</button>
+  </nav>
+  <div class="tools">
+    <button id="guideBtn" class="icon" aria-label="Open guide" title="Guide and keyboard shortcuts"><svg><use href="#i-help"/></svg></button>
+    <button id="importBtn" class="quiet" aria-label="Import JSON replay"><svg><use href="#i-import"/></svg><span>Import</span></button>
+    <input type="file" id="importFile" accept=".json,application/json" hidden>
+    <button id="exportBtn" class="ink" aria-label="Export JSON replay"><svg><use href="#i-export"/></svg><span>Export</span></button>
+  </div>
+</div></header>
+<noscript>Enable JavaScript to use this offline instrument.</noscript>
+<div class="wrap" id="loading" role="status">Checking the offline archive…</div>
+<div id="fatal" class="wrap" role="alert" hidden></div>
+<main class="wrap" hidden id="main">
+<section id="bench" aria-labelledby="title">
+  <div class="intro">
+    <div><h1 id="title">Memory workbench</h1>
+      <p>Run two controllers on the same mission. Follow the signals they keep and lose.</p>
+    </div>
+    <div class="examples" id="examples" aria-label="Guided cases">
+      <button data-preset="capacity">Lost key</button><button data-preset="credit">Delayed credit</button><button data-preset="burst">Burst failure</button>
+    </div>
+  </div>
+  <button id="configButton" aria-expanded="false" aria-controls="config">
+    <span id="configLabel"></span><span id="configAction">Configure</span>
+  </button>
+  <div class="configure" id="config" aria-label="Mission controls">
+    <label><span>Panel</span><select id="panel" aria-label="Panel"></select></label>
+    <label><span>Mechanism</span><select id="family" aria-label="Mechanism"></select></label>
+    <div class="loadctl"><span>Active keys</span><div id="loads" role="group" aria-label="Active keys"></div></div>
+    <label><span>Signals</span><select id="mode" aria-label="Signals"></select></label>
+    <div class="case-control"><label for="layout">Layout <small id="lastLayout"></small></label><div>
+      <input type="number" id="layout" min="0" inputmode="numeric" step="1" aria-label="Layout number">
+      <button id="random" class="icon" title="Random layout" aria-label="Random layout"><svg><use href="#i-dice"/></svg></button></div>
+    </div>
+    <label><span>Fit</span><select id="fit" aria-label="Fit"></select></label>
+  </div>
+  <section class="instrument" aria-label="Live memory comparison">
+    <div class="instrument-top"><span id="runtime"><i></i>Local WASM</span><span id="path"></span>
+      <button id="nextSplit" title="Find the next differing decision"><svg><use href="#i-split"/></svg>Next difference</button>
+    </div>
+    <div class="machines">
+      <article class="machine a">
+        <div class="machine-head"><b>A</b><select id="armA" aria-label="Controller A"></select><span id="bytesA"></span></div>
+        <div class="mem" id="memoryA"></div><div class="answer" id="answerA"></div>
+      </article>
+      <div class="scope">
+        <div id="ring" aria-hidden="true"></div>
+        <div id="event" role="status" aria-live="off"></div>
+      </div>
+      <article class="machine b">
+        <div class="machine-head"><b>B</b><select id="armB" aria-label="Controller B"></select><span id="bytesB"></span></div>
+        <div class="mem" id="memoryB"></div><div class="answer" id="answerB"></div>
+      </article>
+    </div>
+    <div class="transport">
+      <div class="play-group">
+        <button class="icon" title="Back to tick 0" id="reset" aria-label="Reset to start"><svg><use href="#i-reset"/></svg></button>
+        <button class="icon" title="Previous tick (←)" id="prev" aria-label="Previous tick"><svg><use href="#i-prev"/></svg></button>
+        <button id="play" class="icon" aria-label="Play" title="Play or pause (Space)"><svg><use href="#i-play"/></svg></button>
+        <button class="icon" title="Next tick (→)" id="next" aria-label="Next tick"><svg><use href="#i-next"/></svg></button>
+      </div>
+      <div class="timeline-wrap">
+        <div id="timeline" aria-hidden="true"></div>
+        <input id="scrub" type="range" min="0" max="39" step="1" aria-label="Tick">
+      </div>
+      <output id="clock" for="scrub"></output>
+      <select id="speed" aria-label="Playback speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+    </div>
+  </section>
+  <section class="explain">
+    <div><div class="tag" id="moment"></div><p id="story"></p></div>
+    <div class="actions"><button id="undoAll" hidden>Clear edits</button><button id="branchBtn" class="ink"><svg><use href="#i-branch"/></svg>Edit this tick</button></div>
+  </section>
+  <div class="branch-bar" id="branchBar" hidden></div>
+  <section class="ledger section">
+    <div class="section-title"><div><h2>Decision log</h2><p id="criterion"></p></div>
+      <button id="goResults" class="quiet">Compare all runs<svg><use href="#i-arrow"/></svg></button>
+    </div>
+    <div id="decisions"></div>
+  </section>
+  <details class="section inspect" id="inspect"><summary>Inspect bytes and model scores</summary>
+    <div id="raw"></div>
+  </details>
+</section>
+<section id="evidence" hidden aria-label="Experiment results">
+  <div class="intro"><div><h1>Paired results</h1><p>Internal synthetic study · 13 controllers · five fits · two held mechanisms</p></div>
+    <button id="downloadCsv"><svg><use href="#i-export"/></svg>Save table</button>
+  </div>
+  <div id="findings"></div>
+  <div class="filterbar">
+    <label>Panel<select id="resPanel"></select></label><label>Mechanism<select id="resFamily"></select></label>
+    <label>Signals<select id="resMode"></select></label><label>Fit<select id="resFit"></select></label>
+    <label class="a">Controller A<select id="resA"></select></label>
+    <label class="b">Controller B<select id="resB"></select></label>
+  </div>
+  <div class="plots">
+    <article class="section"><h2>Mission success</h2><p>Choose a key count to inspect the paired outcomes.</p><div id="chart"></div></article>
+    <article class="section"><div id="pair"></div></article>
+  </div>
+  <section class="section ranking"><div class="section-title"><div><h2>All controllers</h2><p id="cohort"></p></div>
+    <label>Active keys<select id="resLoad"><option value="all">All</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+  </div><div id="leaderboard"></div></section>
+  <details class="section" id="methods"><summary>Intervals, controls and limits</summary><div id="methodBody"></div></details>
+</section>
+<footer><span>SONAPSE × SUPERMIX &nbsp; / &nbsp; LANTERN 02</span><span id="archiveStatus"></span></footer>
+</main>
+<section id="classic" hidden><iframe title="Original LANTERN v1 lab" id="classicFrame"></iframe></section>
+<dialog id="editDialog" aria-labelledby="editHeading">
+  <div class="dialog-top"><div><div class="tag">Counterfactual</div><h2 id="editHeading">Edit a tick</h2></div>
+    <button class="icon" data-close="editDialog" aria-label="Close editor"><svg><use href="#i-close"/></svg></button></div>
+  <p id="editText"></p>
+  <form id="editor">
+    <label>Apply to<select id="editSide"><option value="A">Controller A</option><option value="B">Controller B</option><option value="AB">Both</option></select></label>
+    <label>Intervention<select id="editKind"></select></label>
+    <div id="editValues"></div>
+    <p id="editHint"></p>
+    <div class="dialog-actions"><button type="button" id="removeEdit">Clear tick</button><button type="submit" class="ink">Run branch<svg><use href="#i-arrow"/></svg></button></div>
+  </form>
+</dialog>
+<dialog id="guide" aria-labelledby="guideHeading">
+  <div class="dialog-top"><div><div class="tag">Field guide</div><h2 id="guideHeading">Reading the workbench</h2></div>
+    <button class="icon" data-close="guide" aria-label="Close guide"><svg><use href="#i-close"/></svg></button></div>
+  <div id="guideBody"></div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+<script id="bank" type="application/json">{{bank}}</script>
+<script>{{engine.js}}</script>
+<script>{{charts.js}}</script>
+<script>{{app.js}}</script>
+</body>
+</html>
