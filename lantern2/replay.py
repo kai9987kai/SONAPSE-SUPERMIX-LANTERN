@@ -11,6 +11,7 @@ from .runtime import Native, record
 from .score import MODES
 from .web import PRACTICE
 from .world import RECEIPTS, layout
+from . import reliability as risk
 
 CONFIG = {"panel", "family", "mode", "fit", "load", "index", "A", "B"}
 SIDES = ("A", "B")
@@ -28,10 +29,13 @@ def validate(config, edits, tick):
     panel = config["panel"]
     family = config["family"]
     limits = {"valid": VALID, "primary": TEST, "confirmation": TEST,
-              "stress": PROBE, "practice": PRACTICE}
+              "stress": PROBE, "practice": PRACTICE, risk.BANK: risk.N}
+    if panel == risk.BANK and (family != risk.STAGE or config["load"] != 4):
+        raise ValueError("sensitivity requires four-key Switchyard")
+    modes = risk.MODES if panel == risk.BANK else MODES if panel in ("practice", "stress") else ("mixed",)
     if (type(panel) is not str or panel not in limits or
             family not in (DEV if panel == "valid" else HELD+DEV if panel == "practice" else HELD) or
-            config["mode"] not in (MODES if panel in ("practice", "stress") else ("mixed",)) or
+            config["mode"] not in modes or
             config["fit"] not in FITS or config["load"] not in LOADS or
             config["index"] not in range(limits[panel]) or any(config[s] not in ARMS for s in SIDES)):
         raise ValueError("unknown scenario")
@@ -116,14 +120,18 @@ class Branch:
 def replay(config, edits, tick, use_native=True):
     validate(config, edits, tick)
     c = config
-    m = layout(c["panel"], c["family"], c["index"]).project(c["load"], c["mode"])
+    base = layout(c["panel"], c["family"], c["index"])
+    sensitive = c["panel"] == risk.BANK
+    m = (risk.Scenario(base, risk.MODES.index(c["mode"])) if sensitive
+         else base.project(c["load"], c["mode"]))
     blobs = models()
     trace, outcomes = {}, {}
     for side in SIDES:
         agent = Branch(blobs[c["fit"], c[side]], [e for e in edits if e["side"] == side], use_native)
         outcomes[side] = m.run(agent)
         trace[side] = agent.rows
-    export = {"schema": "LNT2-replay/1", "lock": digest((HOME/"freeze.json").read_bytes()),
+    lock = HOME/"reliability"/"map.json" if sensitive else HOME/"freeze.json"
+    export = {"schema": "LNT2-replay/1", "lock": digest(lock.read_bytes()),
               "config": c, "edits": edits, "tick": tick, "trace": trace}
     return export, outcomes
 

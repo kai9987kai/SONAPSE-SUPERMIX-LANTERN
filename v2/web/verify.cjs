@@ -7,26 +7,37 @@ const json=name=>JSON.parse(read(name));
 const L=require('./engine.js');
 const digest=x=>createHash('sha256').update(x).digest('hex');
 const all=process.argv.includes('--full');
-const only=process.argv.includes('--bank');
-const checkHash=h=>createHash('sha256').update(h);
 
 async function main() {
   let data;
-  if (only) data=json('../../scratch/bank.json');
-  else {
+  {
     const html=read('index.html').toString('utf8');
-    for (const file of ['style.css','engine.js','charts.js','app.js'])
+    for (const file of ['style.css','risk.html','engine.js','charts.js','risk.js','app.js'])
       assert(html.includes(read(file).toString('utf8')), 'stale embedded '+file);
     const match=html.match(/<script id="bank" type="application\/json">(.+?)<\/script>/);
     assert(match,'missing bank');
     data=JSON.parse(match[1]);
   }
   const lock=json('../freeze.json'), refs={...lock.validation,...json('../evidence/receipts.json')};
+  const map=json('../reliability/map.json');
+  assert.equal(data.risk.lock,digest(read('../reliability/map.json')));
+  assert.deepEqual(data.risk.totals,map.by_mask);
+  assert.deepEqual(data.risk.uncertainty,json('../reliability/uncertainty.json'));
+  for (const [mode,ref] of Object.entries(map.traces)) refs['sensitivity-switchyard-'+mode+'-0000']=ref;
   assert.equal(data.lock,digest(read('../freeze.json')));
   assert.deepEqual(data.summary,json('../evidence/summary.json'));
   assert.deepEqual(Buffer.from(data.wasm,'base64'),read('../native/portable.wasm'));
   assert.deepEqual(Buffer.from(await L.inflate(data.classic)),read('../../web/index.html'));
   const bank=await L.Bank.open(data);
+  const risk=require('./risk.js');
+  for (const [key,row] of Object.entries(map.examples)) {
+    const [p,q]=key.split(',').map(x=>Number(x)/100);
+    for (const arm of data.arms) assert(Math.abs(row[arm]-risk.rate(data.risk,arm,p,q))<1e-12);
+  }
+  for (let i=0;i<=100;++i) {
+    const crossing=risk.roots(q=>risk.rate(data.risk,'ECHO',i/100,q)-risk.rate(data.risk,'MUTE',i/100,q));
+    assert.deepEqual(crossing,map.crossings[i]);
+  }
   for (const [key,b64] of Object.entries(data.blobs)) {
     assert.deepEqual(Buffer.from(b64,'base64'),read('../models/'+key+'.bin'));
   }
@@ -42,11 +53,12 @@ async function main() {
   }
   for (const [name,ref] of Object.entries(refs).sort()) {
     const [panel,family,mode,start]=name.split('-');
-    const n=ref.traces.episodes/(5*5*13);
+    const loads=panel==='sensitivity'?[4]:data.loads;
+    const n=ref.traces.episodes/(loads.length*5*13);
     const hashes={input:createHash('sha256'),sha256:createHash('sha256'),scores:createHash('sha256')};
     const view=Buffer.alloc(4);
     for (let index=+start;index<+start+(all?n:1);index++) {
-      for (const load of data.loads) {
+      for (const load of loads) {
         const config={panel,family,mode,index,load,fit:113,A:'P4',B:'S3'};
         const scene=bank.project(config);
         for (const fit of data.fits) {
@@ -56,7 +68,7 @@ async function main() {
             const run=bank.simulate(scene,m,[],onTick);
             const archived=bank.recorded(config,arm);
             let flag=Number(run.win);
-            if (arm==='P4' && load===4) {
+            if (arm==='P4' && load===4 && panel!=='sensitivity') {
               const key=inputs[8*35], edit={side:'A',tick:35,kind:'erase',value:key};
               const counter=bank.simulate(scene,m,[edit]);
               flag|=((counter.choices^run.choices)>>3)<<1;
@@ -85,7 +97,7 @@ async function main() {
     batches++;
     if (batches%10===0 && all) console.log(batches+' shards, '+steps.toLocaleString('en-US')+' ticks');
   }
-  if (all) assert.equal(steps,data.summary.parity.steps);
+  if (all) assert.equal(steps,data.summary.parity.steps+map.steps);
   const c={panel:'primary',family:'turntable',mode:'mixed',index:18,load:4,fit:113,A:'P4',B:'S3'};
   const original=bank.run(c);
   assert.equal(original.A.win,true);

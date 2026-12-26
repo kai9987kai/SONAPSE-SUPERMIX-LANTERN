@@ -191,10 +191,35 @@ def check(browser, width, height):
     assert classic.locator("#begin").is_visible()
     loc("[data-view=bench]").click()
     assert verify_replay(download(page, "#exportBtn"))[0]["config"] == cycled["config"]
+    loc("[data-view=risk]").click()
+    span(page)
+    assert "16.02%" in loc("#threshold").text_content()
+    assert "7.64%" in loc("#threshold").text_content()
+    assert "+4.53 pp" in loc("#estimate").text_content()
+    loc("#reversal").focus()
+    for _ in range(10):
+        page.keyboard.press("ArrowRight")
+    assert "+1.68 pp" in loc("#estimate").text_content()
+    loc('#heat [data-p="70"][data-q="30"]').click()
+    assert loc("#drift").input_value() == "70" and loc("#reversal").input_value() == "30"
+    loc("#riskRef").select_option("RULE")
+    loc("#driftKey").select_option("2")
+    loc("#errorKey").select_option("1")
+    assert loc("#riskLinks button").first.is_enabled()
+    loc("#riskLinks button").first.click()
+    risk, comparison = verify_replay(download(page, "#exportBtn"))
+    assert risk["config"]["mode"] == "mask06" and risk["config"]["panel"] == "sensitivity"
+    assert comparison["A"][2] and not comparison["B"][2]
+    assert loc("#loads button").first.is_disabled()
+    loc("#goResults").click()
+    assert loc("#risk").is_visible()
+    loc("#riskReset").click()
+    assert loc("#reversal").input_value() == "0" and loc("#drift").input_value() == "21"
+    assert "+4.53 pp" in loc("#estimate").text_content()
     assert not errors, errors
     assert not [url for url in requests if not url.startswith(("file:", "blob:", "data:"))], requests
     page.close()
-    print(f"{width}x{height} offline, controls, branches, import, 143 totals and v1 passed", flush=True)
+    print(f"{width}x{height} offline, controls, branches, import, 143 totals, reliability and v1 passed", flush=True)
 
 
 if __name__ == "__main__":

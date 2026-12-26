@@ -413,3 +413,48 @@ tbody button:hover {text-decoration:underline}
   #configLabel {font-size:11px}
   #configButton {padding:9px}
 }
+.risk-controls,.risk-cases {display:grid;grid-template-columns:1fr 1fr .82fr;align-items:center;gap:24px}
+.risk-cases {margin:18px 0}
+.risk-controls label,.risk-cases label {color:var(--muted);font-size:13px;font-weight:600;min-width:0}
+.risk-controls select,.risk-cases select {width:100%;color:var(--ink);margin:6px 0 0}
+.risk-controls output {font:700 16px var(--mono);float:right;color:var(--ink)}
+.risk-controls input {display:block;width:100%;accent-color:var(--teal);margin:7px 0 0;padding:0;height:32px}
+#heat {margin:16px 0 8px}
+#heat svg {width:100%;max-height:370px;font:12px var(--mono);fill:var(--muted)}
+#heat rect {cursor:pointer}
+#heat rect:hover {stroke:#152338;stroke-width:1.7px}
+.heatLegend {display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:600;color:#4c5f72}
+.heatLegend i {height:11px;flex:1;border-radius:5px;background:linear-gradient(90deg,#c96215,#eef2f7,#007d6e)}
+.risk-plots .small {font-size:12px;margin:14px 0 0}
+#estimate .pair-delta {color:var(--solid);margin:4px 0}
+#threshold {line-height:1.6;font-size:14px;color:#283b58;background:#f2f5fa;padding:14px 16px;border-radius:9px;margin:18px 0}
+#threshold small {display:block;color:var(--muted);margin-top:5px}
+#riskRates>div {display:flex;align-items:center;gap:13px;margin:0 0 14px;font:13px var(--mono)}
+#riskRates b {width:53px}
+#riskRates strong {width:61px;text-align:right}
+#riskRates span {flex:1;background:#edf1f7;border-radius:5px;height:11px}
+#riskRates i {display:block;background:var(--solid,#8196af);border-radius:5px;height:100%}
+#caseWeight,#riskLinks span {font-size:14px;color:var(--muted)}
+#riskLinks {margin:0;justify-content:start;flex-wrap:wrap}
+#riskLinks button {max-width:220px}
+.noteBody {padding:16px 22px}
+.noteBody p+p {margin-top:9px}
+@media(max-width:1100px) {nav {gap:13px}}
+@media(max-width:885px) {
+  .risk-controls,.risk-cases {grid-template-columns:1fr 1fr;gap:14px}
+  .risk-controls label:last-child,#caseWeight {grid-column:1/-1}
+  .risk-plots {grid-template-columns:1fr}
+  nav {gap:9px}
+  .brand em {display:none}
+}
+@media(max-width:760px) {nav {gap:4px} nav button {font-size:12px} nav svg {display:none}}
+@media(max-width:560px) {
+  .risk-controls,.risk-cases {grid-template-columns:1fr}
+  .risk-controls {gap:9px}
+  #heat svg {font-size:16px}
+  #riskLinks {gap:8px}
+  #riskLinks button {max-width:100%;font-size:12px}
+  .heatLegend {font-size:10px}
+  .top-inner nav button {padding:0 2px}
+}
+@media(max-width:365px) {nav button {font-size:11px}}

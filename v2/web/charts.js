@@ -14,7 +14,7 @@ function createResults({bank,$,options,arms,label,panels,modes,families,filtered
     const key=JSON.stringify(c);
     if (key!==lastCfg) {
       lastCfg=key;
-      q={panel:c.panel==='practice'?'primary':c.panel,family:'all',mode:c.panel==='stress'?c.mode:'mixed',
+      q={panel:['practice','sensitivity'].includes(c.panel)?'primary':c.panel,family:'all',mode:c.panel==='stress'?c.mode:'mixed',
          fit:'all',load:String(c.load),A:c.A,B:c.B};
     }
     arrange(); redraw();

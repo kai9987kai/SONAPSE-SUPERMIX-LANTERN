@@ -9,6 +9,7 @@ from .design import (ARMS, DEV, FITS, HELD, HOME, LOADS, PANELS, PROBE, ROOT, TE
                      VALID)
 from .io import digest, read
 from .score import MODES, jobs, load_shard
+from . import reliability as risk
 from .seal import review
 from .world import layout
 
@@ -58,7 +59,24 @@ def bank():
     summary = read(HOME/"evidence"/"summary.json")
     if len(scores) != summary["parity"]["episodes"]*4:
         raise ValueError("incomplete score index")
+    path = HOME/"reliability"/"map.json"
+    report = read(path)
+    desc = {"count": risk.N, "draw": len(draws), "fixed": 4, "modes": {}}
+    decks[risk.BANK] = {risk.STAGE: desc}
+    for x in risk.base_layouts():
+        draws.extend(DRAW.pack(*x.order, *x.signs, *x.drift, *x.schedule,
+                               *(j for sample in x.draws for j in sample),
+                               *x.idle, *x.acknowledgements))
+    for mask, mode in enumerate(risk.MODES):
+        desc["modes"][mode] = len(scores)
+        raw, _ = risk.load(HOME, mask, report["traces"][mode])
+        scores.extend(raw)
+    if len(scores) != (summary["parity"]["episodes"]+report["episodes"])*4:
+        raise ValueError("incomplete sensitivity index")
     return {
+        "risk": {"n": report["n"], "totals": report["by_mask"], "episodes": report["episodes"],
+                 "uncertainty": read(HOME/"reliability"/"uncertainty.json"),
+                 "lock": digest(path.read_bytes())},
         "version": 2, "lock": summary["lock"], "arms": ARMS, "fits": FITS, "loads": LOADS,
         "decks": decks, "wasm": b64((HOME/"native"/"portable.wasm").read_bytes()),
         "blobs": {f"{fit}/{arm}": b64(blob) for (fit, arm), blob in models().items()},
@@ -71,7 +89,7 @@ def bank():
 def render():
     data = json.dumps(bank(), separators=(",", ":"), allow_nan=False)
     template = (WEB/"template.html").read_text(encoding="utf8")
-    for key in ("style.css", "engine.js", "charts.js", "app.js"):
+    for key in ("style.css", "risk.html", "engine.js", "charts.js", "risk.js", "app.js"):
         marker = "{{"+key+"}}"
         if template.count(marker) != 1:
             raise ValueError("missing include "+key)

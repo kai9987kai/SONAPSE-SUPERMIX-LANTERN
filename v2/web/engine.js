@@ -138,6 +138,7 @@ const Lantern2 = (() => {
       ok(typeof c.panel==='string' && Object.hasOwn(d.decks,c.panel) &&
          typeof c.family==='string' && Object.hasOwn(d.decks[c.panel],c.family),'Unknown scenario');
       const deck=d.decks[c.panel][c.family];
+      ok(!deck.fixed || c.load===deck.fixed,'Unsupported key count for this panel');
       ok(int(c.index,0,deck.count-1) && typeof c.mode==='string' && Object.hasOwn(deck.modes,c.mode) &&
          d.loads.includes(c.load) && d.fits.includes(c.fit) && d.arms.includes(c.A) &&
          d.arms.includes(c.B),'Invalid layout, load, mode, fit or controller');
@@ -158,9 +159,10 @@ const Lantern2 = (() => {
       }
     }
     offset(c) {
-      const base=this.data.decks[c.panel][c.family].modes[c.mode];
+      const deck=this.data.decks[c.panel][c.family],base=deck.modes[c.mode];
       if (base<0) return -1;
-      return base+((c.index*5+(c.load-2))*5+this.data.fits.indexOf(c.fit))*this.data.arms.length*4;
+      const position=deck.fixed?c.index:c.index*5+c.load-2;
+      return base+(position*5+this.data.fits.indexOf(c.fit))*this.data.arms.length*4;
     }
     recorded(c,arm) {
       const off=this.offset(c);
@@ -174,10 +176,11 @@ const Lantern2 = (() => {
       const d=this.draws.subarray(start,start+368);
       const view=new DataView(d.buffer,d.byteOffset,d.length);
       const keys=[], before=[], after=[], tape=new Uint8Array(320);
+      const mask=panel==='sensitivity'?Number(mode.slice(4)):null;
       for (let k=0;k<load;k++) {
         keys.push(mode==='permuted' ? (5*d[k]+3)%6 : d[k]);
         before.push(signed(d[6+k]));
-        const drift=view.getUint16(12+k*2,true);
+        const drift=mask!==null&&k<2?(mask&(1<<k)?0:999):view.getUint16(12+k*2,true);
         after.push(before[k]*(drift<(mode==='clean'?0:mode==='volatile'?700:210)?-1:1));
       }
       for (let t=0;t<40;++t) {
@@ -203,7 +206,7 @@ const Lantern2 = (() => {
         }
       }
       const link=mode==='blackout'||mode==='silent'?0:mode==='invert'?-1:1;
-      return {family,keys,before,after,tape,link,ack:d.slice(364,368)};
+      return {family,keys,before,after,tape,link,ack:d.slice(364,368),mask};
     }
 
     simulate(scene,machine,edits=[],sink=null) {
@@ -226,6 +229,7 @@ const Lantern2 = (() => {
           reply=ack[ri++];
           f[0]=keys[addresses[reply]];
           f[7]=link*((hits>>reply)&1?1:-1);
+          if (scene.mask!==null && reply<2 && (scene.mask&(4<<reply))) f[7]=-signed(f[7]);
         }
         const edit=changed?.get(t);
         if (edit) {
@@ -285,14 +289,16 @@ const Lantern2 = (() => {
       for (const side of channels) {
         trace[side]=run[side].history.map(h=>[hex(h.frame),h.proposal,h.action,hex(h.state),h.score,...h.forecast]);
       }
-      return {schema:'LNT2-replay/1',lock:this.data.lock,config:c,edits,tick,trace};
+      const lock=c.panel==='sensitivity'?this.data.risk.lock:this.data.lock;
+      return {schema:'LNT2-replay/1',lock,config:c,edits,tick,trace};
     }
     import(raw) {
       ok(typeof raw==='string' && raw.length<=65536, 'Replay exceeds 64 KiB');
       const obj=JSON.parse(raw);
       ok(exact(obj,['schema','lock','config','edits','tick','trace']) &&
-         obj.schema==='LNT2-replay/1' && obj.lock===this.data.lock,'Unknown replay version or study');
+         obj.schema==='LNT2-replay/1','Unknown replay version');
       const fresh=this.export(obj.config,obj.edits,obj.tick);
+      ok(obj.lock===fresh.lock,'Unknown study');
       ok(exact(obj.trace,channels) && channels.every(s=>JSON.stringify(fresh.trace[s])===JSON.stringify(obj.trace[s])),
          'Replay changed. The recorded trace did not match recomputation.');
       return fresh;

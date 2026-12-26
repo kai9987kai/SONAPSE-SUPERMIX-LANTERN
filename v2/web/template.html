@@ -41,6 +41,7 @@
   <nav aria-label="Workspace">
     <button data-view="bench" aria-current="page"><svg><use href="#i-board"/></svg>Workbench</button>
     <button data-view="evidence"><svg><use href="#i-chart"/></svg>Results</button>
+    <button data-view="risk"><svg><use href="#i-cube"/></svg>Reliability</button>
     <button data-view="classic"><svg><use href="#i-archive"/></svg>Classic v1</button>
   </nav>
   <div class="tools">
@@ -145,6 +146,7 @@
   </div><div id="leaderboard"></div></section>
   <details class="section" id="methods"><summary>Intervals, controls and limits</summary><div id="methodBody"></div></details>
 </section>
+{{risk.html}}
 <footer><span>SONAPSE × SUPERMIX &nbsp; / &nbsp; LANTERN 02</span><span id="archiveStatus"></span></footer>
 </main>
 <section id="classic" hidden><iframe title="Original LANTERN v1 lab" id="classicFrame"></iframe></section>
@@ -169,6 +171,7 @@
 <script id="bank" type="application/json">{{bank}}</script>
 <script>{{engine.js}}</script>
 <script>{{charts.js}}</script>
+<script>{{risk.js}}</script>
 <script>{{app.js}}</script>
 </body>
 </html>

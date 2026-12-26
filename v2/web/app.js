@@ -5,9 +5,13 @@ const data=JSON.parse($('bank').textContent);
 const armNames={S3:'3 slots',P4:'4 packed slots',P6:'6 packed slots',NOW:'Reactive',LAST:'Last sign',
   SUM:'Vote sum',LEAK:'Leaky buffer',TRUST:'Trust receipt',RULE:'Fixed rule',CUE:'Cue only',
   ECHO:'Learned credit',MUTE:'Muted credit',INVERT:'Inverted credit'};
-const panels={primary:'Primary',confirmation:'Confirmation',stress:'Stress',valid:'Validation',practice:'Practice'};
+const panels={primary:'Primary',confirmation:'Confirmation',stress:'Stress',valid:'Validation',practice:'Practice',sensitivity:'Reliability'};
 const families={relay:'Relay',offset:'Offset',turntable:'Turntable',switchyard:'Switchyard'};
 const modes={mixed:'Mixed',clean:'Clean',blackout:'Blackout',invert:'Reversed',burst:'Burst',volatile:'Volatile',silent:'Silent',permuted:'Renamed'};
+for (let i=0;i<16;++i) {
+  const flags=['none','1','2','both'];
+  modes['mask'+String(i).padStart(2,'0')]='Shift '+flags[i&3]+' · flip '+flags[i>>2];
+}
 const cases={
   capacity:{panel:'primary',family:'turntable',mode:'mixed',load:4,index:18,fit:113,A:'P4',B:'S3'},
   credit:{panel:'primary',family:'switchyard',mode:'mixed',load:4,index:5,fit:113,A:'ECHO',B:'RULE'},
@@ -63,7 +67,9 @@ function setControls() {
   options($('fit'),data.fits.map(v=>[v,v]),c.fit);
   $('layout').max=deck.count-1; $('layout').value=c.index;
   $('lastLayout').textContent='0–'+(deck.count-1);
-  $('loads').innerHTML=data.loads.map(n=>'<button data-load="'+n+'" aria-pressed="'+(c.load===n)+'">'+n+'</button>').join('');
+  $('loads').innerHTML=data.loads.map(n=>'<button data-load="'+n+'" aria-pressed="'+(c.load===n)+'"'+
+    (deck.fixed && deck.fixed!==n?' disabled':'')+'>'+n+'</button>').join('');
+  $('mode').title=modes[c.mode];
   for (const side of L.channels) options($('arm'+side),arms(),c[side]);
   for (const btn of $('examples').querySelectorAll('button')) {
     const example=cases[btn.dataset.preset];
@@ -72,7 +78,8 @@ function setControls() {
   $('path').textContent=(edits.length?'Edited branch':c.panel==='practice'?'Practice':'Verified replay')+
     '  /  '+families[c.family]+' '+String(c.index).padStart(3,'0');
   $('criterion').textContent=goals[c.family];
-  $('configLabel').textContent=families[c.family]+' · '+c.load+' keys · '+modes[c.mode];
+  $('configLabel').textContent=families[c.family]+' · '+c.load+' keys · '+(deck.fixed?'Reliability':modes[c.mode]);
+  $('goResults').firstChild.textContent=deck.fixed?'See reliability map':'Compare all runs';
   $('undoAll').hidden=!edits.length;
   $('branchBar').hidden=!edits.length;
   const outcome=r=>r.win?'pass':'fail';
@@ -93,7 +100,8 @@ function adjust(fields) {
   const decks=data.decks[conf.panel];
   if (!Object.hasOwn(decks,conf.family)) conf.family=Object.keys(decks)[0];
   const deck=decks[conf.family];
-  if (!Object.hasOwn(deck.modes,conf.mode)) conf.mode='mixed';
+  if (!Object.hasOwn(deck.modes,conf.mode)) conf.mode=Object.keys(deck.modes)[0];
+  if (deck.fixed) conf.load=deck.fixed;
   conf.index=Math.min(conf.index,deck.count-1);
   if (edits.length) toast('Changed the scenario and cleared its temporary edits.');
   configure(conf);
@@ -248,7 +256,7 @@ function explain(a,b) {
     story='The feedback belongs to the command at '+jump(when)+'. ';
     if (a.frame[7]||b.frame[7]) {
       story+='A received '+num(L.signed(a.frame[7]))+' for '+name+' and B received '+num(L.signed(b.frame[7]))+' for '+keyName(b.key)+'.';
-      if (c.mode==='invert'||branch) story+=' This channel can be altered.';
+      if (c.mode==='invert'||branch||c.panel==='sensitivity') story+=' This channel can be altered.';
     } else story+='No signed feedback reached either controller.';
   } else {
     const lost=[];
@@ -407,6 +415,7 @@ async function changeView(name) {
   $('main').hidden=name==='classic';
   $('classic').hidden=name!=='classic';$('bench').hidden=name!=='bench';$('evidence').hidden=name!=='evidence';
   for (const id of ['exportBtn','importBtn','guideBtn']) $(id).hidden=name==='classic';
+  $('risk').hidden=name!=='risk';
   if (name==='evidence') results.enter(c);
   if (name==='classic'&&!$('classicFrame').hasAttribute('srcdoc')) {
     $('classicFrame').srcdoc=new TextDecoder().decode(await L.inflate(data.classic));
@@ -451,7 +460,7 @@ function wire() {
   };
   $('editSide').onchange=editRows;$('editKind').onchange=editValues;
   $('editor').onsubmit=e=>{e.preventDefault();apply();};$('removeEdit').onclick=()=>apply(true);
-  $('goResults').onclick=()=>changeView('evidence');
+  $('goResults').onclick=()=>changeView(c.panel==='sensitivity'?'risk':'evidence');
   $('guideBtn').onclick=()=>{pause();$('guide').showModal();};
   document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
   $('exportBtn').onclick=()=>{
@@ -497,7 +506,8 @@ async function init() {
   bank=await L.Bank.open(data);
   results=createResults({bank,$,options,arms,label,panels,modes,families,filtered,icon,download,
     open:(cfg,at)=>{configure(cfg,at);changeView('bench');}});
-  $('archiveStatus').textContent=data.summary.parity.episodes.toLocaleString('en-US')+' runs · offline archive · '+data.lock.slice(0,10);
+  createRisk({bank,$,options,label,icon,open:(cfg,at)=>{configure(cfg,at);changeView('bench');}});
+  $('archiveStatus').textContent=(data.summary.parity.episodes+data.risk.episodes).toLocaleString('en-US')+' runs · offline archive · '+data.lock.slice(0,10);
   configure(c);wire();$('loading').hidden=true;$('main').hidden=false;
 }
 init().catch(err=>{$('loading').hidden=true;$('fatal').hidden=false;

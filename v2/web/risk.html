@@ -1,0 +1,44 @@
+<section id="risk" hidden aria-label="Feedback reliability">
+  <div class="intro">
+    <div><h1>When does feedback help?</h1><p>Switchyard · four active keys · 512 fresh layouts · five frozen fits</p></div>
+    <button id="riskReset"><svg><use href="#i-reset"/></svg>Reset probabilities</button>
+  </div>
+  <div class="risk-controls section">
+    <label>Sign change probability per key <output id="pValue" for="drift"></output>
+      <input id="drift" type="range" min="0" max="100" step="1" value="21">
+    </label>
+    <label>Error probability per receipt <output id="qValue" for="reversal"></output>
+      <input id="reversal" type="range" min="0" max="100" step="1" value="0">
+    </label>
+    <label>Compare ECHO with<select id="riskRef"></select></label>
+  </div>
+  <div class="plots risk-plots">
+    <article class="section"><h2>Expected success gap</h2><p id="mapCaption"></p>
+      <div id="heat"></div><div class="heatLegend"><span>Comparator leads</span><i></i><span>ECHO leads</span></div>
+      <p class="small">Choose a square or use the sliders. Each percentage is an independent probability.</p>
+    </article>
+    <article class="section">
+      <div class="tag">Expected change in success</div>
+      <div id="estimate" aria-live="polite"></div>
+      <div id="threshold"></div>
+      <div id="riskRates"></div>
+    </article>
+  </div>
+  <section class="section">
+    <div class="section-title"><div><h2>Inspect a specific outcome</h2>
+      <p>These 16 possibilities share the same initial conditions. Open a disagreement at the first different decision.</p></div>
+    </div>
+    <div class="risk-cases">
+      <label>Change the sign of<select id="driftKey"></select></label>
+      <label>Reverse feedback for<select id="errorKey"></select></label>
+      <div id="caseWeight"></div>
+    </div><div id="riskLinks" class="open-examples"></div>
+  </section>
+  <details class="section"><summary>How the sensitivity test works</summary>
+    <div class="noteBody">
+      <p>The first two input keys are requested again after their feedback arrives, sometimes in reverse order. We vary two sign changes and two false receipts independently. Every other draw stays fixed within a layout. The same 13 controllers face all 16 cases, including cases with zero probability at the current slider settings.</p>
+      <p>For each pattern, multiply its success rate by the probability of that pattern and add the 16 contributions. This integrates the four binary changes exactly for this sample. A point where the two expected rates tie is a root of a quadratic in the receipt error probability.</p>
+      <p>This is a separate descriptive sensitivity study. It cannot establish reliability outside these synthetic layouts. Correlated sensor bursts are a different failure mode. See Results for that comparison.</p>
+    </div>
+  </details>
+</section>
