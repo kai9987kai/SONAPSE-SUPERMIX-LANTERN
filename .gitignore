@@ -2,6 +2,7 @@ __pycache__/
 .pytest_cache/
 *.pyc
 native/build/
+/v2/native/build/
 scratch/
 dist/
 reproduction/
