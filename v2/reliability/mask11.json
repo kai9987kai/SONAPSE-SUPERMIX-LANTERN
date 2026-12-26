@@ -1,0 +1,11 @@
+{
+  "context": "2c9323f8b3e8bf203f0e2349bc4619f631bda16aa2a68b2a403fe49e03854e3f",
+  "mask": 11,
+  "scores": "63b8e95f2755064c5865fe7b982d37bb67dba78542bda2de3caae9806ac6fb7a",
+  "traces": {
+    "episodes": 33280,
+    "input": "38c14829cc0d3031aacd459347126154685f6a910b7ebddfa4b041625129dc2d",
+    "sha256": "07a4904659407577217bad8c33127e4abc30b2855fa1a02e47f350533dbc5ba0",
+    "steps": 1331200
+  }
+}
