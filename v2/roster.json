@@ -1,0 +1,79 @@
+{
+  "ordered": {
+    "confirmation-switchyard": {
+      "digest": "54917838ad79eb57aa9f55b7ca277d1b80b421e2683340f20172072e9a784d01",
+      "layouts": 1024
+    },
+    "confirmation-turntable": {
+      "digest": "7a9d73dc0e4b6f5f5dbbb74f6c2a25c946444a3856549a13559f140a3df35d0c",
+      "layouts": 1024
+    },
+    "primary-switchyard": {
+      "digest": "7cf5ddc2538429646edb68287b4f3f070ce98f84badd262bb00ee72fe09161db",
+      "layouts": 1024
+    },
+    "primary-turntable": {
+      "digest": "430d8a079aec3bafcf0c1c33ca3a5be8039fc28a63a0cc428cca3d80eb1e7ef8",
+      "layouts": 1024
+    },
+    "stress-switchyard": {
+      "digest": "801653f0bdb8f324f80f1fc39ded788d6f210e1dfe95a895b6f98213b1281e6c",
+      "layouts": 64
+    },
+    "stress-turntable": {
+      "digest": "43fd7c8bba605b66fdeef99f439a2c7abf5dc11a723843b3bbd489002c80bfe7",
+      "layouts": 64
+    },
+    "train-offset-113": {
+      "digest": "7afdadd0582869f9f066ae2c6f74552fb2bfb56e63da0031c4c9c6107ec9df69",
+      "layouts": 128
+    },
+    "train-offset-227": {
+      "digest": "c4284171b77837528882af683990137c9be67847fde075e1c4845f5b692cbae8",
+      "layouts": 128
+    },
+    "train-offset-331": {
+      "digest": "d603774dc6c595cfe491decd76f918d153bca9c1e5405d1b95b8a815031951c3",
+      "layouts": 128
+    },
+    "train-offset-449": {
+      "digest": "79ffd491b0dc1400c2defb4ff4570479e7f34f52055d6c961446cb5bb3f17299",
+      "layouts": 128
+    },
+    "train-offset-557": {
+      "digest": "70ffff283014d606bca1ed6c0a69b04be862d4207d90d53eea64f08af7b9fcae",
+      "layouts": 128
+    },
+    "train-relay-113": {
+      "digest": "8821c185f96c39d5cf9c10ca73eb8a01ba9c1a62281fbf5bb87a8af06bf680cd",
+      "layouts": 128
+    },
+    "train-relay-227": {
+      "digest": "28fe634e6bcbdc5a0bc1e939176718c14baa77a1cee9ff77710ff352291eecb1",
+      "layouts": 128
+    },
+    "train-relay-331": {
+      "digest": "44d067e28b4b1a9b80a52268107b9f8b634747a65769f1ef22617ee56e449bec",
+      "layouts": 128
+    },
+    "train-relay-449": {
+      "digest": "e23b74c50c5b0648e4c27ee7129e7dfd72f77c655bf6650ac82c72f4dda1107b",
+      "layouts": 128
+    },
+    "train-relay-557": {
+      "digest": "c49b6c8b086db688988b1b61bfbefb9674d1cc15081fda4ce1f79e77f8f1a20e",
+      "layouts": 128
+    },
+    "valid-offset": {
+      "digest": "6dd12e69e859ff9392748b8694e53dc1ee9ba40ff516b3c932989a971ae576c0",
+      "layouts": 64
+    },
+    "valid-relay": {
+      "digest": "6ae9bc18293412b6c5a7ecec3f6bcc26f595f7bb866d31b2d5029a96bff7d4ac",
+      "layouts": 64
+    }
+  },
+  "unique_full_draws": 5632,
+  "unique_seeds": 5632,
+  "version": "LNT2-r1"
+}

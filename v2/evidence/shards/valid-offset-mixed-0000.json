@@ -1,0 +1,19 @@
+{
+  "context": "370ae26896651361d60891d05385abd98926315e55f857c8c51948b5b1927ac6",
+  "interventions": {
+    "episodes": 320,
+    "input": "9591084b386008be4bfa6a1a93484af5676c54ea07b5c37685a612f49684f08d",
+    "sha256": "7e02f2bec1196edd6f795c04ac180ee9e73aa18fca2187ace2da27ba49d3b5d7",
+    "steps": 320
+  },
+  "job": "valid-offset-mixed-0000",
+  "raw_bytes": 83200,
+  "scores": "c1b0d3dd8be54c8c121727a33bda168b988343f52da88010a63628c219cfd255",
+  "traces": {
+    "episodes": 20800,
+    "input": "cdd16b7064b00a509b0a787846b2ca8e674bf4e6a372a074123a1fc31d9975d9",
+    "sha256": "134c1bb465094d1fe8d60057183d4880749a8414d6dcc02fb9144694970b48cf",
+    "steps": 832000
+  },
+  "version": "LNT2-r1"
+}

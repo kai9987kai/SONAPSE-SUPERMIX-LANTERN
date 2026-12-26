@@ -1,0 +1,9 @@
+{
+  "max_worker_bytes": 57327616,
+  "new_shards_s": {
+    "valid-offset-mixed-0000": 14.166,
+    "valid-relay-mixed-0000": 14.171
+  },
+  "wall_s": 14.54,
+  "workers": 2
+}
