@@ -1,7 +1,9 @@
 # SONAPSE × SUPERMIX · LANTERN
 
 <!-- LANTERN2 BEGIN -->
-## LANTERN 2 · memory and delayed feedback
+## LANTERN 2 · memory and delayed feedback · v2.0.0
+
+[Launch the workbench](https://huggingface.co/spaces/Kai9987kai/SONAPSE-SUPERMIX-LANTERN) · [Download the release](https://github.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN/releases/tag/v2.0.0) · [65 controller files](https://huggingface.co/Kai9987kai/SONAPSE-SUPERMIX-LANTERN/tree/v2.0.0/v2/models) · [Paired evaluation data](https://huggingface.co/datasets/Kai9987kai/SONAPSE-SUPERMIX-LANTERN/tree/v2.0.0) · [GitLab release](https://gitlab.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN/-/releases/v2.0.0)
 
 [Open the offline workbench](v2/web/index.html) · [Run and replay](v2/README.md) · [Results and limitations](v2/RESULTS.md) · [Controller formats](v2/RUNTIME.md)
 
@@ -12,6 +14,8 @@ Try **Test signal loss** on the same mission. The lab reruns every single and pa
 On a new internal benchmark, packing four records into the original 12 bytes improved four-key success by **13.57 and 10.69 percentage points** across the two panels. ECHO, a learned feedback controller, beat the selected fixed rule by **2.01 and 2.51 points**. It lost by 4.31 points during correlated sensor bursts. The [locked v2 protocol](v2/PROTOCOL.md) uses new mechanisms and a wider address range. The v1 conclusion still applies to v1.
 
 For a quick check use `python -m lantern2 smoke`. Use `python -m lantern2 full --workers 3` for a complete local rerun. The links and commands in the section below refer to the original release.
+
+The [public implementation](https://github.com/kai9987kai/SONAPSE-SUPERMIX-LANTERN/tree/c1fd610dbd27a5430c4d6a923f8f5475548cd9c4) has the same Git tree as the tested local research revision `7739649427c85bc52539eee1812b817453b1bb73`. The release commit adds these links. The v2.0.0 dataset has 2,238,080 rows covering validation, both evaluation panels, stress and reliability. Use the `v2` configuration for these rows. The original data remain in the default configuration. To run the original lab, choose **Classic v1** in the workbench or open [the standalone Classic lab](https://huggingface.co/spaces/Kai9987kai/SONAPSE-SUPERMIX-LANTERN/resolve/v1.0.0/index.html).
 
 ## LANTERN 1 · released study
 
