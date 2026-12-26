@@ -39,6 +39,14 @@ class Audit:
         self.steps += ticks
         self.episodes += 1
 
+    def snapshot(self, blob, state, raw, expected):
+        """Single-step intervention using a supplied pre-decision state."""
+        self.stream.extend(struct.pack("<BI", len(blob) | 128, 1))
+        self.stream.extend(blob+state+raw)
+        self.trace.update(expected)
+        self.steps += 1
+        self.episodes += 1
+
     def finish(self):
         expected = dict(episodes=self.episodes, steps=self.steps, sha256=self.trace.hexdigest())
         check = sp.run(["node", str(NATIVE/"verify.cjs"), str(NATIVE/"portable.wasm")],
