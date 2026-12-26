@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from lantern2.design import ARMS, HOME  # noqa: E402
 from lantern2.io import read  # noqa: E402
+from lantern2.omissions import branch, verify_report  # noqa: E402
 from lantern2.replay import verify_replay  # noqa: E402
 
 
@@ -32,6 +33,58 @@ def span(page):
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     assert page.evaluate("""() => [...document.querySelectorAll('.machine, .instrument, .configure, .plots, .filterbar')]
       .filter(el=>el.offsetWidth).every(el=>el.scrollWidth<=el.clientWidth+1)""")
+
+
+def loss_panel(page, original, width):
+    loc = page.locator
+    loc("#lossBtn").click()
+    expect(loc("#lossOverview")).to_contain_text("406 ways")
+    assert loc("#lossGrid .single").count() == 0 and loc("#lossGrid .double").count() == 2
+    assert loc("#lossRows button").count() == 1
+    assert page.evaluate("""() => ['lossPanel','lossStats','lossRows'].every(id=>{
+        const el=document.getElementById(id); return el.scrollWidth<=el.clientWidth+1;})""")
+    if width < 500:
+        assert loc("#lossScroll").is_visible()
+        loc("#lossLater").click()
+        assert loc("#lossGrid").evaluate("el=>el.scrollLeft") > 0
+        loc("#lossEarlier").click()
+    loc('#lossGrid [data-signal="11"]').click()
+    assert loc("#lossFilter").input_value() == "all"
+    expect(loc("#lossRange")).to_contain_text("of 28")
+    loc("#lossNext").click()
+    expect(loc("#lossRange")).to_contain_text("5–8")
+    loc("#lossPrev").click()
+    loc("#lossFilter").select_option("minimal")
+    loc("#lossClear").click()
+    report = verify_report(download(page, "#lossSave"))
+    assert report["source"] == json.loads(original)
+    loc('[data-trial="271"]').click()
+    assert loc("#scrub").input_value() == "17"
+    expect(loc("#lossMessage")).to_contain_text("The route changed")
+    doc, outcome = verify_replay(download(page, "#exportBtn"))
+    assert doc == branch(report, 271) and outcome["A"] == (14, 5, False)
+    # Opening and cancelling a different scan must preserve the undo destination.
+    loc("#lossBtn").click()
+    loc('#lossSides [data-side="B"]').click()
+    expect(loc("#lossOverview")).to_contain_text("S3 failed")
+    page.keyboard.press("Escape")
+    loc("#lossBack").click()
+    expect(loc('[data-trial="271"]')).to_be_visible()
+    loc("#lossFilter").select_option("rerouted")
+    assert loc("#lossRows button").count() > 0
+    page.keyboard.press("Escape")
+    assert download(page, "#exportBtn") == original
+    loc("[data-preset=burst]").click()
+    loc("#lossBtn").click()
+    expect(loc("#lossOverview")).to_contain_text("703 ways")
+    expect(loc("#lossStats")).to_contain_text("41 / 666")
+    loc('[data-trial="29"]').click()
+    expect(loc("#lossMessage")).to_contain_text("Fail → pass")
+    assert loc("#scrub").input_value() == "35"
+    doc, outcomes = verify_replay(download(page, "#exportBtn"))
+    assert outcomes["A"][2] and doc["edits"][0]["tick"] == 25
+    loc("[data-preset=capacity]").click()
+    assert loc("#lossBanner").is_hidden()
 
 
 def check(browser, width, height):
@@ -56,6 +109,10 @@ def check(browser, width, height):
     original = download(page, "#exportBtn")
     doc, outcomes = verify_replay(original)
     assert outcomes["A"][2] and not outcomes["B"][2]
+    load_file(page, b'{"tick":39,'+original[1:])
+    expect(loc("#toast")).to_contain_text("Duplicate JSON key")
+    assert download(page, "#exportBtn") == original
+    loss_panel(page, original, width)
     loc("#branchBtn").click()
     assert loc("#editKind").input_value() == "erase"
     assert loc("#editValue").input_value() == "0"
@@ -87,7 +144,7 @@ def check(browser, width, height):
         loc("#vote"+str(i)).select_option(str(v))
     loc("#editor [type=submit]").click()
     loc("#inspect summary").click()
-    assert "Native data" in loc("#raw").text_content()
+    expect(loc("#raw")).to_contain_text("Native data")
     span(page)
     edited = download(page, "#exportBtn")
     replay, _ = verify_replay(edited)
@@ -95,6 +152,14 @@ def check(browser, width, height):
     loc("#undoAll").click()
     load_file(page, edited)
     expect(loc("#toast")).to_contain_text("Replay verified")
+    assert download(page, "#exportBtn") == edited
+    loc("#lossBtn").click()
+    loc('#lossSides [data-side="B"]').click()
+    loc("#lossFilter").select_option("all")
+    loc("#lossRows button").first.click()
+    assert verify_replay(download(page, "#exportBtn"))[0]["trace"]["A"] == replay["trace"]["A"]
+    loc("#lossBack").click()
+    page.keyboard.press("Escape")
     assert download(page, "#exportBtn") == edited
     replay["trace"]["A"][0][3] = "0001"
     load_file(page, json.dumps(replay).encode())
@@ -127,6 +192,11 @@ def check(browser, width, height):
         loc("#configButton").click()
     loc("#panel").select_option("practice")
     loc("#family").select_option("offset")
+    loc("#mode").select_option("silent")
+    loc("#lossBtn").click()
+    expect(loc("#lossRows")).to_contain_text("No eligible inputs")
+    assert loc("#lossMap").is_hidden() and loc("#lossNext").is_disabled()
+    page.keyboard.press("Escape")
     loc("#mode").select_option("volatile")
     loc("#fit").select_option("557")
     loc("#loads [data-load='6']").click()
@@ -219,7 +289,7 @@ def check(browser, width, height):
     assert not errors, errors
     assert not [url for url in requests if not url.startswith(("file:", "blob:", "data:"))], requests
     page.close()
-    print(f"{width}x{height} offline, controls, branches, import, 143 totals, reliability and v1 passed", flush=True)
+    print(f"{width}x{height} offline, controls, branches, signal loss, import, 143 totals, reliability and v1 passed", flush=True)
 
 
 if __name__ == "__main__":

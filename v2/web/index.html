@@ -465,6 +465,96 @@ tbody button:hover {text-decoration:underline}
   .top-inner nav button {padding:0 2px}
 }
 @media(max-width:365px) {nav button {font-size:11px}}
+
+/* Signal-loss scanner. Each mark is one received input on the current branch. */
+.explain .actions {flex-wrap:wrap;flex:0 0 auto;max-width:45%;justify-content:flex-end}
+#lossBanner {display:flex;align-items:center;gap:12px;justify-content:space-between;
+  background:#e7f7f4;border:1px solid #b7dfd9;border-radius:10px;margin:0 0 12px;padding:12px 15px}
+#lossMessage {font-size:14px;line-height:1.55}
+#lossMessage strong {margin-right:12px;color:#086758}
+#lossPanel {max-width:min(770px,calc(100% - 24px));overscroll-behavior:contain}
+#lossToolbar,#lossSides,.loss-controls,.loss-key {display:flex;align-items:center}
+#lossToolbar {gap:10px;justify-content:space-between;flex-wrap:wrap}
+#lossSides {border-radius:10px;padding:3px;background:var(--paper);gap:3px}
+#lossSides button {border-color:transparent;background:none;font-family:var(--mono);min-height:34px;padding:6px 12px}
+#lossSides button[aria-pressed=true] {color:var(--solid);background:#fff;border-color:var(--line);box-shadow:0 1px 3px #18264313}
+#lossOverview {margin:10px 0 14px}
+.loss-subhead {font-size:13px}
+#lossStats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:7px 0 16px}
+#lossStats div {padding:11px 14px;border:1px solid var(--line);border-radius:10px}
+#lossStats b {font:600 23px var(--mono);display:block;margin-bottom:3px;letter-spacing:-.03em}
+#lossStats b small {font-size:15px;font-weight:400;color:var(--muted)}
+#lossStats span,.loss-key,#lossRange,#lossHover {font-size:12px;color:var(--muted)}
+#lossMap {background:#f4f7fb;padding:13px 16px 10px;border-radius:11px}
+.loss-key {gap:20px;flex-wrap:wrap}
+.loss-map-head,#lossScroll {display:flex;align-items:center;justify-content:space-between;gap:4px}
+#lossScroll .icon {width:27px;flex-basis:27px;min-height:27px;background:white;border-color:var(--line)}
+.loss-key span {display:flex;gap:6px;align-items:center}
+.loss-key span::before {content:"";width:10px;height:10px;border-radius:3px}
+#lossGrid {display:flex;gap:4px;margin:4px 0;overflow-x:auto;scroll-padding-left:42px;padding:4px}
+#lossGrid div {display:grid;gap:3px;grid-template-rows:18px repeat(4,23px);font:12px var(--mono);text-align:center}
+#lossGrid .loss-labels {position:sticky;left:-4px;margin-left:-4px;z-index:1;align-items:center;background:#f4f7fb;padding-right:5px;color:var(--muted)}
+.loss-column {flex:1 0 23px;max-width:52px}
+.loss-column b,.loss-labels b {font-size:11px;color:var(--muted)}
+.loss-column button,.loss-column i {border:0;padding:0;border-radius:5px;min-height:0;font:600 14px var(--mono)}
+.loss-column i {background:#e9eef6}
+.loss-column .neither,.loss-key span:last-child::before {color:#405872;background:#cbd8e9}
+.loss-column .single,.loss-key span:first-child::before {background:#007968;color:#fff}
+.loss-column .double,.loss-key span:nth-child(2)::before {background:#f6b361;color:#513400}
+.loss-column button:hover,.loss-column button[aria-pressed=true] {outline:2px solid var(--ink);outline-offset:0}
+#lossHover {min-height:20px}
+.loss-controls {gap:12px;margin:12px 0 8px;flex-wrap:wrap}
+.loss-controls select {font-size:13px;width:auto;margin-top:0}
+#lossRange {margin-left:auto}
+#lossRows {border-bottom:1px solid var(--line)}
+#lossRows>p {padding:15px 0}
+#lossRows>button {width:100%;display:grid;grid-template-columns:45px minmax(0,1fr) auto 18px;gap:12px;
+  align-items:center;justify-content:initial;text-align:left;padding:11px 5px;border:none;
+  border-radius:0;border-top:1px solid var(--line);white-space:normal}
+.loss-id,.loss-data strong,.loss-result {font:600 13px/1.45 var(--mono)}
+.loss-data strong {display:flex;flex-wrap:wrap;gap:0 18px}
+.loss-data strong span {white-space:nowrap}
+.loss-id {color:var(--muted);font-size:12px}
+.loss-data small {display:block;color:var(--muted);font-size:12px;line-height:1.5;font-weight:400}
+.loss-result {white-space:nowrap;font-size:12px}
+.loss-result.flip {color:#733bb9}
+#lossRows svg {color:var(--accent)}
+#lossNotes summary {padding:14px 0 0;font-size:13px;color:var(--muted);border:0}
+#lossNotes p {font-size:13px;margin-top:8px}
+@media(max-width:760px) {
+  .explain .actions {max-width:100%;justify-content:flex-start}
+  #lossBanner {flex-wrap:wrap}
+}
+@media(max-width:580px) {
+  #lossPanel {padding:17px 14px;max-height:95dvh}
+  #lossHeading {font-size:18px}
+  #lossToolbar {gap:5px}
+  #lossSides button,#lossSave {padding:5px 8px;font-size:12px}
+  #lossSave svg {display:none}
+  #lossOverview {font-size:13px}
+  #lossStats {gap:5px;margin-bottom:10px}
+  #lossStats div {padding:7px}
+  #lossStats b {font-size:17px;margin:0}
+  #lossStats span,#lossStats b small {font-size:11px}
+  #lossMap {padding:9px}
+  .loss-key {gap:5px 12px;font-size:11px}
+  .loss-key span {gap:4px}
+  #lossGrid div {grid-template-rows:15px repeat(4,25px)}
+  .loss-column {flex-basis:26px}
+  .loss-controls {gap:4px}
+  .loss-controls select,#lossClear {font-size:12px;max-width:100%}
+  .loss-controls #lossClear {order:5}
+  .loss-controls button.icon {width:28px}
+  #lossRows>button {grid-template-columns:32px minmax(0,1fr) auto 17px;gap:7px;padding:10px 0}
+  .loss-id,.loss-result {font-size:11px}
+  .loss-data strong,.loss-data small {font-size:12px}
+}
+@media(max-width:370px) {
+  #lossBtn,#branchBtn {padding:7px 9px;font-size:12px}
+  #lossStats span {font-size:10px}
+  #lossRows>button {grid-template-columns:31px minmax(0,1fr) auto;gap:6px}
+  #lossRows svg {display:none}
+}
 </style>
 </head>
 <body>
@@ -489,6 +579,7 @@ tbody button:hover {text-decoration:underline}
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M10 10v10"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><path d="M4 9v11h16V9M3 4h18v5H3zm7 9h4"/></symbol>
+  <symbol id="i-signal" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
 </svg>
 <header class="top"><div class="wrap top-inner">
   <a class="brand" href="#bench" id="brand" aria-label="LANTERN 2 home">
@@ -573,8 +664,11 @@ tbody button:hover {text-decoration:underline}
   </section>
   <section class="explain">
     <div><div class="tag" id="moment"></div><p id="story"></p></div>
-    <div class="actions"><button id="undoAll" hidden>Clear edits</button><button id="branchBtn" class="ink"><svg><use href="#i-branch"/></svg>Edit this tick</button></div>
+    <div class="actions"><button id="undoAll" hidden>Clear edits</button>
+      <button id="lossBtn" aria-haspopup="dialog"><svg><use href="#i-signal"/></svg>Test signal loss</button>
+      <button id="branchBtn" class="ink"><svg><use href="#i-branch"/></svg>Edit this tick</button></div>
   </section>
+  <div id="lossBanner" hidden><div id="lossMessage"></div><button id="lossBack">Restore &amp; return to scan</button></div>
   <div class="branch-bar" id="branchBar" hidden></div>
   <section class="ledger section">
     <div class="section-title"><div><h2>Decision log</h2><p id="criterion"></p></div>
@@ -665,6 +759,41 @@ tbody button:hover {text-decoration:underline}
     <p id="editHint"></p>
     <div class="dialog-actions"><button type="button" id="removeEdit">Clear tick</button><button type="submit" class="ink">Run branch<svg><use href="#i-arrow"/></svg></button></div>
   </form>
+</dialog>
+<dialog id="lossPanel" aria-labelledby="lossHeading">
+  <div class="dialog-top"><div><div class="tag">Signal loss · current branch</div>
+    <h2 id="lossHeading">Which signals change the outcome?</h2></div>
+    <button class="icon" data-close="lossPanel" aria-label="Close signal loss test"><svg><use href="#i-close"/></svg></button></div>
+  <div id="lossToolbar">
+    <div id="lossSides" role="group" aria-label="Choose one controller"></div>
+    <button id="lossSave"><svg><use href="#i-export"/></svg>Save report</button>
+  </div>
+  <p id="lossOverview" aria-live="polite"></p>
+  <h3 class="loss-subhead">Trials that changed the outcome</h3>
+  <div id="lossStats"></div>
+  <section id="lossMap" aria-label="Received signals before the final command">
+    <div class="loss-map-head"><div class="loss-key"><span>One loss</span><span>Only in a pair</span><span>Neither</span></div>
+      <div id="lossScroll" hidden><button id="lossEarlier" class="icon" aria-label="Earlier signals"><svg><use href="#i-left"/></svg></button>
+        <button id="lossLater" class="icon" aria-label="Later signals"><svg><use href="#i-right"/></svg></button></div></div>
+    <div id="lossGrid"></div>
+    <p id="lossHover"></p>
+  </section>
+  <div class="loss-controls">
+    <select id="lossFilter" aria-label="Which trials to show">
+      <option value="minimal">Minimal changes</option><option value="flipped">All outcome changes</option>
+      <option value="rerouted">Changed routes</option><option value="all">All trials</option>
+    </select>
+    <button id="lossClear" hidden>Clear signal filter</button>
+    <span id="lossRange" role="status"></span>
+    <div><button id="lossPrev" class="icon" aria-label="Previous trials"><svg><use href="#i-left"/></svg></button>
+    <button id="lossNext" class="icon" aria-label="Next trials"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+  <div id="lossRows"></div>
+  <details id="lossNotes"><summary>What counts as one loss?</summary>
+    <p>S1, S2 and S3 are sensor channels. R is the feedback receipt. Each signed vote or receipt delivered before tick 35 counts once. A blank cell carries no eligible signal. A tick with a manual key erasure cannot take a second edit. Existing vote and receipt edits are included as heard.</p>
+    <p>Each trial removes one signal or an unordered pair and runs the entire mission again. The other controller is left alone. A minimal change flips the outcome when a single signal is removed, or when both are needed and neither alone would do it.</p>
+    <p>Open a row to replay it. Restore &amp; return to scan brings back your previous edits. Save report includes the source replay and every trial, even when the list is filtered. This is a local sensitivity test of one mission. It does not estimate real fault rates.</p>
+  </details>
 </dialog>
 <dialog id="guide" aria-labelledby="guideHeading">
   <div class="dialog-top"><div><div class="tag">Field guide</div><h2 id="guideHeading">Reading the workbench</h2></div>
@@ -970,6 +1099,12 @@ const Lantern2 = (() => {
     import(raw) {
       ok(typeof raw==='string' && raw.length<=65536, 'Replay exceeds 64 KiB');
       const obj=JSON.parse(raw);
+      // Keep the same JSON contract as the offline Python verifier. A duplicate
+      // name loses one property during parsing. Ignore punctuation in strings.
+      const shape=s=>s.replace(/"(?:\\.|[^"\\])*"/g,'""');
+      const input=shape(raw);
+      ok(!/\d[.eE]/.test(input),'Use integer replay values');
+      ok(input.split(':').length===shape(JSON.stringify(obj)).split(':').length,'Duplicate JSON key');
       ok(exact(obj,['schema','lock','config','edits','tick','trace']) &&
          obj.schema==='LNT2-replay/1','Unknown replay version');
       const fresh=this.export(obj.config,obj.edits,obj.tick);
@@ -1272,6 +1407,256 @@ function createRisk({bank,$,options,label,icon,open}) {
   update(true);
 }
 </script>
+<script>/* Exhaustive sensor dropout on a live branch. No writes to the score archive. */
+const Omissions = (() => {
+  'use strict';
+
+  function changes(report, ids) {
+    const {source,side,signals}=report;
+    const byTick=new Map();
+    for (const id of ids) {
+      const {tick,port}=signals[id];
+      if (port===7) {
+        byTick.set(tick,{tick,side,kind:'receipt',value:0});
+      } else {
+        if (!byTick.has(tick)) {
+          const raw=source.trace[side][tick][0];
+          const value=[2,4,6].map(j=>parseInt(raw.slice(j,j+2),16)).map(v=>v===255?-1:v);
+          byTick.set(tick,{tick,side,kind:'votes',value});
+        }
+        byTick.get(tick).value[port-1]=0;
+      }
+    }
+    return source.edits.filter(e=>e.side!==side||!byTick.has(e.tick)).concat([...byTick.values()])
+      .sort((a,b)=>a.tick-b.tick||a.side.localeCompare(b.side));
+  }
+
+  function scan(bank,config,edits,tick,side) {
+    if (!['A','B'].includes(side)) throw Error('Choose A or B');
+    const source=bank.export(config,edits,tick);
+    const run=bank.run(config,edits), base=run[side];
+    const {choices,hits,win}=base;
+    const signals=[],trials=[];
+    const report={schema:'LNT2-omissions/1',source,side,signals,blocked:0,baseline:{choices,hits,win},trials};
+    const last=base.history.findLast(h=>h.action).tick;
+    for (const h of base.history) {
+      if (h.tick>=last) break;
+      for (const port of [1,2,3,7]) {
+        if (!h.frame[port]) continue;
+        if (h.edit?.kind==='erase') {report.blocked++;continue;}
+        signals.push({tick:h.tick,key:h.key,port,value:h.frame[port]===255?-1:1});
+      }
+    }
+    const machine=bank.machine(config.fit,config[side]);
+    function evaluate(drop) {
+      const applied=changes(report,drop).filter(e=>e.side===side);
+      let first=null,rerouted=false;
+      const out=bank.simulate(run.scene,machine,applied,(t,m,action)=>{
+        if (!action) return;
+        const old=base.history[t];
+        if (first===null && old.action!==action) first=t;
+        if (old.key!==m.frame[0]) rerouted=true;
+      });
+      const flipped=out.win!==win;
+      const minimal=flipped&&(drop.length===1||drop.every(k=>!trials[k].flipped));
+      if (flipped && first===null) throw Error('Changed outcome without a changed command');
+      trials.push({drop,choices:out.choices,hits:out.hits,win:out.win,first,rerouted,flipped,minimal});
+    }
+    for (let i=0;i<signals.length;i++) evaluate([i]);
+    for (let i=0;i<signals.length;i++) for (let j=i+1;j<signals.length;j++) evaluate([i,j]);
+    return report;
+  }
+
+  function open(bank,report,index) {
+    const {source,side,signals}=report,row=report.trials[index];
+    const other=side==='A'?'B':'A';
+    const at=row.first??signals[row.drop[0]].tick;
+    const edits=changes(report,row.drop);
+    const next=bank.run(source.config,edits)[side];
+    const replay=bank.export(source.config,edits,at);
+    if (next.choices!==row.choices||next.hits!==row.hits||next.win!==row.win||
+        JSON.stringify(replay.trace[other])!==JSON.stringify(source.trace[other])) {
+      throw Error('Could not reproduce omission trial');
+    }
+    return replay;
+  }
+  return {scan,open};
+})();
+if (typeof module!=='undefined' && module.exports) module.exports=Omissions;
+</script>
+<script>/* A side-specific, reversible view over the ordinary replay format. */
+'use strict';
+function createLossPanel({bank,$,icon,pad,mark,jump,download,configure,get,pause}) {
+  const modal=$('lossPanel'),size=4;
+  let report,selected=null,page=0,rows=[],back=null;
+  const fallback='Select a signal to see the trials that removed it.';
+  const count=n=>n.toLocaleString('en-US');
+  const letter=s=>'ABCDEF'[s.key];
+  const port=s=>s.port===7?'receipt':'sensor '+s.port;
+  const describe=s=>'Tick '+pad(s.tick)+' · key '+letter(s)+' · '+port(s)+' '+mark(s.value);
+  const short=s=>'T'+pad(s.tick)+' · '+letter(s)+' · '+(s.port===7?'Receipt':'S'+s.port)+' '+mark(s.value);
+  const hitCount=mask=>mask.toString(2).split('1').length-1;
+  function hint() {
+    $('lossHover').textContent=selected===null?fallback:'Filtering by '+describe(report.signals[selected]);
+  }
+  function plot() {
+    const {signals,trials}=report;
+    const singles=new Set(),pairs=new Set();
+    for (const trial of trials) if (trial.minimal) {
+      for (const n of trial.drop) (trial.drop.length===1?singles:pairs).add(n);
+    }
+    const ticks=new Map();
+    signals.forEach((s,i)=>{
+      if (!ticks.has(s.tick)) ticks.set(s.tick,new Map());
+      ticks.get(s.tick).set(s.port,i);
+    });
+    let grid='<div class="loss-labels"><b>Tick</b><span>S1</span><span>S2</span><span>S3</span><span>R</span></div>';
+    for (const [t,at] of ticks) {
+      grid+='<div class="loss-column"><b>'+pad(t)+'</b>';
+      for (const p of [1,2,3,7]) {
+        const id=at.get(p);
+        if (id===undefined) {grid+='<i></i>';continue;}
+        const s=signals[id],type=singles.has(id)?'single':pairs.has(id)?'double':'neither';
+        const title=describe(s)+' · '+({single:'One loss changes the outcome',double:'Only in a pair',neither:'No minimal change'})[type];
+        grid+='<button data-signal="'+id+'" class="'+type+'" aria-pressed="false" title="'+title+
+          '" aria-label="'+title+'">'+mark(s.value)+'</button>';
+      }
+      grid+='</div>';
+    }
+    $('lossGrid').innerHTML=grid;$('lossMap').hidden=!signals.length;
+    $('lossGrid').scrollLeft=0;
+  }
+  function listing() {
+    const {signals,trials}=report,kind=$('lossFilter').value;
+    rows=[];
+    trials.forEach((r,i)=>{
+      if ((kind==='all'||r[kind])&&(selected===null||r.drop.includes(selected))) rows.push(i);
+    });
+    page=Math.max(0,Math.min(page,Math.ceil(rows.length/size)-1));
+    const start=page*size,end=Math.min(start+size,rows.length);
+    $('lossPrev').disabled=page===0;$('lossNext').disabled=end===rows.length;
+    $('lossRange').textContent=rows.length?count(start+1)+'–'+count(end)+' of '+count(rows.length):'0 trials';
+    $('lossClear').hidden=selected===null;
+    for (const b of $('lossGrid').querySelectorAll('button')) b.setAttribute('aria-pressed',+b.dataset.signal===selected);
+    hint();
+    if (!rows.length) {
+      const none=!signals.length?'No eligible inputs reached this controller.':
+        kind==='minimal' && selected===null?'No single or paired loss changed this outcome. Try All trials to inspect the commands.':
+        'No trials match this filter. Try All trials or choose a different signal.';
+      $('lossRows').innerHTML='<p>'+none+'</p>';
+      return;
+    }
+    $('lossRows').innerHTML=rows.slice(start,end).map(i=>{
+      const r=trials[i],state=r.win?'Pass':'Fail';
+      const detail=r.first===null?'Commands unchanged':'First change at tick '+r.first+(r.rerouted?' · route changed':'');
+      return '<button data-trial="'+(i+1)+'"><span class="loss-id">#'+(i+1)+'</span>'+
+        '<span class="loss-data"><strong>'+r.drop.map(n=>'<span>'+short(signals[n])+'</span>').join('')+'</strong>'+
+        '<small>'+detail+'</small></span><span class="loss-result '+(r.flipped?'flip':'')+'">'+state+' · '+hitCount(r.hits)+'/4</span>'+
+        icon('arrow')+'</button>';
+    }).join('');
+  }
+  function load(side) {
+    const {config,edits,tick}=get();
+    report=Omissions.scan(bank,config,edits,tick,side);
+    const {signals,trials,baseline,blocked}=report;
+    const n=signals.length,one=trials.slice(0,n).filter(t=>t.flipped).length;
+    const two=trials.slice(n).filter(t=>t.flipped).length;
+    const both=trials.slice(n).filter(t=>t.minimal).length;
+    selected=null;page=0;
+    $('lossFilter').value='minimal';
+    for (const b of $('lossSides').querySelectorAll('button')) b.setAttribute('aria-pressed',b.dataset.side===side);
+    $('lossOverview').textContent=config[side]+(baseline.win?' passed':' failed')+' with '+hitCount(baseline.hits)+
+      ' of 4 correct. Tested '+count(trials.length)+' ways to remove one or two of '+n+' signals.'+
+      (blocked?' Manual erasures excluded '+blocked+' signals.':'');
+    $('lossStats').innerHTML=[[one,n,'Single losses'],[two,trials.length-n,'Pair losses'],[both,null,'Require both']].map(
+      ([v,total,title])=>'<div><b>'+count(v)+(total===null?'':' <small>/ '+count(total)+'</small>')+'</b><span>'+title+'</span></div>').join('');
+    $('lossStats').setAttribute('aria-label','Trials that changed the outcome');
+    plot();listing();
+    if (modal.open) focusGrid();
+  }
+  function show() {
+    modal.showModal();
+    modal.scrollTop=0;
+    focusGrid();
+  }
+  $('lossBtn').onclick=()=>{
+    pause();
+    const {config}=get();
+    $('lossSides').innerHTML=['A','B'].map(s=>'<button data-side="'+s+'" class="'+s.toLowerCase()+'">'+s+' · '+config[s]+'</button>').join('');
+    $('lossNotes').open=false;
+    load('A');show();
+  };
+  $('lossSides').onclick=e=>{
+    const s=e.target.closest('[data-side]')?.dataset.side;
+    if (s&&s!==report.side) load(s);
+  };
+  $('lossSave').onclick=()=>{
+    const {panel,family,index,fit}=report.source.config;
+    download('lantern2-omissions-'+panel+'-'+family+'-'+index+'-'+fit+'-'+report.side+'.json',JSON.stringify(report));
+  };
+  const grid=$('lossGrid');
+  function arrows() {
+    const max=grid.scrollWidth-grid.clientWidth;
+    $('lossScroll').hidden=max<=1;
+    $('lossEarlier').disabled=grid.scrollLeft<=1;
+    $('lossLater').disabled=grid.scrollLeft>=max-1;
+  }
+  function focusGrid() {
+    const target=grid.querySelector('[aria-pressed="true"]')||grid.querySelector('.single')||grid.querySelector('.double');
+    if (target && grid.scrollWidth>grid.clientWidth) {
+      grid.scrollLeft+=target.getBoundingClientRect().left-grid.getBoundingClientRect().left-grid.clientWidth*.55;
+    }
+    arrows();
+  }
+  grid.onscroll=arrows;
+  new ResizeObserver(arrows).observe(grid);
+  $('lossEarlier').onclick=()=>{grid.scrollLeft-=grid.clientWidth-75;};
+  $('lossLater').onclick=()=>{grid.scrollLeft+=grid.clientWidth-75;};
+  grid.onclick=e=>{
+    const button=e.target.closest('[data-signal]');
+    if (!button) return;
+    const n=+button.dataset.signal;
+    selected=selected===n?null:n;page=0;
+    if (selected!==null) $('lossFilter').value='all';
+    listing();
+  };
+  grid.onpointerover=grid.onfocusin=e=>{
+    const button=e.target.closest('[data-signal]');
+    if (button) $('lossHover').textContent=button.title;
+  };
+  grid.onpointerleave=grid.onfocusout=hint;
+  $('lossFilter').onchange=()=>{page=0;listing();};
+  $('lossClear').onclick=()=>{selected=null;page=0;listing();};
+  $('lossPrev').onclick=()=>{page--;listing();};
+  $('lossNext').onclick=()=>{page++;listing();};
+  $('lossRows').onclick=e=>{
+    const b=e.target.closest('[data-trial]');
+    if (!b) return;
+    const number=+b.dataset.trial;
+    const row=report.trials[number-1],replay=Omissions.open(bank,report,number-1);
+    back={source:report.source,side:report.side,number,selected,page,filter:$('lossFilter').value};
+    modal.close();
+    configure(replay.config,replay.tick,replay.edits);
+    const changes=row.drop.map(i=>{
+      const s=report.signals[i];
+      return jump(s.tick,'tick '+pad(s.tick))+' '+port(s)+' for key '+letter(s);
+    });
+    $('lossMessage').innerHTML='<strong>Trial #'+number+' · '+report.side+'</strong> Removed '+changes.join(' and ')+'. '+
+      (row.first===null?'Commands unchanged.':'First changed command at '+jump(row.first)+'. ')+
+      (row.rerouted?'The route changed. ':'')+(row.flipped?(row.win?'Fail → pass.':'Pass → fail.'):'Outcome unchanged.');
+    $('lossBanner').hidden=false;
+    $('lossBanner').scrollIntoView({block:'nearest'});
+    $('lossBack').focus({preventScroll:true});
+  };
+  $('lossBack').onclick=()=>{
+    const {config,tick,edits}=back.source;
+    configure(config,tick,edits);load(back.side);
+    selected=back.selected;page=back.page;$('lossFilter').value=back.filter;
+    listing();show();
+    $('lossRows').querySelector('[data-trial="'+back.number+'"]')?.focus();
+  };
+}
+</script>
 <script>(() => {
 'use strict';
 const L=Lantern2, $=id=>document.getElementById(id);
@@ -1365,6 +1750,7 @@ function setControls() {
 }
 function configure(next, at=tick, changes=[]) {
   const check=bank.run(next,changes);
+  $('lossBanner').hidden=true;
   pause(); c={...next}; edits=changes; tick=at;
   run=check; original=changes.length?bank.run(next):run;
   setControls(); paint();
@@ -1468,7 +1854,7 @@ function orbit(a,b) {
     g+='<circle cx="'+x+'" cy="'+y+'" r="'+(chosen?18:15)+'" fill="'+(chosen?color:'#12263c')+'" stroke="'+color+'"/>'+
        text(x,y+5,keyName(k),15,chosen?'#102237':color,680);
   }
-  const title=tick===39?'FINISH':signal(a).toUpperCase();
+  const title=tick===39?'FINISH':signal(a.frame[4]?a:b).toUpperCase();
   const core=same?keyName(a.key):keyName(a.key)+' / '+keyName(b.key);
   g+='<circle cx="177" cy="145" r="73" stroke="#4b7188" stroke-width="1" fill="url(#rim)"/>'+
      text(177,116,title,11,'#a8c8df',550,1.2)+text(177,same?170:162,core,same?57:30,'#f4fcff',650)+
@@ -1545,7 +1931,8 @@ function explain(a,b) {
       const total=h=>L.signed(h.frame[1])+L.signed(h.frame[2])+L.signed(h.frame[3]);
       const sum=total(a);
       story='The available channels for '+name+' sum to '+num(sum)+'. ';
-      if (sum!==total(b)) story+='The edited B stream sums to '+num(total(b))+'.';
+      if (sum!==total(b)) story='For key '+name+', the votes reaching A sum to '+num(sum)+
+        '. The votes reaching B sum to '+num(total(b))+'.';
       else if (!sum) story+='Opposite votes cancel. No slot is written.';
       else story+='The meters show the resulting evidence, bounded from −7 to +7.';
     } else {
@@ -1591,7 +1978,7 @@ function paint() {
   const a=run.A.history[tick], b=run.B.history[tick];
   memory('A',a);memory('B',b);orbit(a,b);explain(a,b);inspector(a,b);ledger();
   $('scrub').value=tick;
-  $('scrub').setAttribute('aria-valuetext','Tick '+tick+' of 39, '+signal(a));
+  $('scrub').setAttribute('aria-valuetext','Tick '+tick+' of 39, '+signal(a.frame[4]?a:b));
   $('clock').innerHTML='<strong>'+pad(tick)+'</strong> / 39';
   $('prev').disabled=tick===0; $('next').disabled=tick===39;
   $('timeline').innerHTML=run.A.history.map((h,t)=>{
@@ -1772,12 +2159,14 @@ function wire() {
     '<p>The timeline runs from tick 0 through 39. Short marks are waits, taller blue marks are votes, amber marks are decisions and mint marks are receipts. Age counts ticks since writing. Priority is the saved weight for eviction. The lowest value of 2 × priority + absolute evidence − age is evicted first.</p>'+
     '<p>Each key can have one pending command. A positive receipt confirms the command. A negative one confirms the opposite sign when feedback is reliable. After tick 21 the correct signs can change.</p>'+
     '<h3>Try an intervention</h3><p>Choose a tick and select Edit this tick. Alter one or both sides. Each side accepts one change per tick. A dot above the timeline marks an edit. Changing a mission control clears its edits. Export saves the current workbench locally, including edits and both traces. Import recomputes them before display.</p>'+
+    '<h3>Test signal loss</h3><p>Choose a controller to test every single and paired loss on its current branch. Select a vote or receipt to filter the trials. Open a result to jump to the first changed command. Restore &amp; return to scan recovers your earlier branch. Save report includes every trial for Python verification.</p>'+
     '<p>Choose Stress for exact matched variants or Practice for additional layouts. Primary, confirmation and validation have mixed signals only. Layout numbers start at zero and belong to their panel and mechanism. Results cover the archived, unedited runs.</p>'+
     '<h3>Controllers</h3><dl>'+data.arms.map(a=>'<dt>'+a+'</dt><dd>'+armInfo[a]+'</dd>').join('')+'</dl>'+
     '<h3>Keyboard</h3><p>Outside controls use Space to play or pause, ← and → to step, Home and End to jump, D for the next differing decision and E to edit. Escape closes a dialog.</p>';
 }
 async function init() {
   bank=await L.Bank.open(data);
+  createLossPanel({bank,$,icon,pad,mark,jump,download,configure,pause,get:()=>({config:c,edits,tick})});
   results=createResults({bank,$,options,arms,label,panels,modes,families,filtered,icon,download,
     open:(cfg,at)=>{configure(cfg,at);changeView('bench');}});
   createRisk({bank,$,options,label,icon,open:(cfg,at)=>{configure(cfg,at);changeView('bench');}});

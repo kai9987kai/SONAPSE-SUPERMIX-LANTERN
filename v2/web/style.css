@@ -458,3 +458,93 @@ tbody button:hover {text-decoration:underline}
   .top-inner nav button {padding:0 2px}
 }
 @media(max-width:365px) {nav button {font-size:11px}}
+
+/* Signal-loss scanner. Each mark is one received input on the current branch. */
+.explain .actions {flex-wrap:wrap;flex:0 0 auto;max-width:45%;justify-content:flex-end}
+#lossBanner {display:flex;align-items:center;gap:12px;justify-content:space-between;
+  background:#e7f7f4;border:1px solid #b7dfd9;border-radius:10px;margin:0 0 12px;padding:12px 15px}
+#lossMessage {font-size:14px;line-height:1.55}
+#lossMessage strong {margin-right:12px;color:#086758}
+#lossPanel {max-width:min(770px,calc(100% - 24px));overscroll-behavior:contain}
+#lossToolbar,#lossSides,.loss-controls,.loss-key {display:flex;align-items:center}
+#lossToolbar {gap:10px;justify-content:space-between;flex-wrap:wrap}
+#lossSides {border-radius:10px;padding:3px;background:var(--paper);gap:3px}
+#lossSides button {border-color:transparent;background:none;font-family:var(--mono);min-height:34px;padding:6px 12px}
+#lossSides button[aria-pressed=true] {color:var(--solid);background:#fff;border-color:var(--line);box-shadow:0 1px 3px #18264313}
+#lossOverview {margin:10px 0 14px}
+.loss-subhead {font-size:13px}
+#lossStats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:7px 0 16px}
+#lossStats div {padding:11px 14px;border:1px solid var(--line);border-radius:10px}
+#lossStats b {font:600 23px var(--mono);display:block;margin-bottom:3px;letter-spacing:-.03em}
+#lossStats b small {font-size:15px;font-weight:400;color:var(--muted)}
+#lossStats span,.loss-key,#lossRange,#lossHover {font-size:12px;color:var(--muted)}
+#lossMap {background:#f4f7fb;padding:13px 16px 10px;border-radius:11px}
+.loss-key {gap:20px;flex-wrap:wrap}
+.loss-map-head,#lossScroll {display:flex;align-items:center;justify-content:space-between;gap:4px}
+#lossScroll .icon {width:27px;flex-basis:27px;min-height:27px;background:white;border-color:var(--line)}
+.loss-key span {display:flex;gap:6px;align-items:center}
+.loss-key span::before {content:"";width:10px;height:10px;border-radius:3px}
+#lossGrid {display:flex;gap:4px;margin:4px 0;overflow-x:auto;scroll-padding-left:42px;padding:4px}
+#lossGrid div {display:grid;gap:3px;grid-template-rows:18px repeat(4,23px);font:12px var(--mono);text-align:center}
+#lossGrid .loss-labels {position:sticky;left:-4px;margin-left:-4px;z-index:1;align-items:center;background:#f4f7fb;padding-right:5px;color:var(--muted)}
+.loss-column {flex:1 0 23px;max-width:52px}
+.loss-column b,.loss-labels b {font-size:11px;color:var(--muted)}
+.loss-column button,.loss-column i {border:0;padding:0;border-radius:5px;min-height:0;font:600 14px var(--mono)}
+.loss-column i {background:#e9eef6}
+.loss-column .neither,.loss-key span:last-child::before {color:#405872;background:#cbd8e9}
+.loss-column .single,.loss-key span:first-child::before {background:#007968;color:#fff}
+.loss-column .double,.loss-key span:nth-child(2)::before {background:#f6b361;color:#513400}
+.loss-column button:hover,.loss-column button[aria-pressed=true] {outline:2px solid var(--ink);outline-offset:0}
+#lossHover {min-height:20px}
+.loss-controls {gap:12px;margin:12px 0 8px;flex-wrap:wrap}
+.loss-controls select {font-size:13px;width:auto;margin-top:0}
+#lossRange {margin-left:auto}
+#lossRows {border-bottom:1px solid var(--line)}
+#lossRows>p {padding:15px 0}
+#lossRows>button {width:100%;display:grid;grid-template-columns:45px minmax(0,1fr) auto 18px;gap:12px;
+  align-items:center;justify-content:initial;text-align:left;padding:11px 5px;border:none;
+  border-radius:0;border-top:1px solid var(--line);white-space:normal}
+.loss-id,.loss-data strong,.loss-result {font:600 13px/1.45 var(--mono)}
+.loss-data strong {display:flex;flex-wrap:wrap;gap:0 18px}
+.loss-data strong span {white-space:nowrap}
+.loss-id {color:var(--muted);font-size:12px}
+.loss-data small {display:block;color:var(--muted);font-size:12px;line-height:1.5;font-weight:400}
+.loss-result {white-space:nowrap;font-size:12px}
+.loss-result.flip {color:#733bb9}
+#lossRows svg {color:var(--accent)}
+#lossNotes summary {padding:14px 0 0;font-size:13px;color:var(--muted);border:0}
+#lossNotes p {font-size:13px;margin-top:8px}
+@media(max-width:760px) {
+  .explain .actions {max-width:100%;justify-content:flex-start}
+  #lossBanner {flex-wrap:wrap}
+}
+@media(max-width:580px) {
+  #lossPanel {padding:17px 14px;max-height:95dvh}
+  #lossHeading {font-size:18px}
+  #lossToolbar {gap:5px}
+  #lossSides button,#lossSave {padding:5px 8px;font-size:12px}
+  #lossSave svg {display:none}
+  #lossOverview {font-size:13px}
+  #lossStats {gap:5px;margin-bottom:10px}
+  #lossStats div {padding:7px}
+  #lossStats b {font-size:17px;margin:0}
+  #lossStats span,#lossStats b small {font-size:11px}
+  #lossMap {padding:9px}
+  .loss-key {gap:5px 12px;font-size:11px}
+  .loss-key span {gap:4px}
+  #lossGrid div {grid-template-rows:15px repeat(4,25px)}
+  .loss-column {flex-basis:26px}
+  .loss-controls {gap:4px}
+  .loss-controls select,#lossClear {font-size:12px;max-width:100%}
+  .loss-controls #lossClear {order:5}
+  .loss-controls button.icon {width:28px}
+  #lossRows>button {grid-template-columns:32px minmax(0,1fr) auto 17px;gap:7px;padding:10px 0}
+  .loss-id,.loss-result {font-size:11px}
+  .loss-data strong,.loss-data small {font-size:12px}
+}
+@media(max-width:370px) {
+  #lossBtn,#branchBtn {padding:7px 9px;font-size:12px}
+  #lossStats span {font-size:10px}
+  #lossRows>button {grid-template-columns:31px minmax(0,1fr) auto;gap:6px}
+  #lossRows svg {display:none}
+}

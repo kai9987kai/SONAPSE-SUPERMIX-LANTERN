@@ -89,7 +89,8 @@ def bank():
 def render():
     data = json.dumps(bank(), separators=(",", ":"), allow_nan=False)
     template = (WEB/"template.html").read_text(encoding="utf8")
-    for key in ("style.css", "risk.html", "engine.js", "charts.js", "risk.js", "app.js"):
+    for key in ("style.css", "risk.html", "engine.js", "charts.js", "risk.js", "omissions.js",
+                "loss-panel.js", "app.js"):
         marker = "{{"+key+"}}"
         if template.count(marker) != 1:
             raise ValueError("missing include "+key)

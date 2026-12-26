@@ -295,6 +295,12 @@ const Lantern2 = (() => {
     import(raw) {
       ok(typeof raw==='string' && raw.length<=65536, 'Replay exceeds 64 KiB');
       const obj=JSON.parse(raw);
+      // Keep the same JSON contract as the offline Python verifier. A duplicate
+      // name loses one property during parsing. Ignore punctuation in strings.
+      const shape=s=>s.replace(/"(?:\\.|[^"\\])*"/g,'""');
+      const input=shape(raw);
+      ok(!/\d[.eE]/.test(input),'Use integer replay values');
+      ok(input.split(':').length===shape(JSON.stringify(obj)).split(':').length,'Duplicate JSON key');
       ok(exact(obj,['schema','lock','config','edits','tick','trace']) &&
          obj.schema==='LNT2-replay/1','Unknown replay version');
       const fresh=this.export(obj.config,obj.edits,obj.tick);

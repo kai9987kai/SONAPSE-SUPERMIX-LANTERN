@@ -91,6 +91,7 @@ function setControls() {
 }
 function configure(next, at=tick, changes=[]) {
   const check=bank.run(next,changes);
+  $('lossBanner').hidden=true;
   pause(); c={...next}; edits=changes; tick=at;
   run=check; original=changes.length?bank.run(next):run;
   setControls(); paint();
@@ -194,7 +195,7 @@ function orbit(a,b) {
     g+='<circle cx="'+x+'" cy="'+y+'" r="'+(chosen?18:15)+'" fill="'+(chosen?color:'#12263c')+'" stroke="'+color+'"/>'+
        text(x,y+5,keyName(k),15,chosen?'#102237':color,680);
   }
-  const title=tick===39?'FINISH':signal(a).toUpperCase();
+  const title=tick===39?'FINISH':signal(a.frame[4]?a:b).toUpperCase();
   const core=same?keyName(a.key):keyName(a.key)+' / '+keyName(b.key);
   g+='<circle cx="177" cy="145" r="73" stroke="#4b7188" stroke-width="1" fill="url(#rim)"/>'+
      text(177,116,title,11,'#a8c8df',550,1.2)+text(177,same?170:162,core,same?57:30,'#f4fcff',650)+
@@ -271,7 +272,8 @@ function explain(a,b) {
       const total=h=>L.signed(h.frame[1])+L.signed(h.frame[2])+L.signed(h.frame[3]);
       const sum=total(a);
       story='The available channels for '+name+' sum to '+num(sum)+'. ';
-      if (sum!==total(b)) story+='The edited B stream sums to '+num(total(b))+'.';
+      if (sum!==total(b)) story='For key '+name+', the votes reaching A sum to '+num(sum)+
+        '. The votes reaching B sum to '+num(total(b))+'.';
       else if (!sum) story+='Opposite votes cancel. No slot is written.';
       else story+='The meters show the resulting evidence, bounded from −7 to +7.';
     } else {
@@ -317,7 +319,7 @@ function paint() {
   const a=run.A.history[tick], b=run.B.history[tick];
   memory('A',a);memory('B',b);orbit(a,b);explain(a,b);inspector(a,b);ledger();
   $('scrub').value=tick;
-  $('scrub').setAttribute('aria-valuetext','Tick '+tick+' of 39, '+signal(a));
+  $('scrub').setAttribute('aria-valuetext','Tick '+tick+' of 39, '+signal(a.frame[4]?a:b));
   $('clock').innerHTML='<strong>'+pad(tick)+'</strong> / 39';
   $('prev').disabled=tick===0; $('next').disabled=tick===39;
   $('timeline').innerHTML=run.A.history.map((h,t)=>{
@@ -498,12 +500,14 @@ function wire() {
     '<p>The timeline runs from tick 0 through 39. Short marks are waits, taller blue marks are votes, amber marks are decisions and mint marks are receipts. Age counts ticks since writing. Priority is the saved weight for eviction. The lowest value of 2 × priority + absolute evidence − age is evicted first.</p>'+
     '<p>Each key can have one pending command. A positive receipt confirms the command. A negative one confirms the opposite sign when feedback is reliable. After tick 21 the correct signs can change.</p>'+
     '<h3>Try an intervention</h3><p>Choose a tick and select Edit this tick. Alter one or both sides. Each side accepts one change per tick. A dot above the timeline marks an edit. Changing a mission control clears its edits. Export saves the current workbench locally, including edits and both traces. Import recomputes them before display.</p>'+
+    '<h3>Test signal loss</h3><p>Choose a controller to test every single and paired loss on its current branch. Select a vote or receipt to filter the trials. Open a result to jump to the first changed command. Restore &amp; return to scan recovers your earlier branch. Save report includes every trial for Python verification.</p>'+
     '<p>Choose Stress for exact matched variants or Practice for additional layouts. Primary, confirmation and validation have mixed signals only. Layout numbers start at zero and belong to their panel and mechanism. Results cover the archived, unedited runs.</p>'+
     '<h3>Controllers</h3><dl>'+data.arms.map(a=>'<dt>'+a+'</dt><dd>'+armInfo[a]+'</dd>').join('')+'</dl>'+
     '<h3>Keyboard</h3><p>Outside controls use Space to play or pause, ← and → to step, Home and End to jump, D for the next differing decision and E to edit. Escape closes a dialog.</p>';
 }
 async function init() {
   bank=await L.Bank.open(data);
+  createLossPanel({bank,$,icon,pad,mark,jump,download,configure,pause,get:()=>({config:c,edits,tick})});
   results=createResults({bank,$,options,arms,label,panels,modes,families,filtered,icon,download,
     open:(cfg,at)=>{configure(cfg,at);changeView('bench');}});
   createRisk({bank,$,options,label,icon,open:(cfg,at)=>{configure(cfg,at);changeView('bench');}});

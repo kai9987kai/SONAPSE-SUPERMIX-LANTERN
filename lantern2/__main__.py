@@ -69,12 +69,22 @@ def main():
     case.add_argument("--export", type=Path)
     check = actions.add_parser("verify", help="validate a JSON replay against Python and C")
     check.add_argument("file", type=Path)
+    omissions = actions.add_parser("omissions", help="try every one- and two-signal loss on a replay")
+    omissions.add_argument("file", type=Path, help="a replay, or an omission report with --verify")
+    omissions.add_argument("--side", choices=("A", "B"), help="controller to test (default A)")
+    omissions.add_argument("--verify", action="store_true", help="recompute a complete omission report")
+    omissions.add_argument("--out", type=Path, help="write a report with every trial")
+    omissions.add_argument("--trial", type=int, help="one-based trial to open as a branch")
+    omissions.add_argument("--export", type=Path, help="write the selected trial as a JSON replay")
     args = cmd.parse_args()
     started = perf_counter()
     if args.command == "lab":
         serve(args.port)
         return
-    if args.command in ("hashes", "smoke", "full"):
+    if args.command == "omissions":
+        from .omissions import command
+        command(args)
+    elif args.command in ("hashes", "smoke", "full"):
         from .reproduce import full, integrity, smoke
         if args.command == "full":
             full(args.workers, args.out)

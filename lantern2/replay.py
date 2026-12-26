@@ -116,13 +116,18 @@ class Branch:
         return actual
 
 
+def scenario(c):
+    base = layout(c["panel"], c["family"], c["index"])
+    if c["panel"] == risk.BANK:
+        return risk.Scenario(base, risk.MODES.index(c["mode"]))
+    return base.project(c["load"], c["mode"])
+
+
 def replay(config, edits, tick, use_native=True):
     validate(config, edits, tick)
     c = config
-    base = layout(c["panel"], c["family"], c["index"])
     sensitive = c["panel"] == risk.BANK
-    m = (risk.Scenario(base, risk.MODES.index(c["mode"])) if sensitive
-         else base.project(c["load"], c["mode"]))
+    m = scenario(c)
     blobs = models()
     trace, outcomes = {}, {}
     for side in SIDES:
@@ -135,10 +140,7 @@ def replay(config, edits, tick, use_native=True):
     return export, outcomes
 
 
-def verify_replay(raw, use_native=True):
-    if type(raw) is not bytes or len(raw) > LIMIT:
-        raise ValueError("replay limit 64 KiB")
-
+def strict_json(raw):
     def unique(pairs):
         obj = dict(pairs)
         if len(obj) != len(pairs):
@@ -146,7 +148,16 @@ def verify_replay(raw, use_native=True):
         return obj
 
     try:
-        obj = json.loads(raw.decode("utf8"), object_pairs_hook=unique)
+        return json.loads(raw.decode("utf8"), object_pairs_hook=unique)
+    except RecursionError as exc:
+        raise ValueError("JSON nested too deeply") from exc
+
+
+def verify_replay(raw, use_native=True):
+    if type(raw) is not bytes or len(raw) > LIMIT:
+        raise ValueError("replay limit 64 KiB")
+    try:
+        obj = strict_json(raw)
         expected, scores = replay(obj["config"], obj["edits"], obj["tick"], use_native)
         if dumps(obj) != dumps(expected):
             raise ValueError("replay disagrees with recomputed trajectory or lock")

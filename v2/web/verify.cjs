@@ -12,7 +12,7 @@ async function main() {
   let data;
   {
     const html=read('index.html').toString('utf8');
-    for (const file of ['style.css','risk.html','engine.js','charts.js','risk.js','app.js'])
+    for (const file of ['style.css','risk.html','engine.js','charts.js','risk.js','omissions.js','loss-panel.js','app.js'])
       assert(html.includes(read(file).toString('utf8')), 'stale embedded '+file);
     const match=html.match(/<script id="bank" type="application\/json">(.+?)<\/script>/);
     assert(match,'missing bank');
@@ -102,6 +102,16 @@ async function main() {
   const original=bank.run(c);
   assert.equal(original.A.win,true);
   assert.equal(original.B.win,false);
+  const om=require('./omissions.js'), r=om.scan(bank,c,[],12,'A');
+  assert.equal(r.trials.length,406);
+  assert.deepEqual(r.trials.flatMap((row,i)=>row.flipped?[i+1]:[]),[271]);
+  const trial=om.open(bank,r,270);
+  assert.equal(trial.tick,17);
+  assert.deepEqual(trial.edits,[{side:'A',tick:8,kind:'votes',value:[0,0,0]}]);
+  const text=JSON.stringify(trial);
+  assert.deepEqual(bank.import(JSON.stringify(trial,null,2)),trial);
+  assert.throws(()=>bank.import('{"t\\u0069ck":0,'+text.slice(1)),/Duplicate JSON key/);
+  assert.throws(()=>bank.import(text.replace('"tick":17','"tick":17.0')),/integer replay/);
   const altered=bank.run(c,[{side:'A',tick:12,kind:'erase',value:0}]);
   assert.equal(altered.A.history[12].action,2);
   assert.notEqual(altered.A.choices,original.A.choices);

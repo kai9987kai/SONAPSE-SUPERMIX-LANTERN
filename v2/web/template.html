@@ -29,6 +29,7 @@
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M10 10v10"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><path d="M4 9v11h16V9M3 4h18v5H3zm7 9h4"/></symbol>
+  <symbol id="i-signal" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
 </svg>
 <header class="top"><div class="wrap top-inner">
   <a class="brand" href="#bench" id="brand" aria-label="LANTERN 2 home">
@@ -113,8 +114,11 @@
   </section>
   <section class="explain">
     <div><div class="tag" id="moment"></div><p id="story"></p></div>
-    <div class="actions"><button id="undoAll" hidden>Clear edits</button><button id="branchBtn" class="ink"><svg><use href="#i-branch"/></svg>Edit this tick</button></div>
+    <div class="actions"><button id="undoAll" hidden>Clear edits</button>
+      <button id="lossBtn" aria-haspopup="dialog"><svg><use href="#i-signal"/></svg>Test signal loss</button>
+      <button id="branchBtn" class="ink"><svg><use href="#i-branch"/></svg>Edit this tick</button></div>
   </section>
+  <div id="lossBanner" hidden><div id="lossMessage"></div><button id="lossBack">Restore &amp; return to scan</button></div>
   <div class="branch-bar" id="branchBar" hidden></div>
   <section class="ledger section">
     <div class="section-title"><div><h2>Decision log</h2><p id="criterion"></p></div>
@@ -162,6 +166,41 @@
     <div class="dialog-actions"><button type="button" id="removeEdit">Clear tick</button><button type="submit" class="ink">Run branch<svg><use href="#i-arrow"/></svg></button></div>
   </form>
 </dialog>
+<dialog id="lossPanel" aria-labelledby="lossHeading">
+  <div class="dialog-top"><div><div class="tag">Signal loss · current branch</div>
+    <h2 id="lossHeading">Which signals change the outcome?</h2></div>
+    <button class="icon" data-close="lossPanel" aria-label="Close signal loss test"><svg><use href="#i-close"/></svg></button></div>
+  <div id="lossToolbar">
+    <div id="lossSides" role="group" aria-label="Choose one controller"></div>
+    <button id="lossSave"><svg><use href="#i-export"/></svg>Save report</button>
+  </div>
+  <p id="lossOverview" aria-live="polite"></p>
+  <h3 class="loss-subhead">Trials that changed the outcome</h3>
+  <div id="lossStats"></div>
+  <section id="lossMap" aria-label="Received signals before the final command">
+    <div class="loss-map-head"><div class="loss-key"><span>One loss</span><span>Only in a pair</span><span>Neither</span></div>
+      <div id="lossScroll" hidden><button id="lossEarlier" class="icon" aria-label="Earlier signals"><svg><use href="#i-left"/></svg></button>
+        <button id="lossLater" class="icon" aria-label="Later signals"><svg><use href="#i-right"/></svg></button></div></div>
+    <div id="lossGrid"></div>
+    <p id="lossHover"></p>
+  </section>
+  <div class="loss-controls">
+    <select id="lossFilter" aria-label="Which trials to show">
+      <option value="minimal">Minimal changes</option><option value="flipped">All outcome changes</option>
+      <option value="rerouted">Changed routes</option><option value="all">All trials</option>
+    </select>
+    <button id="lossClear" hidden>Clear signal filter</button>
+    <span id="lossRange" role="status"></span>
+    <div><button id="lossPrev" class="icon" aria-label="Previous trials"><svg><use href="#i-left"/></svg></button>
+    <button id="lossNext" class="icon" aria-label="Next trials"><svg><use href="#i-right"/></svg></button></div>
+  </div>
+  <div id="lossRows"></div>
+  <details id="lossNotes"><summary>What counts as one loss?</summary>
+    <p>S1, S2 and S3 are sensor channels. R is the feedback receipt. Each signed vote or receipt delivered before tick 35 counts once. A blank cell carries no eligible signal. A tick with a manual key erasure cannot take a second edit. Existing vote and receipt edits are included as heard.</p>
+    <p>Each trial removes one signal or an unordered pair and runs the entire mission again. The other controller is left alone. A minimal change flips the outcome when a single signal is removed, or when both are needed and neither alone would do it.</p>
+    <p>Open a row to replay it. Restore &amp; return to scan brings back your previous edits. Save report includes the source replay and every trial, even when the list is filtered. This is a local sensitivity test of one mission. It does not estimate real fault rates.</p>
+  </details>
+</dialog>
 <dialog id="guide" aria-labelledby="guideHeading">
   <div class="dialog-top"><div><div class="tag">Field guide</div><h2 id="guideHeading">Reading the workbench</h2></div>
     <button class="icon" data-close="guide" aria-label="Close guide"><svg><use href="#i-close"/></svg></button></div>
@@ -172,6 +211,8 @@
 <script>{{engine.js}}</script>
 <script>{{charts.js}}</script>
 <script>{{risk.js}}</script>
+<script>{{omissions.js}}</script>
+<script>{{loss-panel.js}}</script>
 <script>{{app.js}}</script>
 </body>
 </html>

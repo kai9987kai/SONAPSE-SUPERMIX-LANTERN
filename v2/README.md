@@ -19,6 +19,30 @@ The cyan and amber labels identify controller sides. The letters A through F in 
 
 On phones, **Configure** reveals the panel, mechanism, key count, signals, layout and fit. On a keyboard, use Space to play or pause, the arrow keys to step, Home and End to jump, D for the next disagreement, E to edit and Escape to close dialogs. Keyboard shortcuts apply outside native controls.
 
+## Test signal loss
+
+Select **Test signal loss** beside **Edit this tick**. Choose side A or B. The workbench removes each eligible signal, then each distinct pair of signals. Each trial starts from the same initial state with the same hidden draws. Later commands, feedback, addresses and correctness are recomputed. Your other controller keeps its entire original trace.
+
+The grid shows received votes in three sensor rows and signed feedback in the R row. Green means removing this signal alone changes the outcome. Amber means it can change the outcome together with another signal when neither alone is sufficient. Select a cell to see every trial involving it. **Minimal changes** shows the single losses and those pairs that require both. **All trials** also includes unchanged commands and outcomes. Open a row to inspect the first different command, or the omitted tick if every command stayed the same. **Restore & return to scan** restores the prior edits, tick and filter.
+
+| Starting case, side A | Signals | Singles changing outcome | Pairs changing outcome | Pairs requiring both | Try |
+|---|---:|---:|---:|---:|---|
+| Lost key · P4 | 28 | 0 / 28 | 1 / 378 | 1 | #271 removes sensors 2 and 3 on E at tick 8. The command at tick 17 changes, the route changes and P4 fails. |
+| Delayed credit · ECHO | 27 | 2 / 27 | 51 / 351 | 2 | #276 removes a vote and a receipt for A. Neither omission alone changes the outcome. |
+| Burst failure · ECHO | 37 | 1 / 37 | 41 / 666 | 5 | #29 removes the positive vote on sensor 2 at tick 25. ECHO gets the last command right and passes. |
+
+A signal is one nonzero public sensor vote or feedback receipt before the last choice at tick 35. At an edited tick, the scan uses the values the controller actually heard. Simultaneous vote losses merge into one edit. A manual key erasure already uses the one allowed edit, so the scan counts excluded signals separately. Commands stay under controller control unless the input branch already forced them. A missing receipt stays missing. The scan tests omission alone and cannot establish robustness to other faults. The three examples are selected demonstrations outside the scored study.
+
+**Save report** downloads the source replay and every trial, even with a filter applied. Use **Export** from a chosen trial for an ordinary branch that can be imported again. The command line independently runs the Python and native implementations and can verify the browser report.
+
+```powershell
+python -m lantern2 omissions v2/examples/lost-key.json --side A --out scratch/loss.json
+python -m lantern2 omissions --verify scratch/loss.json --trial 271 --export scratch/pair.json
+python -m lantern2 verify scratch/pair.json
+```
+
+In a `LNT2-omissions/1` report, signals are ordered by tick and public byte offset. Ports 1–3 represent sensor votes. Port 7 is signed feedback. The `drop` array indexes the zero-based signal list. Trials are numbered from 1, first singles then lexicographic pairs. `choices` and `hits` encode the four issued signs and correct answers with the first command in bit 0. A set choice bit means positive. `first` is the tick of the first different issued command or null. `rerouted` means at least one request changed key. `flipped` compares the final pass/fail status to this branch's starting outcome. `minimal` requires a flip and no flipping strict subset. The report verifier rejects a source or trial that differs from recomputation.
+
 ## What runs where
 
 | Panel | Mechanisms | Layouts | Conditions |
